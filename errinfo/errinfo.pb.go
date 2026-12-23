@@ -101,7 +101,7 @@ var File_errinfo_errinfo_proto protoreflect.FileDescriptor
 
 const file_errinfo_errinfo_proto_rawDesc = "" +
 	"\n" +
-	"\x15errinfo/errinfo.proto\x12\x0fopenim.protobuf\"q\n" +
+	"\x15errinfo/errinfo.proto\x12\x0fserver.protobuf\"q\n" +
 	"\tErrorInfo\x12\x12\n" +
 	"\x04path\x18\x01 \x01(\tR\x04path\x12\x12\n" +
 	"\x04line\x18\x02 \x01(\rR\x04line\x12\x12\n" +
@@ -123,7 +123,7 @@ func file_errinfo_errinfo_proto_rawDescGZIP() []byte {
 
 var file_errinfo_errinfo_proto_msgTypes = make([]protoimpl.MessageInfo, 1)
 var file_errinfo_errinfo_proto_goTypes = []any{
-	(*ErrorInfo)(nil), // 0: openim.protobuf.ErrorInfo
+	(*ErrorInfo)(nil), // 0: server.protobuf.ErrorInfo
 }
 var file_errinfo_errinfo_proto_depIdxs = []int32{
 	0, // [0:0] is the sub-list for method output_type

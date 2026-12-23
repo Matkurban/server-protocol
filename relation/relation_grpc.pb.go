@@ -19,33 +19,33 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	Friend_ApplyToAddFriend_FullMethodName               = "/openim.relation.friend/applyToAddFriend"
-	Friend_GetPaginationFriendsApplyTo_FullMethodName    = "/openim.relation.friend/getPaginationFriendsApplyTo"
-	Friend_GetPaginationFriendsApplyFrom_FullMethodName  = "/openim.relation.friend/getPaginationFriendsApplyFrom"
-	Friend_GetSelfUnhandledApplyCount_FullMethodName     = "/openim.relation.friend/getSelfUnhandledApplyCount"
-	Friend_GetDesignatedFriendsApply_FullMethodName      = "/openim.relation.friend/getDesignatedFriendsApply"
-	Friend_GetIncrementalFriendsApplyTo_FullMethodName   = "/openim.relation.friend/getIncrementalFriendsApplyTo"
-	Friend_GetIncrementalFriendsApplyFrom_FullMethodName = "/openim.relation.friend/getIncrementalFriendsApplyFrom"
-	Friend_AddBlack_FullMethodName                       = "/openim.relation.friend/addBlack"
-	Friend_RemoveBlack_FullMethodName                    = "/openim.relation.friend/removeBlack"
-	Friend_IsFriend_FullMethodName                       = "/openim.relation.friend/isFriend"
-	Friend_IsBlack_FullMethodName                        = "/openim.relation.friend/isBlack"
-	Friend_GetPaginationBlacks_FullMethodName            = "/openim.relation.friend/getPaginationBlacks"
-	Friend_GetSpecifiedBlacks_FullMethodName             = "/openim.relation.friend/GetSpecifiedBlacks"
-	Friend_DeleteFriend_FullMethodName                   = "/openim.relation.friend/deleteFriend"
-	Friend_RespondFriendApply_FullMethodName             = "/openim.relation.friend/respondFriendApply"
-	Friend_UpdateFriends_FullMethodName                  = "/openim.relation.friend/updateFriends"
-	Friend_SetFriendRemark_FullMethodName                = "/openim.relation.friend/setFriendRemark"
-	Friend_ImportFriends_FullMethodName                  = "/openim.relation.friend/importFriends"
-	Friend_GetDesignatedFriends_FullMethodName           = "/openim.relation.friend/getDesignatedFriends"
-	Friend_GetPaginationFriends_FullMethodName           = "/openim.relation.friend/getPaginationFriends"
-	Friend_GetFriendIDs_FullMethodName                   = "/openim.relation.friend/getFriendIDs"
-	Friend_GetSpecifiedFriendsInfo_FullMethodName        = "/openim.relation.friend/GetSpecifiedFriendsInfo"
-	Friend_GetIncrementalFriends_FullMethodName          = "/openim.relation.friend/getIncrementalFriends"
-	Friend_GetIncrementalBlacks_FullMethodName           = "/openim.relation.friend/getIncrementalBlacks"
-	Friend_GetFullFriendUserIDs_FullMethodName           = "/openim.relation.friend/getFullFriendUserIDs"
-	Friend_NotificationUserInfoUpdate_FullMethodName     = "/openim.relation.friend/NotificationUserInfoUpdate"
-	Friend_GetFriendInfo_FullMethodName                  = "/openim.relation.friend/getFriendInfo"
+	Friend_ApplyToAddFriend_FullMethodName               = "/server.relation.friend/applyToAddFriend"
+	Friend_GetPaginationFriendsApplyTo_FullMethodName    = "/server.relation.friend/getPaginationFriendsApplyTo"
+	Friend_GetPaginationFriendsApplyFrom_FullMethodName  = "/server.relation.friend/getPaginationFriendsApplyFrom"
+	Friend_GetSelfUnhandledApplyCount_FullMethodName     = "/server.relation.friend/getSelfUnhandledApplyCount"
+	Friend_GetDesignatedFriendsApply_FullMethodName      = "/server.relation.friend/getDesignatedFriendsApply"
+	Friend_GetIncrementalFriendsApplyTo_FullMethodName   = "/server.relation.friend/getIncrementalFriendsApplyTo"
+	Friend_GetIncrementalFriendsApplyFrom_FullMethodName = "/server.relation.friend/getIncrementalFriendsApplyFrom"
+	Friend_AddBlack_FullMethodName                       = "/server.relation.friend/addBlack"
+	Friend_RemoveBlack_FullMethodName                    = "/server.relation.friend/removeBlack"
+	Friend_IsFriend_FullMethodName                       = "/server.relation.friend/isFriend"
+	Friend_IsBlack_FullMethodName                        = "/server.relation.friend/isBlack"
+	Friend_GetPaginationBlacks_FullMethodName            = "/server.relation.friend/getPaginationBlacks"
+	Friend_GetSpecifiedBlacks_FullMethodName             = "/server.relation.friend/GetSpecifiedBlacks"
+	Friend_DeleteFriend_FullMethodName                   = "/server.relation.friend/deleteFriend"
+	Friend_RespondFriendApply_FullMethodName             = "/server.relation.friend/respondFriendApply"
+	Friend_UpdateFriends_FullMethodName                  = "/server.relation.friend/updateFriends"
+	Friend_SetFriendRemark_FullMethodName                = "/server.relation.friend/setFriendRemark"
+	Friend_ImportFriends_FullMethodName                  = "/server.relation.friend/importFriends"
+	Friend_GetDesignatedFriends_FullMethodName           = "/server.relation.friend/getDesignatedFriends"
+	Friend_GetPaginationFriends_FullMethodName           = "/server.relation.friend/getPaginationFriends"
+	Friend_GetFriendIDs_FullMethodName                   = "/server.relation.friend/getFriendIDs"
+	Friend_GetSpecifiedFriendsInfo_FullMethodName        = "/server.relation.friend/GetSpecifiedFriendsInfo"
+	Friend_GetIncrementalFriends_FullMethodName          = "/server.relation.friend/getIncrementalFriends"
+	Friend_GetIncrementalBlacks_FullMethodName           = "/server.relation.friend/getIncrementalBlacks"
+	Friend_GetFullFriendUserIDs_FullMethodName           = "/server.relation.friend/getFullFriendUserIDs"
+	Friend_NotificationUserInfoUpdate_FullMethodName     = "/server.relation.friend/NotificationUserInfoUpdate"
+	Friend_GetFriendInfo_FullMethodName                  = "/server.relation.friend/getFriendInfo"
 )
 
 // FriendClient is the client API for Friend service.
@@ -1040,7 +1040,7 @@ func _Friend_GetFriendInfo_Handler(srv interface{}, ctx context.Context, dec fun
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var Friend_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "openim.relation.friend",
+	ServiceName: "server.relation.friend",
 	HandlerType: (*FriendServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{

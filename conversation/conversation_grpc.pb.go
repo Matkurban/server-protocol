@@ -19,32 +19,32 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	Conversation_GetConversation_FullMethodName                         = "/openim.conversation.conversation/GetConversation"
-	Conversation_GetSortedConversationList_FullMethodName               = "/openim.conversation.conversation/GetSortedConversationList"
-	Conversation_GetAllConversations_FullMethodName                     = "/openim.conversation.conversation/GetAllConversations"
-	Conversation_GetConversations_FullMethodName                        = "/openim.conversation.conversation/GetConversations"
-	Conversation_SetConversation_FullMethodName                         = "/openim.conversation.conversation/SetConversation"
-	Conversation_GetRecvMsgNotNotifyUserIDs_FullMethodName              = "/openim.conversation.conversation/GetRecvMsgNotNotifyUserIDs"
-	Conversation_CreateSingleChatConversations_FullMethodName           = "/openim.conversation.conversation/CreateSingleChatConversations"
-	Conversation_CreateGroupChatConversations_FullMethodName            = "/openim.conversation.conversation/CreateGroupChatConversations"
-	Conversation_SetConversationMaxSeq_FullMethodName                   = "/openim.conversation.conversation/SetConversationMaxSeq"
-	Conversation_SetConversationMinSeq_FullMethodName                   = "/openim.conversation.conversation/SetConversationMinSeq"
-	Conversation_GetConversationIDs_FullMethodName                      = "/openim.conversation.conversation/GetConversationIDs"
-	Conversation_SetConversations_FullMethodName                        = "/openim.conversation.conversation/SetConversations"
-	Conversation_GetUserConversationIDsHash_FullMethodName              = "/openim.conversation.conversation/GetUserConversationIDsHash"
-	Conversation_GetConversationsByConversationID_FullMethodName        = "/openim.conversation.conversation/GetConversationsByConversationID"
-	Conversation_GetConversationOfflinePushUserIDs_FullMethodName       = "/openim.conversation.conversation/GetConversationOfflinePushUserIDs"
-	Conversation_GetConversationNotReceiveMessageUserIDs_FullMethodName = "/openim.conversation.conversation/GetConversationNotReceiveMessageUserIDs"
-	Conversation_UpdateConversation_FullMethodName                      = "/openim.conversation.conversation/UpdateConversation"
-	Conversation_GetFullOwnerConversationIDs_FullMethodName             = "/openim.conversation.conversation/GetFullOwnerConversationIDs"
-	Conversation_GetIncrementalConversation_FullMethodName              = "/openim.conversation.conversation/GetIncrementalConversation"
-	Conversation_GetOwnerConversation_FullMethodName                    = "/openim.conversation.conversation/GetOwnerConversation"
-	Conversation_GetConversationsNeedClearMsg_FullMethodName            = "/openim.conversation.conversation/GetConversationsNeedClearMsg"
-	Conversation_GetNotNotifyConversationIDs_FullMethodName             = "/openim.conversation.conversation/GetNotNotifyConversationIDs"
-	Conversation_GetPinnedConversationIDs_FullMethodName                = "/openim.conversation.conversation/GetPinnedConversationIDs"
-	Conversation_ClearUserConversationMsg_FullMethodName                = "/openim.conversation.conversation/ClearUserConversationMsg"
-	Conversation_UpdateConversationsByUser_FullMethodName               = "/openim.conversation.conversation/UpdateConversationsByUser"
-	Conversation_DeleteConversations_FullMethodName                     = "/openim.conversation.conversation/DeleteConversations"
+	Conversation_GetConversation_FullMethodName                         = "/server.conversation.conversation/GetConversation"
+	Conversation_GetSortedConversationList_FullMethodName               = "/server.conversation.conversation/GetSortedConversationList"
+	Conversation_GetAllConversations_FullMethodName                     = "/server.conversation.conversation/GetAllConversations"
+	Conversation_GetConversations_FullMethodName                        = "/server.conversation.conversation/GetConversations"
+	Conversation_SetConversation_FullMethodName                         = "/server.conversation.conversation/SetConversation"
+	Conversation_GetRecvMsgNotNotifyUserIDs_FullMethodName              = "/server.conversation.conversation/GetRecvMsgNotNotifyUserIDs"
+	Conversation_CreateSingleChatConversations_FullMethodName           = "/server.conversation.conversation/CreateSingleChatConversations"
+	Conversation_CreateGroupChatConversations_FullMethodName            = "/server.conversation.conversation/CreateGroupChatConversations"
+	Conversation_SetConversationMaxSeq_FullMethodName                   = "/server.conversation.conversation/SetConversationMaxSeq"
+	Conversation_SetConversationMinSeq_FullMethodName                   = "/server.conversation.conversation/SetConversationMinSeq"
+	Conversation_GetConversationIDs_FullMethodName                      = "/server.conversation.conversation/GetConversationIDs"
+	Conversation_SetConversations_FullMethodName                        = "/server.conversation.conversation/SetConversations"
+	Conversation_GetUserConversationIDsHash_FullMethodName              = "/server.conversation.conversation/GetUserConversationIDsHash"
+	Conversation_GetConversationsByConversationID_FullMethodName        = "/server.conversation.conversation/GetConversationsByConversationID"
+	Conversation_GetConversationOfflinePushUserIDs_FullMethodName       = "/server.conversation.conversation/GetConversationOfflinePushUserIDs"
+	Conversation_GetConversationNotReceiveMessageUserIDs_FullMethodName = "/server.conversation.conversation/GetConversationNotReceiveMessageUserIDs"
+	Conversation_UpdateConversation_FullMethodName                      = "/server.conversation.conversation/UpdateConversation"
+	Conversation_GetFullOwnerConversationIDs_FullMethodName             = "/server.conversation.conversation/GetFullOwnerConversationIDs"
+	Conversation_GetIncrementalConversation_FullMethodName              = "/server.conversation.conversation/GetIncrementalConversation"
+	Conversation_GetOwnerConversation_FullMethodName                    = "/server.conversation.conversation/GetOwnerConversation"
+	Conversation_GetConversationsNeedClearMsg_FullMethodName            = "/server.conversation.conversation/GetConversationsNeedClearMsg"
+	Conversation_GetNotNotifyConversationIDs_FullMethodName             = "/server.conversation.conversation/GetNotNotifyConversationIDs"
+	Conversation_GetPinnedConversationIDs_FullMethodName                = "/server.conversation.conversation/GetPinnedConversationIDs"
+	Conversation_ClearUserConversationMsg_FullMethodName                = "/server.conversation.conversation/ClearUserConversationMsg"
+	Conversation_UpdateConversationsByUser_FullMethodName               = "/server.conversation.conversation/UpdateConversationsByUser"
+	Conversation_DeleteConversations_FullMethodName                     = "/server.conversation.conversation/DeleteConversations"
 )
 
 // ConversationClient is the client API for Conversation service.
@@ -958,7 +958,7 @@ func _Conversation_DeleteConversations_Handler(srv interface{}, ctx context.Cont
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var Conversation_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "openim.conversation.conversation",
+	ServiceName: "server.conversation.conversation",
 	HandlerType: (*ConversationServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{

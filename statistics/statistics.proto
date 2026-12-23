@@ -1,4 +1,4 @@
 syntax = "proto3";
-package openim.statistics;
+package server.statistics;
 option go_package = "github.com/Matkurban/server-protocol/statistics";
 

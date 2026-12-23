@@ -2018,7 +2018,7 @@ var File_third_third_proto protoreflect.FileDescriptor
 
 const file_third_third_proto_rawDesc = "" +
 	"\n" +
-	"\x11third/third.proto\x12\fopenim.third\x1a\x11sdkws/sdkws.proto\"5\n" +
+	"\x11third/third.proto\x12\fserver.third\x1a\x11sdkws/sdkws.proto\"5\n" +
 	"\tKeyValues\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x16\n" +
 	"\x06values\x18\x02 \x03(\tR\x06values\"\x9c\x01\n" +
@@ -2027,13 +2027,13 @@ const file_third_third_proto_rawDesc = "" +
 	"partNumber\x18\x01 \x01(\x05R\n" +
 	"partNumber\x12\x10\n" +
 	"\x03url\x18\x02 \x01(\tR\x03url\x12-\n" +
-	"\x05query\x18\x03 \x03(\v2\x17.openim.third.KeyValuesR\x05query\x12/\n" +
-	"\x06header\x18\x04 \x03(\v2\x17.openim.third.KeyValuesR\x06header\"\xaf\x01\n" +
+	"\x05query\x18\x03 \x03(\v2\x17.server.third.KeyValuesR\x05query\x12/\n" +
+	"\x06header\x18\x04 \x03(\v2\x17.server.third.KeyValuesR\x06header\"\xaf\x01\n" +
 	"\rAuthSignParts\x12\x10\n" +
 	"\x03url\x18\x01 \x01(\tR\x03url\x12-\n" +
-	"\x05query\x18\x02 \x03(\v2\x17.openim.third.KeyValuesR\x05query\x12/\n" +
-	"\x06header\x18\x03 \x03(\v2\x17.openim.third.KeyValuesR\x06header\x12,\n" +
-	"\x05parts\x18\x04 \x03(\v2\x16.openim.third.SignPartR\x05parts\"\x0e\n" +
+	"\x05query\x18\x02 \x03(\v2\x17.server.third.KeyValuesR\x05query\x12/\n" +
+	"\x06header\x18\x03 \x03(\v2\x17.server.third.KeyValuesR\x06header\x12,\n" +
+	"\x05parts\x18\x04 \x03(\v2\x16.server.third.SignPartR\x05parts\"\x0e\n" +
 	"\fPartLimitReq\"s\n" +
 	"\rPartLimitResp\x12 \n" +
 	"\vminPartSize\x18\x01 \x01(\x03R\vminPartSize\x12 \n" +
@@ -2058,21 +2058,21 @@ const file_third_third_proto_rawDesc = "" +
 	"UploadInfo\x12\x1a\n" +
 	"\buploadID\x18\x01 \x01(\tR\buploadID\x12\x1a\n" +
 	"\bpartSize\x18\x02 \x01(\x03R\bpartSize\x12/\n" +
-	"\x04sign\x18\x03 \x01(\v2\x1b.openim.third.AuthSignPartsR\x04sign\x12\x1e\n" +
+	"\x04sign\x18\x03 \x01(\v2\x1b.server.third.AuthSignPartsR\x04sign\x12\x1e\n" +
 	"\n" +
 	"expireTime\x18\x04 \x01(\x03R\n" +
 	"expireTime\"a\n" +
 	"\x1bInitiateMultipartUploadResp\x12\x10\n" +
 	"\x03url\x18\x01 \x01(\tR\x03url\x120\n" +
-	"\x06upload\x18\x02 \x01(\v2\x18.openim.third.UploadInfoR\x06upload\"K\n" +
+	"\x06upload\x18\x02 \x01(\v2\x18.server.third.UploadInfoR\x06upload\"K\n" +
 	"\vAuthSignReq\x12\x1a\n" +
 	"\buploadID\x18\x01 \x01(\tR\buploadID\x12 \n" +
 	"\vpartNumbers\x18\x02 \x03(\x05R\vpartNumbers\"\xae\x01\n" +
 	"\fAuthSignResp\x12\x10\n" +
 	"\x03url\x18\x01 \x01(\tR\x03url\x12-\n" +
-	"\x05query\x18\x02 \x03(\v2\x17.openim.third.KeyValuesR\x05query\x12/\n" +
-	"\x06header\x18\x03 \x03(\v2\x17.openim.third.KeyValuesR\x06header\x12,\n" +
-	"\x05parts\x18\x04 \x03(\v2\x16.openim.third.SignPartR\x05parts\"\xb8\x01\n" +
+	"\x05query\x18\x02 \x03(\v2\x17.server.third.KeyValuesR\x05query\x12/\n" +
+	"\x06header\x18\x03 \x03(\v2\x17.server.third.KeyValuesR\x06header\x12,\n" +
+	"\x05parts\x18\x04 \x03(\v2\x16.server.third.SignPartR\x05parts\"\xb8\x01\n" +
 	"\x1aCompleteMultipartUploadReq\x12\x1a\n" +
 	"\buploadID\x18\x01 \x01(\tR\buploadID\x12\x14\n" +
 	"\x05parts\x18\x02 \x03(\tR\x05parts\x12\x12\n" +
@@ -2084,7 +2084,7 @@ const file_third_third_proto_rawDesc = "" +
 	"\x03url\x18\x01 \x01(\tR\x03url\"\x99\x01\n" +
 	"\fAccessURLReq\x12\x12\n" +
 	"\x04name\x18\x01 \x01(\tR\x04name\x12;\n" +
-	"\x05query\x18\x02 \x03(\v2%.openim.third.AccessURLReq.QueryEntryR\x05query\x1a8\n" +
+	"\x05query\x18\x02 \x03(\v2%.server.third.AccessURLReq.QueryEntryR\x05query\x1a8\n" +
 	"\n" +
 	"QueryEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
@@ -2105,8 +2105,8 @@ const file_third_third_proto_rawDesc = "" +
 	"\x02id\x18\x01 \x01(\tR\x02id\x12\x10\n" +
 	"\x03url\x18\x02 \x01(\tR\x03url\x12\x12\n" +
 	"\x04file\x18\x03 \x01(\tR\x04file\x12/\n" +
-	"\x06header\x18\x04 \x03(\v2\x17.openim.third.KeyValuesR\x06header\x12L\n" +
-	"\bformData\x18\x05 \x03(\v20.openim.third.InitiateFormDataResp.FormDataEntryR\bformData\x12\x18\n" +
+	"\x06header\x18\x04 \x03(\v2\x17.server.third.KeyValuesR\x06header\x12L\n" +
+	"\bformData\x18\x05 \x03(\v20.server.third.InitiateFormDataResp.FormDataEntryR\bformData\x12\x18\n" +
 	"\aexpires\x18\x06 \x01(\x03R\aexpires\x12\"\n" +
 	"\fsuccessCodes\x18\a \x03(\x05R\fsuccessCodes\x1a;\n" +
 	"\rFormDataEntry\x12\x10\n" +
@@ -2144,7 +2144,7 @@ const file_third_third_proto_rawDesc = "" +
 	"\x03URL\x18\x02 \x01(\tR\x03URL\"\xac\x01\n" +
 	"\rUploadLogsReq\x12\x1a\n" +
 	"\bplatform\x18\x01 \x01(\x05R\bplatform\x121\n" +
-	"\bfileURLs\x18\x02 \x03(\v2\x15.openim.third.fileURLR\bfileURLs\x12\"\n" +
+	"\bfileURLs\x18\x02 \x03(\v2\x15.server.third.fileURLR\bfileURLs\x12\"\n" +
 	"\fappFramework\x18\x03 \x01(\tR\fappFramework\x12\x18\n" +
 	"\aversion\x18\x05 \x01(\tR\aversion\x12\x0e\n" +
 	"\x02ex\x18\x04 \x01(\tR\x02ex\"\x10\n" +
@@ -2157,7 +2157,7 @@ const file_third_third_proto_rawDesc = "" +
 	"\tstartTime\x18\x02 \x01(\x03R\tstartTime\x12\x18\n" +
 	"\aendTime\x18\x03 \x01(\x03R\aendTime\x12?\n" +
 	"\n" +
-	"pagination\x18\x04 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x04 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\"\x87\x02\n" +
 	"\aLogInfo\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x1a\n" +
@@ -2176,26 +2176,26 @@ const file_third_third_proto_rawDesc = "" +
 	"\aversion\x18\n" +
 	" \x01(\tR\aversion\"[\n" +
 	"\x0eSearchLogsResp\x123\n" +
-	"\tlogsInfos\x18\x01 \x03(\v2\x15.openim.third.LogInfoR\tlogsInfos\x12\x14\n" +
+	"\tlogsInfos\x18\x01 \x03(\v2\x15.server.third.LogInfoR\tlogsInfos\x12\x14\n" +
 	"\x05total\x18\x02 \x01(\rR\x05total2\x8c\t\n" +
 	"\x05third\x12D\n" +
-	"\tPartLimit\x12\x1a.openim.third.PartLimitReq\x1a\x1b.openim.third.PartLimitResp\x12A\n" +
-	"\bPartSize\x12\x19.openim.third.PartSizeReq\x1a\x1a.openim.third.PartSizeResp\x12n\n" +
-	"\x17InitiateMultipartUpload\x12(.openim.third.InitiateMultipartUploadReq\x1a).openim.third.InitiateMultipartUploadResp\x12A\n" +
-	"\bAuthSign\x12\x19.openim.third.AuthSignReq\x1a\x1a.openim.third.AuthSignResp\x12n\n" +
-	"\x17CompleteMultipartUpload\x12(.openim.third.CompleteMultipartUploadReq\x1a).openim.third.CompleteMultipartUploadResp\x12D\n" +
-	"\tAccessURL\x12\x1a.openim.third.AccessURLReq\x1a\x1b.openim.third.AccessURLResp\x12Y\n" +
-	"\x10InitiateFormData\x12!.openim.third.InitiateFormDataReq\x1a\".openim.third.InitiateFormDataResp\x12Y\n" +
-	"\x10CompleteFormData\x12!.openim.third.CompleteFormDataReq\x1a\".openim.third.CompleteFormDataResp\x12_\n" +
-	"\x12DeleteOutdatedData\x12#.openim.third.DeleteOutdatedDataReq\x1a$.openim.third.DeleteOutdatedDataResp\x12S\n" +
-	"\x0eFcmUpdateToken\x12\x1f.openim.third.FcmUpdateTokenReq\x1a .openim.third.FcmUpdateTokenResp\x12J\n" +
-	"\vSetAppBadge\x12\x1c.openim.third.SetAppBadgeReq\x1a\x1d.openim.third.SetAppBadgeResp\x12G\n" +
+	"\tPartLimit\x12\x1a.server.third.PartLimitReq\x1a\x1b.server.third.PartLimitResp\x12A\n" +
+	"\bPartSize\x12\x19.server.third.PartSizeReq\x1a\x1a.server.third.PartSizeResp\x12n\n" +
+	"\x17InitiateMultipartUpload\x12(.server.third.InitiateMultipartUploadReq\x1a).server.third.InitiateMultipartUploadResp\x12A\n" +
+	"\bAuthSign\x12\x19.server.third.AuthSignReq\x1a\x1a.server.third.AuthSignResp\x12n\n" +
+	"\x17CompleteMultipartUpload\x12(.server.third.CompleteMultipartUploadReq\x1a).server.third.CompleteMultipartUploadResp\x12D\n" +
+	"\tAccessURL\x12\x1a.server.third.AccessURLReq\x1a\x1b.server.third.AccessURLResp\x12Y\n" +
+	"\x10InitiateFormData\x12!.server.third.InitiateFormDataReq\x1a\".server.third.InitiateFormDataResp\x12Y\n" +
+	"\x10CompleteFormData\x12!.server.third.CompleteFormDataReq\x1a\".server.third.CompleteFormDataResp\x12_\n" +
+	"\x12DeleteOutdatedData\x12#.server.third.DeleteOutdatedDataReq\x1a$.server.third.DeleteOutdatedDataResp\x12S\n" +
+	"\x0eFcmUpdateToken\x12\x1f.server.third.FcmUpdateTokenReq\x1a .server.third.FcmUpdateTokenResp\x12J\n" +
+	"\vSetAppBadge\x12\x1c.server.third.SetAppBadgeReq\x1a\x1d.server.third.SetAppBadgeResp\x12G\n" +
 	"\n" +
-	"UploadLogs\x12\x1b.openim.third.UploadLogsReq\x1a\x1c.openim.third.UploadLogsResp\x12G\n" +
+	"UploadLogs\x12\x1b.server.third.UploadLogsReq\x1a\x1c.server.third.UploadLogsResp\x12G\n" +
 	"\n" +
-	"DeleteLogs\x12\x1b.openim.third.DeleteLogsReq\x1a\x1c.openim.third.DeleteLogsResp\x12G\n" +
+	"DeleteLogs\x12\x1b.server.third.DeleteLogsReq\x1a\x1c.server.third.DeleteLogsResp\x12G\n" +
 	"\n" +
-	"SearchLogs\x12\x1b.openim.third.SearchLogsReq\x1a\x1c.openim.third.SearchLogsRespB,Z*github.com/Matkurban/server-protocol/thirdb\x06proto3"
+	"SearchLogs\x12\x1b.server.third.SearchLogsReq\x1a\x1c.server.third.SearchLogsRespB,Z*github.com/Matkurban/server-protocol/thirdb\x06proto3"
 
 var (
 	file_third_third_proto_rawDescOnce sync.Once
@@ -2211,89 +2211,89 @@ func file_third_third_proto_rawDescGZIP() []byte {
 
 var file_third_third_proto_msgTypes = make([]protoimpl.MessageInfo, 36)
 var file_third_third_proto_goTypes = []any{
-	(*KeyValues)(nil),                   // 0: openim.third.KeyValues
-	(*SignPart)(nil),                    // 1: openim.third.SignPart
-	(*AuthSignParts)(nil),               // 2: openim.third.AuthSignParts
-	(*PartLimitReq)(nil),                // 3: openim.third.PartLimitReq
-	(*PartLimitResp)(nil),               // 4: openim.third.PartLimitResp
-	(*PartSizeReq)(nil),                 // 5: openim.third.PartSizeReq
-	(*PartSizeResp)(nil),                // 6: openim.third.PartSizeResp
-	(*InitiateMultipartUploadReq)(nil),  // 7: openim.third.InitiateMultipartUploadReq
-	(*UploadInfo)(nil),                  // 8: openim.third.UploadInfo
-	(*InitiateMultipartUploadResp)(nil), // 9: openim.third.InitiateMultipartUploadResp
-	(*AuthSignReq)(nil),                 // 10: openim.third.AuthSignReq
-	(*AuthSignResp)(nil),                // 11: openim.third.AuthSignResp
-	(*CompleteMultipartUploadReq)(nil),  // 12: openim.third.CompleteMultipartUploadReq
-	(*CompleteMultipartUploadResp)(nil), // 13: openim.third.CompleteMultipartUploadResp
-	(*AccessURLReq)(nil),                // 14: openim.third.AccessURLReq
-	(*AccessURLResp)(nil),               // 15: openim.third.AccessURLResp
-	(*InitiateFormDataReq)(nil),         // 16: openim.third.InitiateFormDataReq
-	(*InitiateFormDataResp)(nil),        // 17: openim.third.InitiateFormDataResp
-	(*CompleteFormDataReq)(nil),         // 18: openim.third.CompleteFormDataReq
-	(*CompleteFormDataResp)(nil),        // 19: openim.third.CompleteFormDataResp
-	(*DeleteOutdatedDataReq)(nil),       // 20: openim.third.DeleteOutdatedDataReq
-	(*DeleteOutdatedDataResp)(nil),      // 21: openim.third.DeleteOutdatedDataResp
-	(*FcmUpdateTokenReq)(nil),           // 22: openim.third.FcmUpdateTokenReq
-	(*FcmUpdateTokenResp)(nil),          // 23: openim.third.FcmUpdateTokenResp
-	(*SetAppBadgeReq)(nil),              // 24: openim.third.SetAppBadgeReq
-	(*SetAppBadgeResp)(nil),             // 25: openim.third.SetAppBadgeResp
-	(*FileURL)(nil),                     // 26: openim.third.fileURL
-	(*UploadLogsReq)(nil),               // 27: openim.third.UploadLogsReq
-	(*UploadLogsResp)(nil),              // 28: openim.third.UploadLogsResp
-	(*DeleteLogsReq)(nil),               // 29: openim.third.DeleteLogsReq
-	(*DeleteLogsResp)(nil),              // 30: openim.third.DeleteLogsResp
-	(*SearchLogsReq)(nil),               // 31: openim.third.SearchLogsReq
-	(*LogInfo)(nil),                     // 32: openim.third.LogInfo
-	(*SearchLogsResp)(nil),              // 33: openim.third.SearchLogsResp
-	nil,                                 // 34: openim.third.AccessURLReq.QueryEntry
-	nil,                                 // 35: openim.third.InitiateFormDataResp.FormDataEntry
-	(*sdkws.RequestPagination)(nil),     // 36: openim.sdkws.RequestPagination
+	(*KeyValues)(nil),                   // 0: server.third.KeyValues
+	(*SignPart)(nil),                    // 1: server.third.SignPart
+	(*AuthSignParts)(nil),               // 2: server.third.AuthSignParts
+	(*PartLimitReq)(nil),                // 3: server.third.PartLimitReq
+	(*PartLimitResp)(nil),               // 4: server.third.PartLimitResp
+	(*PartSizeReq)(nil),                 // 5: server.third.PartSizeReq
+	(*PartSizeResp)(nil),                // 6: server.third.PartSizeResp
+	(*InitiateMultipartUploadReq)(nil),  // 7: server.third.InitiateMultipartUploadReq
+	(*UploadInfo)(nil),                  // 8: server.third.UploadInfo
+	(*InitiateMultipartUploadResp)(nil), // 9: server.third.InitiateMultipartUploadResp
+	(*AuthSignReq)(nil),                 // 10: server.third.AuthSignReq
+	(*AuthSignResp)(nil),                // 11: server.third.AuthSignResp
+	(*CompleteMultipartUploadReq)(nil),  // 12: server.third.CompleteMultipartUploadReq
+	(*CompleteMultipartUploadResp)(nil), // 13: server.third.CompleteMultipartUploadResp
+	(*AccessURLReq)(nil),                // 14: server.third.AccessURLReq
+	(*AccessURLResp)(nil),               // 15: server.third.AccessURLResp
+	(*InitiateFormDataReq)(nil),         // 16: server.third.InitiateFormDataReq
+	(*InitiateFormDataResp)(nil),        // 17: server.third.InitiateFormDataResp
+	(*CompleteFormDataReq)(nil),         // 18: server.third.CompleteFormDataReq
+	(*CompleteFormDataResp)(nil),        // 19: server.third.CompleteFormDataResp
+	(*DeleteOutdatedDataReq)(nil),       // 20: server.third.DeleteOutdatedDataReq
+	(*DeleteOutdatedDataResp)(nil),      // 21: server.third.DeleteOutdatedDataResp
+	(*FcmUpdateTokenReq)(nil),           // 22: server.third.FcmUpdateTokenReq
+	(*FcmUpdateTokenResp)(nil),          // 23: server.third.FcmUpdateTokenResp
+	(*SetAppBadgeReq)(nil),              // 24: server.third.SetAppBadgeReq
+	(*SetAppBadgeResp)(nil),             // 25: server.third.SetAppBadgeResp
+	(*FileURL)(nil),                     // 26: server.third.fileURL
+	(*UploadLogsReq)(nil),               // 27: server.third.UploadLogsReq
+	(*UploadLogsResp)(nil),              // 28: server.third.UploadLogsResp
+	(*DeleteLogsReq)(nil),               // 29: server.third.DeleteLogsReq
+	(*DeleteLogsResp)(nil),              // 30: server.third.DeleteLogsResp
+	(*SearchLogsReq)(nil),               // 31: server.third.SearchLogsReq
+	(*LogInfo)(nil),                     // 32: server.third.LogInfo
+	(*SearchLogsResp)(nil),              // 33: server.third.SearchLogsResp
+	nil,                                 // 34: server.third.AccessURLReq.QueryEntry
+	nil,                                 // 35: server.third.InitiateFormDataResp.FormDataEntry
+	(*sdkws.RequestPagination)(nil),     // 36: server.sdkws.RequestPagination
 }
 var file_third_third_proto_depIdxs = []int32{
-	0,  // 0: openim.third.SignPart.query:type_name -> openim.third.KeyValues
-	0,  // 1: openim.third.SignPart.header:type_name -> openim.third.KeyValues
-	0,  // 2: openim.third.AuthSignParts.query:type_name -> openim.third.KeyValues
-	0,  // 3: openim.third.AuthSignParts.header:type_name -> openim.third.KeyValues
-	1,  // 4: openim.third.AuthSignParts.parts:type_name -> openim.third.SignPart
-	2,  // 5: openim.third.UploadInfo.sign:type_name -> openim.third.AuthSignParts
-	8,  // 6: openim.third.InitiateMultipartUploadResp.upload:type_name -> openim.third.UploadInfo
-	0,  // 7: openim.third.AuthSignResp.query:type_name -> openim.third.KeyValues
-	0,  // 8: openim.third.AuthSignResp.header:type_name -> openim.third.KeyValues
-	1,  // 9: openim.third.AuthSignResp.parts:type_name -> openim.third.SignPart
-	34, // 10: openim.third.AccessURLReq.query:type_name -> openim.third.AccessURLReq.QueryEntry
-	0,  // 11: openim.third.InitiateFormDataResp.header:type_name -> openim.third.KeyValues
-	35, // 12: openim.third.InitiateFormDataResp.formData:type_name -> openim.third.InitiateFormDataResp.FormDataEntry
-	26, // 13: openim.third.UploadLogsReq.fileURLs:type_name -> openim.third.fileURL
-	36, // 14: openim.third.SearchLogsReq.pagination:type_name -> openim.sdkws.RequestPagination
-	32, // 15: openim.third.SearchLogsResp.logsInfos:type_name -> openim.third.LogInfo
-	3,  // 16: openim.third.third.PartLimit:input_type -> openim.third.PartLimitReq
-	5,  // 17: openim.third.third.PartSize:input_type -> openim.third.PartSizeReq
-	7,  // 18: openim.third.third.InitiateMultipartUpload:input_type -> openim.third.InitiateMultipartUploadReq
-	10, // 19: openim.third.third.AuthSign:input_type -> openim.third.AuthSignReq
-	12, // 20: openim.third.third.CompleteMultipartUpload:input_type -> openim.third.CompleteMultipartUploadReq
-	14, // 21: openim.third.third.AccessURL:input_type -> openim.third.AccessURLReq
-	16, // 22: openim.third.third.InitiateFormData:input_type -> openim.third.InitiateFormDataReq
-	18, // 23: openim.third.third.CompleteFormData:input_type -> openim.third.CompleteFormDataReq
-	20, // 24: openim.third.third.DeleteOutdatedData:input_type -> openim.third.DeleteOutdatedDataReq
-	22, // 25: openim.third.third.FcmUpdateToken:input_type -> openim.third.FcmUpdateTokenReq
-	24, // 26: openim.third.third.SetAppBadge:input_type -> openim.third.SetAppBadgeReq
-	27, // 27: openim.third.third.UploadLogs:input_type -> openim.third.UploadLogsReq
-	29, // 28: openim.third.third.DeleteLogs:input_type -> openim.third.DeleteLogsReq
-	31, // 29: openim.third.third.SearchLogs:input_type -> openim.third.SearchLogsReq
-	4,  // 30: openim.third.third.PartLimit:output_type -> openim.third.PartLimitResp
-	6,  // 31: openim.third.third.PartSize:output_type -> openim.third.PartSizeResp
-	9,  // 32: openim.third.third.InitiateMultipartUpload:output_type -> openim.third.InitiateMultipartUploadResp
-	11, // 33: openim.third.third.AuthSign:output_type -> openim.third.AuthSignResp
-	13, // 34: openim.third.third.CompleteMultipartUpload:output_type -> openim.third.CompleteMultipartUploadResp
-	15, // 35: openim.third.third.AccessURL:output_type -> openim.third.AccessURLResp
-	17, // 36: openim.third.third.InitiateFormData:output_type -> openim.third.InitiateFormDataResp
-	19, // 37: openim.third.third.CompleteFormData:output_type -> openim.third.CompleteFormDataResp
-	21, // 38: openim.third.third.DeleteOutdatedData:output_type -> openim.third.DeleteOutdatedDataResp
-	23, // 39: openim.third.third.FcmUpdateToken:output_type -> openim.third.FcmUpdateTokenResp
-	25, // 40: openim.third.third.SetAppBadge:output_type -> openim.third.SetAppBadgeResp
-	28, // 41: openim.third.third.UploadLogs:output_type -> openim.third.UploadLogsResp
-	30, // 42: openim.third.third.DeleteLogs:output_type -> openim.third.DeleteLogsResp
-	33, // 43: openim.third.third.SearchLogs:output_type -> openim.third.SearchLogsResp
+	0,  // 0: server.third.SignPart.query:type_name -> server.third.KeyValues
+	0,  // 1: server.third.SignPart.header:type_name -> server.third.KeyValues
+	0,  // 2: server.third.AuthSignParts.query:type_name -> server.third.KeyValues
+	0,  // 3: server.third.AuthSignParts.header:type_name -> server.third.KeyValues
+	1,  // 4: server.third.AuthSignParts.parts:type_name -> server.third.SignPart
+	2,  // 5: server.third.UploadInfo.sign:type_name -> server.third.AuthSignParts
+	8,  // 6: server.third.InitiateMultipartUploadResp.upload:type_name -> server.third.UploadInfo
+	0,  // 7: server.third.AuthSignResp.query:type_name -> server.third.KeyValues
+	0,  // 8: server.third.AuthSignResp.header:type_name -> server.third.KeyValues
+	1,  // 9: server.third.AuthSignResp.parts:type_name -> server.third.SignPart
+	34, // 10: server.third.AccessURLReq.query:type_name -> server.third.AccessURLReq.QueryEntry
+	0,  // 11: server.third.InitiateFormDataResp.header:type_name -> server.third.KeyValues
+	35, // 12: server.third.InitiateFormDataResp.formData:type_name -> server.third.InitiateFormDataResp.FormDataEntry
+	26, // 13: server.third.UploadLogsReq.fileURLs:type_name -> server.third.fileURL
+	36, // 14: server.third.SearchLogsReq.pagination:type_name -> server.sdkws.RequestPagination
+	32, // 15: server.third.SearchLogsResp.logsInfos:type_name -> server.third.LogInfo
+	3,  // 16: server.third.third.PartLimit:input_type -> server.third.PartLimitReq
+	5,  // 17: server.third.third.PartSize:input_type -> server.third.PartSizeReq
+	7,  // 18: server.third.third.InitiateMultipartUpload:input_type -> server.third.InitiateMultipartUploadReq
+	10, // 19: server.third.third.AuthSign:input_type -> server.third.AuthSignReq
+	12, // 20: server.third.third.CompleteMultipartUpload:input_type -> server.third.CompleteMultipartUploadReq
+	14, // 21: server.third.third.AccessURL:input_type -> server.third.AccessURLReq
+	16, // 22: server.third.third.InitiateFormData:input_type -> server.third.InitiateFormDataReq
+	18, // 23: server.third.third.CompleteFormData:input_type -> server.third.CompleteFormDataReq
+	20, // 24: server.third.third.DeleteOutdatedData:input_type -> server.third.DeleteOutdatedDataReq
+	22, // 25: server.third.third.FcmUpdateToken:input_type -> server.third.FcmUpdateTokenReq
+	24, // 26: server.third.third.SetAppBadge:input_type -> server.third.SetAppBadgeReq
+	27, // 27: server.third.third.UploadLogs:input_type -> server.third.UploadLogsReq
+	29, // 28: server.third.third.DeleteLogs:input_type -> server.third.DeleteLogsReq
+	31, // 29: server.third.third.SearchLogs:input_type -> server.third.SearchLogsReq
+	4,  // 30: server.third.third.PartLimit:output_type -> server.third.PartLimitResp
+	6,  // 31: server.third.third.PartSize:output_type -> server.third.PartSizeResp
+	9,  // 32: server.third.third.InitiateMultipartUpload:output_type -> server.third.InitiateMultipartUploadResp
+	11, // 33: server.third.third.AuthSign:output_type -> server.third.AuthSignResp
+	13, // 34: server.third.third.CompleteMultipartUpload:output_type -> server.third.CompleteMultipartUploadResp
+	15, // 35: server.third.third.AccessURL:output_type -> server.third.AccessURLResp
+	17, // 36: server.third.third.InitiateFormData:output_type -> server.third.InitiateFormDataResp
+	19, // 37: server.third.third.CompleteFormData:output_type -> server.third.CompleteFormDataResp
+	21, // 38: server.third.third.DeleteOutdatedData:output_type -> server.third.DeleteOutdatedDataResp
+	23, // 39: server.third.third.FcmUpdateToken:output_type -> server.third.FcmUpdateTokenResp
+	25, // 40: server.third.third.SetAppBadge:output_type -> server.third.SetAppBadgeResp
+	28, // 41: server.third.third.UploadLogs:output_type -> server.third.UploadLogsResp
+	30, // 42: server.third.third.DeleteLogs:output_type -> server.third.DeleteLogsResp
+	33, // 43: server.third.third.SearchLogs:output_type -> server.third.SearchLogsResp
 	30, // [30:44] is the sub-list for method output_type
 	16, // [16:30] is the sub-list for method input_type
 	16, // [16:16] is the sub-list for extension type_name

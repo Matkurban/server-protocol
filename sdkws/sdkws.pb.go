@@ -1169,7 +1169,7 @@ type PullMessageBySeqsReq struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	UserID        string                 `protobuf:"bytes,1,opt,name=userID,proto3" json:"userID"`
 	SeqRanges     []*SeqRange            `protobuf:"bytes,2,rep,name=seqRanges,proto3" json:"seqRanges"`
-	Order         PullOrder              `protobuf:"varint,3,opt,name=order,proto3,enum=openim.sdkws.PullOrder" json:"order"`
+	Order         PullOrder              `protobuf:"varint,3,opt,name=order,proto3,enum=server.sdkws.PullOrder" json:"order"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -5711,7 +5711,7 @@ var File_sdkws_sdkws_proto protoreflect.FileDescriptor
 
 const file_sdkws_sdkws_proto_rawDesc = "" +
 	"\n" +
-	"\x11sdkws/sdkws.proto\x12\fopenim.sdkws\x1a\x1bwrapperspb/wrapperspb.proto\"\xdf\x04\n" +
+	"\x11sdkws/sdkws.proto\x12\fserver.sdkws\x1a\x1bwrapperspb/wrapperspb.proto\"\xdf\x04\n" +
 	"\tGroupInfo\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\x12\x1c\n" +
 	"\tgroupName\x18\x02 \x01(\tR\tgroupName\x12\"\n" +
@@ -5739,10 +5739,10 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"\fnotification\x18\x03 \x01(\tR\fnotification\x12\"\n" +
 	"\fintroduction\x18\x04 \x01(\tR\fintroduction\x12\x18\n" +
 	"\afaceURL\x18\x05 \x01(\tR\afaceURL\x12,\n" +
-	"\x02ex\x18\x06 \x01(\v2\x1c.openim.protobuf.StringValueR\x02ex\x12G\n" +
-	"\x10needVerification\x18\a \x01(\v2\x1b.openim.protobuf.Int32ValueR\x10needVerification\x12C\n" +
-	"\x0elookMemberInfo\x18\b \x01(\v2\x1b.openim.protobuf.Int32ValueR\x0elookMemberInfo\x12I\n" +
-	"\x11applyMemberFriend\x18\t \x01(\v2\x1b.openim.protobuf.Int32ValueR\x11applyMemberFriend\"\xff\x02\n" +
+	"\x02ex\x18\x06 \x01(\v2\x1c.server.protobuf.StringValueR\x02ex\x12G\n" +
+	"\x10needVerification\x18\a \x01(\v2\x1b.server.protobuf.Int32ValueR\x10needVerification\x12C\n" +
+	"\x0elookMemberInfo\x18\b \x01(\v2\x1b.server.protobuf.Int32ValueR\x0elookMemberInfo\x12I\n" +
+	"\x11applyMemberFriend\x18\t \x01(\v2\x1b.server.protobuf.Int32ValueR\x11applyMemberFriend\"\xff\x02\n" +
 	"\x13GroupMemberFullInfo\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\x12\x16\n" +
 	"\x06userID\x18\x02 \x01(\tR\x06userID\x12\x1c\n" +
@@ -5776,10 +5776,10 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"\x10globalRecvMsgOpt\x18\a \x01(\x05R\x10globalRecvMsgOpt\"\x91\x02\n" +
 	"\x0eUserInfoWithEx\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x128\n" +
-	"\bnickname\x18\x02 \x01(\v2\x1c.openim.protobuf.StringValueR\bnickname\x126\n" +
-	"\afaceURL\x18\x03 \x01(\v2\x1c.openim.protobuf.StringValueR\afaceURL\x12,\n" +
-	"\x02ex\x18\x04 \x01(\v2\x1c.openim.protobuf.StringValueR\x02ex\x12G\n" +
-	"\x10globalRecvMsgOpt\x18\a \x01(\v2\x1b.openim.protobuf.Int32ValueR\x10globalRecvMsgOpt\"\x90\x02\n" +
+	"\bnickname\x18\x02 \x01(\v2\x1c.server.protobuf.StringValueR\bnickname\x126\n" +
+	"\afaceURL\x18\x03 \x01(\v2\x1c.server.protobuf.StringValueR\afaceURL\x12,\n" +
+	"\x02ex\x18\x04 \x01(\v2\x1c.server.protobuf.StringValueR\x02ex\x12G\n" +
+	"\x10globalRecvMsgOpt\x18\a \x01(\v2\x1b.server.protobuf.Int32ValueR\x10globalRecvMsgOpt\"\x90\x02\n" +
 	"\n" +
 	"FriendInfo\x12 \n" +
 	"\vownerUserID\x18\x01 \x01(\tR\vownerUserID\x12\x16\n" +
@@ -5788,7 +5788,7 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"createTime\x18\x03 \x01(\x03R\n" +
 	"createTime\x126\n" +
 	"\n" +
-	"friendUser\x18\x04 \x01(\v2\x16.openim.sdkws.UserInfoR\n" +
+	"friendUser\x18\x04 \x01(\v2\x16.server.sdkws.UserInfoR\n" +
 	"friendUser\x12\x1c\n" +
 	"\taddSource\x18\x05 \x01(\x05R\taddSource\x12&\n" +
 	"\x0eoperatorUserID\x18\x06 \x01(\tR\x0eoperatorUserID\x12\x0e\n" +
@@ -5799,13 +5799,13 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"\n" +
 	"createTime\x18\x02 \x01(\x03R\n" +
 	"createTime\x12B\n" +
-	"\rblackUserInfo\x18\x03 \x01(\v2\x1c.openim.sdkws.PublicUserInfoR\rblackUserInfo\x12\x1c\n" +
+	"\rblackUserInfo\x18\x03 \x01(\v2\x1c.server.sdkws.PublicUserInfoR\rblackUserInfo\x12\x1c\n" +
 	"\taddSource\x18\x04 \x01(\x05R\taddSource\x12&\n" +
 	"\x0eoperatorUserID\x18\x05 \x01(\tR\x0eoperatorUserID\x12\x0e\n" +
 	"\x02ex\x18\x06 \x01(\tR\x02ex\"\x8d\x03\n" +
 	"\fGroupRequest\x128\n" +
-	"\buserInfo\x18\x01 \x01(\v2\x1c.openim.sdkws.PublicUserInfoR\buserInfo\x125\n" +
-	"\tgroupInfo\x18\x02 \x01(\v2\x17.openim.sdkws.GroupInfoR\tgroupInfo\x12\"\n" +
+	"\buserInfo\x18\x01 \x01(\v2\x1c.server.sdkws.PublicUserInfoR\buserInfo\x125\n" +
+	"\tgroupInfo\x18\x02 \x01(\v2\x17.server.sdkws.GroupInfoR\tgroupInfo\x12\"\n" +
 	"\fhandleResult\x18\x03 \x01(\x05R\fhandleResult\x12\x16\n" +
 	"\x06reqMsg\x18\x04 \x01(\tR\x06reqMsg\x12\x1c\n" +
 	"\thandleMsg\x18\x05 \x01(\tR\thandleMsg\x12\x18\n" +
@@ -5845,31 +5845,31 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"\x02ex\x18\r \x01(\tR\x02ex\"\x93\x01\n" +
 	"\x14PullMessageBySeqsReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x124\n" +
-	"\tseqRanges\x18\x02 \x03(\v2\x16.openim.sdkws.SeqRangeR\tseqRanges\x12-\n" +
-	"\x05order\x18\x03 \x01(\x0e2\x17.openim.sdkws.PullOrderR\x05order\"l\n" +
+	"\tseqRanges\x18\x02 \x03(\v2\x16.server.sdkws.SeqRangeR\tseqRanges\x12-\n" +
+	"\x05order\x18\x03 \x01(\x0e2\x17.server.sdkws.PullOrderR\x05order\"l\n" +
 	"\bSeqRange\x12&\n" +
 	"\x0econversationID\x18\x01 \x01(\tR\x0econversationID\x12\x14\n" +
 	"\x05begin\x18\x02 \x01(\x03R\x05begin\x12\x10\n" +
 	"\x03end\x18\x03 \x01(\x03R\x03end\x12\x10\n" +
 	"\x03num\x18\x04 \x01(\x03R\x03num\"c\n" +
 	"\bPullMsgs\x12)\n" +
-	"\x04Msgs\x18\x01 \x03(\v2\x15.openim.sdkws.MsgDataR\x04Msgs\x12\x14\n" +
+	"\x04Msgs\x18\x01 \x03(\v2\x15.server.sdkws.MsgDataR\x04Msgs\x12\x14\n" +
 	"\x05isEnd\x18\x02 \x01(\bR\x05isEnd\x12\x16\n" +
 	"\x06endSeq\x18\x03 \x01(\x03R\x06endSeq\"\xef\x02\n" +
 	"\x15PullMessageBySeqsResp\x12A\n" +
-	"\x04msgs\x18\x01 \x03(\v2-.openim.sdkws.PullMessageBySeqsResp.MsgsEntryR\x04msgs\x12e\n" +
-	"\x10notificationMsgs\x18\x02 \x03(\v29.openim.sdkws.PullMessageBySeqsResp.NotificationMsgsEntryR\x10notificationMsgs\x1aO\n" +
+	"\x04msgs\x18\x01 \x03(\v2-.server.sdkws.PullMessageBySeqsResp.MsgsEntryR\x04msgs\x12e\n" +
+	"\x10notificationMsgs\x18\x02 \x03(\v29.server.sdkws.PullMessageBySeqsResp.NotificationMsgsEntryR\x10notificationMsgs\x1aO\n" +
 	"\tMsgsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12,\n" +
-	"\x05value\x18\x02 \x01(\v2\x16.openim.sdkws.PullMsgsR\x05value:\x028\x01\x1a[\n" +
+	"\x05value\x18\x02 \x01(\v2\x16.server.sdkws.PullMsgsR\x05value:\x028\x01\x1a[\n" +
 	"\x15NotificationMsgsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12,\n" +
-	"\x05value\x18\x02 \x01(\v2\x16.openim.sdkws.PullMsgsR\x05value:\x028\x01\"&\n" +
+	"\x05value\x18\x02 \x01(\v2\x16.server.sdkws.PullMsgsR\x05value:\x028\x01\"&\n" +
 	"\fGetMaxSeqReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\"\x8f\x02\n" +
 	"\rGetMaxSeqResp\x12B\n" +
-	"\amaxSeqs\x18\x01 \x03(\v2(.openim.sdkws.GetMaxSeqResp.MaxSeqsEntryR\amaxSeqs\x12B\n" +
-	"\aminSeqs\x18\x02 \x03(\v2(.openim.sdkws.GetMaxSeqResp.MinSeqsEntryR\aminSeqs\x1a:\n" +
+	"\amaxSeqs\x18\x01 \x03(\v2(.server.sdkws.GetMaxSeqResp.MaxSeqsEntryR\amaxSeqs\x12B\n" +
+	"\aminSeqs\x18\x02 \x03(\v2(.server.sdkws.GetMaxSeqResp.MinSeqsEntryR\aminSeqs\x1a:\n" +
 	"\fMaxSeqsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
 	"\x05value\x18\x02 \x01(\x03R\x05value:\x028\x01\x1a:\n" +
@@ -5881,7 +5881,7 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"\vclientMsgID\x18\x02 \x01(\tR\vclientMsgID\x12\x1a\n" +
 	"\bsendTime\x18\x03 \x01(\x03R\bsendTime\x12\x10\n" +
 	"\x03seq\x18\x04 \x01(\x03R\x03seq\x12-\n" +
-	"\x06modify\x18\x05 \x01(\v2\x15.openim.sdkws.MsgDataR\x06modify\"\xa2\x06\n" +
+	"\x06modify\x18\x05 \x01(\v2\x15.server.sdkws.MsgDataR\x06modify\"\xa2\x06\n" +
 	"\aMsgData\x12\x16\n" +
 	"\x06sendID\x18\x01 \x01(\tR\x06sendID\x12\x16\n" +
 	"\x06recvID\x18\x02 \x01(\tR\x06recvID\x12\x18\n" +
@@ -5903,8 +5903,8 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"createTime\x12\x16\n" +
 	"\x06status\x18\x11 \x01(\x05R\x06status\x12\x16\n" +
 	"\x06isRead\x18\x12 \x01(\bR\x06isRead\x12<\n" +
-	"\aoptions\x18\x13 \x03(\v2\".openim.sdkws.MsgData.OptionsEntryR\aoptions\x12G\n" +
-	"\x0fofflinePushInfo\x18\x14 \x01(\v2\x1d.openim.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12\"\n" +
+	"\aoptions\x18\x13 \x03(\v2\".server.sdkws.MsgData.OptionsEntryR\aoptions\x12G\n" +
+	"\x0fofflinePushInfo\x18\x14 \x01(\v2\x1d.server.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12\"\n" +
 	"\fatUserIDList\x18\x15 \x03(\tR\fatUserIDList\x12\"\n" +
 	"\fattachedInfo\x18\x16 \x01(\tR\fattachedInfo\x12\x0e\n" +
 	"\x02ex\x18\x17 \x01(\tR\x02ex\x1a:\n" +
@@ -5912,14 +5912,14 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
 	"\x05value\x18\x02 \x01(\bR\x05value:\x028\x01\"\xd4\x02\n" +
 	"\fPushMessages\x128\n" +
-	"\x04msgs\x18\x01 \x03(\v2$.openim.sdkws.PushMessages.MsgsEntryR\x04msgs\x12\\\n" +
-	"\x10notificationMsgs\x18\x02 \x03(\v20.openim.sdkws.PushMessages.NotificationMsgsEntryR\x10notificationMsgs\x1aO\n" +
+	"\x04msgs\x18\x01 \x03(\v2$.server.sdkws.PushMessages.MsgsEntryR\x04msgs\x12\\\n" +
+	"\x10notificationMsgs\x18\x02 \x03(\v20.server.sdkws.PushMessages.NotificationMsgsEntryR\x10notificationMsgs\x1aO\n" +
 	"\tMsgsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12,\n" +
-	"\x05value\x18\x02 \x01(\v2\x16.openim.sdkws.PullMsgsR\x05value:\x028\x01\x1a[\n" +
+	"\x05value\x18\x02 \x01(\v2\x16.server.sdkws.PullMsgsR\x05value:\x028\x01\x1a[\n" +
 	"\x15NotificationMsgsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12,\n" +
-	"\x05value\x18\x02 \x01(\v2\x16.openim.sdkws.PullMsgsR\x05value:\x028\x01\"\xb5\x01\n" +
+	"\x05value\x18\x02 \x01(\v2\x16.server.sdkws.PullMsgsR\x05value:\x028\x01\"\xb5\x01\n" +
 	"\x0fOfflinePushInfo\x12\x14\n" +
 	"\x05title\x18\x01 \x01(\tR\x05title\x12\x12\n" +
 	"\x04desc\x18\x02 \x01(\tR\x04desc\x12\x0e\n" +
@@ -5936,127 +5936,127 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"jsonDetail\x18\x03 \x01(\tR\n" +
 	"jsonDetail\"\x94\x03\n" +
 	"\x10GroupCreatedTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x129\n" +
-	"\x06opUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12A\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x129\n" +
+	"\x06opUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12A\n" +
 	"\n" +
-	"memberList\x18\x03 \x03(\v2!.openim.sdkws.GroupMemberFullInfoR\n" +
+	"memberList\x18\x03 \x03(\v2!.server.sdkws.GroupMemberFullInfoR\n" +
 	"memberList\x12$\n" +
 	"\roperationTime\x18\x04 \x01(\x03R\roperationTime\x12I\n" +
-	"\x0egroupOwnerUser\x18\x05 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x0egroupOwnerUser\x12.\n" +
+	"\x0egroupOwnerUser\x18\x05 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x0egroupOwnerUser\x12.\n" +
 	"\x12groupMemberVersion\x18\x06 \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\a \x01(\tR\x14groupMemberVersionID\"\xfc\x01\n" +
 	"\x10GroupInfoSetTips\x129\n" +
-	"\x06opUser\x18\x01 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12\x1a\n" +
+	"\x06opUser\x18\x01 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12\x1a\n" +
 	"\bmuteTime\x18\x02 \x01(\x03R\bmuteTime\x12-\n" +
-	"\x05group\x18\x03 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x12.\n" +
+	"\x05group\x18\x03 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x12.\n" +
 	"\x12groupMemberVersion\x18\x04 \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\x05 \x01(\tR\x14groupMemberVersionID\"\xe4\x01\n" +
 	"\x14GroupInfoSetNameTips\x129\n" +
-	"\x06opUser\x18\x01 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12-\n" +
-	"\x05group\x18\x02 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x12.\n" +
+	"\x06opUser\x18\x01 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12-\n" +
+	"\x05group\x18\x02 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x12.\n" +
 	"\x12groupMemberVersion\x18\x03 \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\x04 \x01(\tR\x14groupMemberVersionID\"\xec\x01\n" +
 	"\x1cGroupInfoSetAnnouncementTips\x129\n" +
-	"\x06opUser\x18\x01 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12-\n" +
-	"\x05group\x18\x02 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x12.\n" +
+	"\x06opUser\x18\x01 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12-\n" +
+	"\x05group\x18\x02 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x12.\n" +
 	"\x12groupMemberVersion\x18\x03 \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\x04 \x01(\tR\x14groupMemberVersionID\"\xe7\x01\n" +
 	"\x18JoinGroupApplicationTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x12:\n" +
-	"\tapplicant\x18\x02 \x01(\v2\x1c.openim.sdkws.PublicUserInfoR\tapplicant\x12\x16\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x12:\n" +
+	"\tapplicant\x18\x02 \x01(\v2\x1c.server.sdkws.PublicUserInfoR\tapplicant\x12\x16\n" +
 	"\x06reqMsg\x18\x03 \x01(\tR\x06reqMsg\x12\x12\n" +
 	"\x04uuid\x18\x04 \x01(\tR\x04uuid\x124\n" +
-	"\arequest\x18\x05 \x01(\v2\x1a.openim.sdkws.GroupRequestR\arequest\"\x88\x02\n" +
+	"\arequest\x18\x05 \x01(\v2\x1a.server.sdkws.GroupRequestR\arequest\"\x88\x02\n" +
 	"\x0eMemberQuitTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x12=\n" +
-	"\bquitUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\bquitUser\x12$\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x12=\n" +
+	"\bquitUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\bquitUser\x12$\n" +
 	"\roperationTime\x18\x03 \x01(\x03R\roperationTime\x12.\n" +
 	"\x12groupMemberVersion\x18\x04 \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\x05 \x01(\tR\x14groupMemberVersionID\"\x90\x02\n" +
 	"\x1cGroupApplicationAcceptedTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x129\n" +
-	"\x06opUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12\x1c\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x129\n" +
+	"\x06opUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12\x1c\n" +
 	"\thandleMsg\x18\x04 \x01(\tR\thandleMsg\x12\x1e\n" +
 	"\n" +
 	"receiverAs\x18\x05 \x01(\x05R\n" +
 	"receiverAs\x12\x12\n" +
 	"\x04uuid\x18\x06 \x01(\tR\x04uuid\x124\n" +
-	"\arequest\x18\a \x01(\v2\x1a.openim.sdkws.GroupRequestR\arequest\"\x90\x02\n" +
+	"\arequest\x18\a \x01(\v2\x1a.server.sdkws.GroupRequestR\arequest\"\x90\x02\n" +
 	"\x1cGroupApplicationRejectedTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x129\n" +
-	"\x06opUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12\x1c\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x129\n" +
+	"\x06opUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12\x1c\n" +
 	"\thandleMsg\x18\x04 \x01(\tR\thandleMsg\x12\x1e\n" +
 	"\n" +
 	"receiverAs\x18\x05 \x01(\x05R\n" +
 	"receiverAs\x12\x12\n" +
 	"\x04uuid\x18\x06 \x01(\tR\x04uuid\x124\n" +
-	"\arequest\x18\a \x01(\v2\x1a.openim.sdkws.GroupRequestR\arequest\"\xcf\x03\n" +
+	"\arequest\x18\a \x01(\v2\x1a.server.sdkws.GroupRequestR\arequest\"\xcf\x03\n" +
 	"\x19GroupOwnerTransferredTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x129\n" +
-	"\x06opUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12G\n" +
-	"\rnewGroupOwner\x18\x03 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\rnewGroupOwner\x12$\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x129\n" +
+	"\x06opUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12G\n" +
+	"\rnewGroupOwner\x18\x03 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\rnewGroupOwner\x12$\n" +
 	"\roldGroupOwner\x18\x04 \x01(\tR\roldGroupOwner\x12$\n" +
 	"\roperationTime\x18\x05 \x01(\x03R\roperationTime\x12O\n" +
-	"\x11oldGroupOwnerInfo\x18\x06 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x11oldGroupOwnerInfo\x12.\n" +
+	"\x11oldGroupOwnerInfo\x18\x06 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x11oldGroupOwnerInfo\x12.\n" +
 	"\x12groupMemberVersion\x18\a \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\b \x01(\tR\x14groupMemberVersionID\"\xd1\x02\n" +
 	"\x10MemberKickedTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x129\n" +
-	"\x06opUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12I\n" +
-	"\x0ekickedUserList\x18\x03 \x03(\v2!.openim.sdkws.GroupMemberFullInfoR\x0ekickedUserList\x12$\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x129\n" +
+	"\x06opUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12I\n" +
+	"\x0ekickedUserList\x18\x03 \x03(\v2!.server.sdkws.GroupMemberFullInfoR\x0ekickedUserList\x12$\n" +
 	"\roperationTime\x18\x04 \x01(\x03R\roperationTime\x12.\n" +
 	"\x12groupMemberVersion\x18\x05 \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\x06 \x01(\tR\x14groupMemberVersionID\"\x99\x03\n" +
 	"\x11MemberInvitedTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x129\n" +
-	"\x06opUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12K\n" +
-	"\x0finvitedUserList\x18\x03 \x03(\v2!.openim.sdkws.GroupMemberFullInfoR\x0finvitedUserList\x12$\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x129\n" +
+	"\x06opUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12K\n" +
+	"\x0finvitedUserList\x18\x03 \x03(\v2!.server.sdkws.GroupMemberFullInfoR\x0finvitedUserList\x12$\n" +
 	"\roperationTime\x18\x04 \x01(\x03R\roperationTime\x12.\n" +
 	"\x12groupMemberVersion\x18\x05 \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\x06 \x01(\tR\x14groupMemberVersionID\x12C\n" +
-	"\vinviterUser\x18\a \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\vinviterUser\"\x8f\x02\n" +
+	"\vinviterUser\x18\a \x01(\v2!.server.sdkws.GroupMemberFullInfoR\vinviterUser\"\x8f\x02\n" +
 	"\x0fMemberEnterTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x12C\n" +
-	"\ventrantUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\ventrantUser\x12$\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x12C\n" +
+	"\ventrantUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\ventrantUser\x12$\n" +
 	"\roperationTime\x18\x03 \x01(\x03R\roperationTime\x12.\n" +
 	"\x12groupMemberVersion\x18\x05 \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\x06 \x01(\tR\x14groupMemberVersionID\"\xa4\x01\n" +
 	"\x12GroupDismissedTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x129\n" +
-	"\x06opUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12$\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x129\n" +
+	"\x06opUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12$\n" +
 	"\roperationTime\x18\x03 \x01(\x03R\roperationTime\"\xef\x02\n" +
 	"\x14GroupMemberMutedTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x129\n" +
-	"\x06opUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12$\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x129\n" +
+	"\x06opUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12$\n" +
 	"\roperationTime\x18\x03 \x01(\x03R\roperationTime\x12?\n" +
-	"\tmutedUser\x18\x04 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\tmutedUser\x12\"\n" +
+	"\tmutedUser\x18\x04 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\tmutedUser\x12\"\n" +
 	"\fmutedSeconds\x18\x05 \x01(\rR\fmutedSeconds\x12.\n" +
 	"\x12groupMemberVersion\x18\x06 \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\a \x01(\tR\x14groupMemberVersionID\"\xd1\x02\n" +
 	"\x1aGroupMemberCancelMutedTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x129\n" +
-	"\x06opUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12$\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x129\n" +
+	"\x06opUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12$\n" +
 	"\roperationTime\x18\x03 \x01(\x03R\roperationTime\x12?\n" +
-	"\tmutedUser\x18\x04 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\tmutedUser\x12.\n" +
+	"\tmutedUser\x18\x04 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\tmutedUser\x12.\n" +
 	"\x12groupMemberVersion\x18\x05 \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\x06 \x01(\tR\x14groupMemberVersionID\"\x84\x02\n" +
 	"\x0eGroupMutedTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x129\n" +
-	"\x06opUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12$\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x129\n" +
+	"\x06opUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12$\n" +
 	"\roperationTime\x18\x03 \x01(\x03R\roperationTime\x12.\n" +
 	"\x12groupMemberVersion\x18\x04 \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\x05 \x01(\tR\x14groupMemberVersionID\"\x8a\x02\n" +
 	"\x14GroupCancelMutedTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x129\n" +
-	"\x06opUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12$\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x129\n" +
+	"\x06opUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12$\n" +
 	"\roperationTime\x18\x03 \x01(\x03R\roperationTime\x12.\n" +
 	"\x12groupMemberVersion\x18\x04 \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\x05 \x01(\tR\x14groupMemberVersionID\"\xfd\x02\n" +
 	"\x16GroupMemberInfoSetTips\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x129\n" +
-	"\x06opUser\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06opUser\x12$\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x129\n" +
+	"\x06opUser\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06opUser\x12$\n" +
 	"\roperationTime\x18\x03 \x01(\x03R\roperationTime\x12C\n" +
-	"\vchangedUser\x18\x04 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\vchangedUser\x12.\n" +
+	"\vchangedUser\x18\x04 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\vchangedUser\x12.\n" +
 	"\x12groupMemberVersion\x18\x05 \x01(\x04R\x12groupMemberVersion\x122\n" +
 	"\x14groupMemberVersionID\x18\x06 \x01(\tR\x14groupMemberVersionID\x12*\n" +
 	"\x10groupSortVersion\x18\a \x01(\x04R\x10groupSortVersion\"k\n" +
@@ -6072,34 +6072,34 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"fromUserID\x12\x1a\n" +
 	"\btoUserID\x18\x02 \x01(\tR\btoUserID\"\x8e\x01\n" +
 	"\x15FriendApplicationTips\x12>\n" +
-	"\ffromToUserID\x18\x01 \x01(\v2\x1a.openim.sdkws.FromToUserIDR\ffromToUserID\x125\n" +
-	"\arequest\x18\x02 \x01(\v2\x1b.openim.sdkws.FriendRequestR\arequest\"\x84\x02\n" +
+	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\x125\n" +
+	"\arequest\x18\x02 \x01(\v2\x1b.server.sdkws.FriendRequestR\arequest\"\x84\x02\n" +
 	"\x1dFriendApplicationApprovedTips\x12>\n" +
-	"\ffromToUserID\x18\x01 \x01(\v2\x1a.openim.sdkws.FromToUserIDR\ffromToUserID\x12\x1c\n" +
+	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\x12\x1c\n" +
 	"\thandleMsg\x18\x02 \x01(\tR\thandleMsg\x12$\n" +
 	"\rfriendVersion\x18\x03 \x01(\x04R\rfriendVersion\x12(\n" +
 	"\x0ffriendVersionID\x18\x04 \x01(\tR\x0ffriendVersionID\x125\n" +
-	"\arequest\x18\x05 \x01(\v2\x1b.openim.sdkws.FriendRequestR\arequest\"\xb4\x01\n" +
+	"\arequest\x18\x05 \x01(\v2\x1b.server.sdkws.FriendRequestR\arequest\"\xb4\x01\n" +
 	"\x1dFriendApplicationRejectedTips\x12>\n" +
-	"\ffromToUserID\x18\x01 \x01(\v2\x1a.openim.sdkws.FromToUserIDR\ffromToUserID\x12\x1c\n" +
+	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\x12\x1c\n" +
 	"\thandleMsg\x18\x02 \x01(\tR\thandleMsg\x125\n" +
-	"\arequest\x18\x03 \x01(\v2\x1b.openim.sdkws.FriendRequestR\arequest\"\xef\x01\n" +
+	"\arequest\x18\x03 \x01(\v2\x1b.server.sdkws.FriendRequestR\arequest\"\xef\x01\n" +
 	"\x0fFriendAddedTips\x120\n" +
-	"\x06friend\x18\x01 \x01(\v2\x18.openim.sdkws.FriendInfoR\x06friend\x12$\n" +
+	"\x06friend\x18\x01 \x01(\v2\x18.server.sdkws.FriendInfoR\x06friend\x12$\n" +
 	"\roperationTime\x18\x02 \x01(\x03R\roperationTime\x124\n" +
-	"\x06opUser\x18\x03 \x01(\v2\x1c.openim.sdkws.PublicUserInfoR\x06opUser\x12$\n" +
+	"\x06opUser\x18\x03 \x01(\v2\x1c.server.sdkws.PublicUserInfoR\x06opUser\x12$\n" +
 	"\rfriendVersion\x18\x04 \x01(\x04R\rfriendVersion\x12(\n" +
 	"\x0ffriendVersionID\x18\x05 \x01(\tR\x0ffriendVersionID\"\xa3\x01\n" +
 	"\x11FriendDeletedTips\x12>\n" +
-	"\ffromToUserID\x18\x01 \x01(\v2\x1a.openim.sdkws.FromToUserIDR\ffromToUserID\x12$\n" +
+	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\x12$\n" +
 	"\rfriendVersion\x18\x02 \x01(\x04R\rfriendVersion\x12(\n" +
 	"\x0ffriendVersionID\x18\x03 \x01(\tR\x0ffriendVersionID\"P\n" +
 	"\x0eBlackAddedTips\x12>\n" +
-	"\ffromToUserID\x18\x01 \x01(\v2\x1a.openim.sdkws.FromToUserIDR\ffromToUserID\"R\n" +
+	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\"R\n" +
 	"\x10BlackDeletedTips\x12>\n" +
-	"\ffromToUserID\x18\x01 \x01(\v2\x1a.openim.sdkws.FromToUserIDR\ffromToUserID\"\xd5\x01\n" +
+	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\"\xd5\x01\n" +
 	"\x15FriendInfoChangedTips\x12>\n" +
-	"\ffromToUserID\x18\x01 \x01(\v2\x1a.openim.sdkws.FromToUserIDR\ffromToUserID\x12$\n" +
+	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\x12$\n" +
 	"\rfriendVersion\x18\x02 \x01(\x04R\rfriendVersion\x12(\n" +
 	"\x0ffriendVersionID\x18\x03 \x01(\tR\x0ffriendVersionID\x12,\n" +
 	"\x11friendSortVersion\x18\x04 \x01(\x04R\x11friendSortVersion\"-\n" +
@@ -6211,7 +6211,7 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"showNumber\x18\x02 \x01(\x05R\n" +
 	"showNumber\"\xc5\x01\n" +
 	"\x15FriendsInfoUpdateTips\x12>\n" +
-	"\ffromToUserID\x18\x01 \x01(\v2\x1a.openim.sdkws.FromToUserIDR\ffromToUserID\x12\x1c\n" +
+	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\x12\x1c\n" +
 	"\tfriendIDs\x18\x02 \x03(\tR\tfriendIDs\x12$\n" +
 	"\rfriendVersion\x18\x03 \x01(\x04R\rfriendVersion\x12(\n" +
 	"\x0ffriendVersionID\x18\x04 \x01(\tR\x0ffriendVersionID\"_\n" +
@@ -6219,7 +6219,7 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12,\n" +
 	"\x11onlinePlatformIDs\x18\x02 \x03(\x05R\x11onlinePlatformIDs\"b\n" +
 	"\x17SubUserOnlineStatusTips\x12G\n" +
-	"\vsubscribers\x18\x01 \x03(\v2%.openim.sdkws.SubUserOnlineStatusElemR\vsubscribers\"m\n" +
+	"\vsubscribers\x18\x01 \x03(\v2%.server.sdkws.SubUserOnlineStatusElemR\vsubscribers\"m\n" +
 	"\x13SubUserOnlineStatus\x12(\n" +
 	"\x0fsubscribeUserID\x18\x01 \x03(\tR\x0fsubscribeUserID\x12,\n" +
 	"\x11unsubscribeUserID\x18\x02 \x03(\tR\x11unsubscribeUserID\"\xa5\x01\n" +
@@ -6263,185 +6263,185 @@ func file_sdkws_sdkws_proto_rawDescGZIP() []byte {
 var file_sdkws_sdkws_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
 var file_sdkws_sdkws_proto_msgTypes = make([]protoimpl.MessageInfo, 83)
 var file_sdkws_sdkws_proto_goTypes = []any{
-	(PullOrder)(0),                        // 0: openim.sdkws.PullOrder
-	(*GroupInfo)(nil),                     // 1: openim.sdkws.GroupInfo
-	(*GroupInfoForSet)(nil),               // 2: openim.sdkws.GroupInfoForSet
-	(*GroupMemberFullInfo)(nil),           // 3: openim.sdkws.GroupMemberFullInfo
-	(*PublicUserInfo)(nil),                // 4: openim.sdkws.PublicUserInfo
-	(*UserInfo)(nil),                      // 5: openim.sdkws.UserInfo
-	(*UserInfoWithEx)(nil),                // 6: openim.sdkws.UserInfoWithEx
-	(*FriendInfo)(nil),                    // 7: openim.sdkws.FriendInfo
-	(*BlackInfo)(nil),                     // 8: openim.sdkws.BlackInfo
-	(*GroupRequest)(nil),                  // 9: openim.sdkws.GroupRequest
-	(*FriendRequest)(nil),                 // 10: openim.sdkws.FriendRequest
-	(*PullMessageBySeqsReq)(nil),          // 11: openim.sdkws.PullMessageBySeqsReq
-	(*SeqRange)(nil),                      // 12: openim.sdkws.SeqRange
-	(*PullMsgs)(nil),                      // 13: openim.sdkws.PullMsgs
-	(*PullMessageBySeqsResp)(nil),         // 14: openim.sdkws.PullMessageBySeqsResp
-	(*GetMaxSeqReq)(nil),                  // 15: openim.sdkws.GetMaxSeqReq
-	(*GetMaxSeqResp)(nil),                 // 16: openim.sdkws.GetMaxSeqResp
-	(*UserSendMsgResp)(nil),               // 17: openim.sdkws.UserSendMsgResp
-	(*MsgData)(nil),                       // 18: openim.sdkws.MsgData
-	(*PushMessages)(nil),                  // 19: openim.sdkws.PushMessages
-	(*OfflinePushInfo)(nil),               // 20: openim.sdkws.OfflinePushInfo
-	(*TipsComm)(nil),                      // 21: openim.sdkws.TipsComm
-	(*GroupCreatedTips)(nil),              // 22: openim.sdkws.GroupCreatedTips
-	(*GroupInfoSetTips)(nil),              // 23: openim.sdkws.GroupInfoSetTips
-	(*GroupInfoSetNameTips)(nil),          // 24: openim.sdkws.GroupInfoSetNameTips
-	(*GroupInfoSetAnnouncementTips)(nil),  // 25: openim.sdkws.GroupInfoSetAnnouncementTips
-	(*JoinGroupApplicationTips)(nil),      // 26: openim.sdkws.JoinGroupApplicationTips
-	(*MemberQuitTips)(nil),                // 27: openim.sdkws.MemberQuitTips
-	(*GroupApplicationAcceptedTips)(nil),  // 28: openim.sdkws.GroupApplicationAcceptedTips
-	(*GroupApplicationRejectedTips)(nil),  // 29: openim.sdkws.GroupApplicationRejectedTips
-	(*GroupOwnerTransferredTips)(nil),     // 30: openim.sdkws.GroupOwnerTransferredTips
-	(*MemberKickedTips)(nil),              // 31: openim.sdkws.MemberKickedTips
-	(*MemberInvitedTips)(nil),             // 32: openim.sdkws.MemberInvitedTips
-	(*MemberEnterTips)(nil),               // 33: openim.sdkws.MemberEnterTips
-	(*GroupDismissedTips)(nil),            // 34: openim.sdkws.GroupDismissedTips
-	(*GroupMemberMutedTips)(nil),          // 35: openim.sdkws.GroupMemberMutedTips
-	(*GroupMemberCancelMutedTips)(nil),    // 36: openim.sdkws.GroupMemberCancelMutedTips
-	(*GroupMutedTips)(nil),                // 37: openim.sdkws.GroupMutedTips
-	(*GroupCancelMutedTips)(nil),          // 38: openim.sdkws.GroupCancelMutedTips
-	(*GroupMemberInfoSetTips)(nil),        // 39: openim.sdkws.GroupMemberInfoSetTips
-	(*FriendApplication)(nil),             // 40: openim.sdkws.FriendApplication
-	(*FromToUserID)(nil),                  // 41: openim.sdkws.FromToUserID
-	(*FriendApplicationTips)(nil),         // 42: openim.sdkws.FriendApplicationTips
-	(*FriendApplicationApprovedTips)(nil), // 43: openim.sdkws.FriendApplicationApprovedTips
-	(*FriendApplicationRejectedTips)(nil), // 44: openim.sdkws.FriendApplicationRejectedTips
-	(*FriendAddedTips)(nil),               // 45: openim.sdkws.FriendAddedTips
-	(*FriendDeletedTips)(nil),             // 46: openim.sdkws.FriendDeletedTips
-	(*BlackAddedTips)(nil),                // 47: openim.sdkws.BlackAddedTips
-	(*BlackDeletedTips)(nil),              // 48: openim.sdkws.BlackDeletedTips
-	(*FriendInfoChangedTips)(nil),         // 49: openim.sdkws.FriendInfoChangedTips
-	(*UserInfoUpdatedTips)(nil),           // 50: openim.sdkws.UserInfoUpdatedTips
-	(*UserStatusChangeTips)(nil),          // 51: openim.sdkws.UserStatusChangeTips
-	(*UserCommandAddTips)(nil),            // 52: openim.sdkws.UserCommandAddTips
-	(*UserCommandUpdateTips)(nil),         // 53: openim.sdkws.UserCommandUpdateTips
-	(*UserCommandDeleteTips)(nil),         // 54: openim.sdkws.UserCommandDeleteTips
-	(*ConversationUpdateTips)(nil),        // 55: openim.sdkws.ConversationUpdateTips
-	(*ConversationSetPrivateTips)(nil),    // 56: openim.sdkws.ConversationSetPrivateTips
-	(*ConversationHasReadTips)(nil),       // 57: openim.sdkws.ConversationHasReadTips
-	(*NotificationElem)(nil),              // 58: openim.sdkws.NotificationElem
-	(*Seqs)(nil),                          // 59: openim.sdkws.seqs
-	(*DeleteMessageTips)(nil),             // 60: openim.sdkws.DeleteMessageTips
-	(*RevokeMsgTips)(nil),                 // 61: openim.sdkws.RevokeMsgTips
-	(*MessageRevokedContent)(nil),         // 62: openim.sdkws.MessageRevokedContent
-	(*ClearConversationTips)(nil),         // 63: openim.sdkws.ClearConversationTips
-	(*DeleteMsgsTips)(nil),                // 64: openim.sdkws.DeleteMsgsTips
-	(*MarkAsReadTips)(nil),                // 65: openim.sdkws.MarkAsReadTips
-	(*SetAppBackgroundStatusReq)(nil),     // 66: openim.sdkws.SetAppBackgroundStatusReq
-	(*SetAppBackgroundStatusResp)(nil),    // 67: openim.sdkws.SetAppBackgroundStatusResp
-	(*ProcessUserCommand)(nil),            // 68: openim.sdkws.ProcessUserCommand
-	(*RequestPagination)(nil),             // 69: openim.sdkws.RequestPagination
-	(*FriendsInfoUpdateTips)(nil),         // 70: openim.sdkws.FriendsInfoUpdateTips
-	(*SubUserOnlineStatusElem)(nil),       // 71: openim.sdkws.SubUserOnlineStatusElem
-	(*SubUserOnlineStatusTips)(nil),       // 72: openim.sdkws.SubUserOnlineStatusTips
-	(*SubUserOnlineStatus)(nil),           // 73: openim.sdkws.SubUserOnlineStatus
-	(*StreamMsgTips)(nil),                 // 74: openim.sdkws.StreamMsgTips
-	(*ModifyMsgTips)(nil),                 // 75: openim.sdkws.ModifyMsgTips
-	(*ConversationDeleteTips)(nil),        // 76: openim.sdkws.ConversationDeleteTips
-	nil,                                   // 77: openim.sdkws.PullMessageBySeqsResp.MsgsEntry
-	nil,                                   // 78: openim.sdkws.PullMessageBySeqsResp.NotificationMsgsEntry
-	nil,                                   // 79: openim.sdkws.GetMaxSeqResp.MaxSeqsEntry
-	nil,                                   // 80: openim.sdkws.GetMaxSeqResp.MinSeqsEntry
-	nil,                                   // 81: openim.sdkws.MsgData.OptionsEntry
-	nil,                                   // 82: openim.sdkws.PushMessages.MsgsEntry
-	nil,                                   // 83: openim.sdkws.PushMessages.NotificationMsgsEntry
-	(*wrapperspb.StringValue)(nil),        // 84: openim.protobuf.StringValue
-	(*wrapperspb.Int32Value)(nil),         // 85: openim.protobuf.Int32Value
+	(PullOrder)(0),                        // 0: server.sdkws.PullOrder
+	(*GroupInfo)(nil),                     // 1: server.sdkws.GroupInfo
+	(*GroupInfoForSet)(nil),               // 2: server.sdkws.GroupInfoForSet
+	(*GroupMemberFullInfo)(nil),           // 3: server.sdkws.GroupMemberFullInfo
+	(*PublicUserInfo)(nil),                // 4: server.sdkws.PublicUserInfo
+	(*UserInfo)(nil),                      // 5: server.sdkws.UserInfo
+	(*UserInfoWithEx)(nil),                // 6: server.sdkws.UserInfoWithEx
+	(*FriendInfo)(nil),                    // 7: server.sdkws.FriendInfo
+	(*BlackInfo)(nil),                     // 8: server.sdkws.BlackInfo
+	(*GroupRequest)(nil),                  // 9: server.sdkws.GroupRequest
+	(*FriendRequest)(nil),                 // 10: server.sdkws.FriendRequest
+	(*PullMessageBySeqsReq)(nil),          // 11: server.sdkws.PullMessageBySeqsReq
+	(*SeqRange)(nil),                      // 12: server.sdkws.SeqRange
+	(*PullMsgs)(nil),                      // 13: server.sdkws.PullMsgs
+	(*PullMessageBySeqsResp)(nil),         // 14: server.sdkws.PullMessageBySeqsResp
+	(*GetMaxSeqReq)(nil),                  // 15: server.sdkws.GetMaxSeqReq
+	(*GetMaxSeqResp)(nil),                 // 16: server.sdkws.GetMaxSeqResp
+	(*UserSendMsgResp)(nil),               // 17: server.sdkws.UserSendMsgResp
+	(*MsgData)(nil),                       // 18: server.sdkws.MsgData
+	(*PushMessages)(nil),                  // 19: server.sdkws.PushMessages
+	(*OfflinePushInfo)(nil),               // 20: server.sdkws.OfflinePushInfo
+	(*TipsComm)(nil),                      // 21: server.sdkws.TipsComm
+	(*GroupCreatedTips)(nil),              // 22: server.sdkws.GroupCreatedTips
+	(*GroupInfoSetTips)(nil),              // 23: server.sdkws.GroupInfoSetTips
+	(*GroupInfoSetNameTips)(nil),          // 24: server.sdkws.GroupInfoSetNameTips
+	(*GroupInfoSetAnnouncementTips)(nil),  // 25: server.sdkws.GroupInfoSetAnnouncementTips
+	(*JoinGroupApplicationTips)(nil),      // 26: server.sdkws.JoinGroupApplicationTips
+	(*MemberQuitTips)(nil),                // 27: server.sdkws.MemberQuitTips
+	(*GroupApplicationAcceptedTips)(nil),  // 28: server.sdkws.GroupApplicationAcceptedTips
+	(*GroupApplicationRejectedTips)(nil),  // 29: server.sdkws.GroupApplicationRejectedTips
+	(*GroupOwnerTransferredTips)(nil),     // 30: server.sdkws.GroupOwnerTransferredTips
+	(*MemberKickedTips)(nil),              // 31: server.sdkws.MemberKickedTips
+	(*MemberInvitedTips)(nil),             // 32: server.sdkws.MemberInvitedTips
+	(*MemberEnterTips)(nil),               // 33: server.sdkws.MemberEnterTips
+	(*GroupDismissedTips)(nil),            // 34: server.sdkws.GroupDismissedTips
+	(*GroupMemberMutedTips)(nil),          // 35: server.sdkws.GroupMemberMutedTips
+	(*GroupMemberCancelMutedTips)(nil),    // 36: server.sdkws.GroupMemberCancelMutedTips
+	(*GroupMutedTips)(nil),                // 37: server.sdkws.GroupMutedTips
+	(*GroupCancelMutedTips)(nil),          // 38: server.sdkws.GroupCancelMutedTips
+	(*GroupMemberInfoSetTips)(nil),        // 39: server.sdkws.GroupMemberInfoSetTips
+	(*FriendApplication)(nil),             // 40: server.sdkws.FriendApplication
+	(*FromToUserID)(nil),                  // 41: server.sdkws.FromToUserID
+	(*FriendApplicationTips)(nil),         // 42: server.sdkws.FriendApplicationTips
+	(*FriendApplicationApprovedTips)(nil), // 43: server.sdkws.FriendApplicationApprovedTips
+	(*FriendApplicationRejectedTips)(nil), // 44: server.sdkws.FriendApplicationRejectedTips
+	(*FriendAddedTips)(nil),               // 45: server.sdkws.FriendAddedTips
+	(*FriendDeletedTips)(nil),             // 46: server.sdkws.FriendDeletedTips
+	(*BlackAddedTips)(nil),                // 47: server.sdkws.BlackAddedTips
+	(*BlackDeletedTips)(nil),              // 48: server.sdkws.BlackDeletedTips
+	(*FriendInfoChangedTips)(nil),         // 49: server.sdkws.FriendInfoChangedTips
+	(*UserInfoUpdatedTips)(nil),           // 50: server.sdkws.UserInfoUpdatedTips
+	(*UserStatusChangeTips)(nil),          // 51: server.sdkws.UserStatusChangeTips
+	(*UserCommandAddTips)(nil),            // 52: server.sdkws.UserCommandAddTips
+	(*UserCommandUpdateTips)(nil),         // 53: server.sdkws.UserCommandUpdateTips
+	(*UserCommandDeleteTips)(nil),         // 54: server.sdkws.UserCommandDeleteTips
+	(*ConversationUpdateTips)(nil),        // 55: server.sdkws.ConversationUpdateTips
+	(*ConversationSetPrivateTips)(nil),    // 56: server.sdkws.ConversationSetPrivateTips
+	(*ConversationHasReadTips)(nil),       // 57: server.sdkws.ConversationHasReadTips
+	(*NotificationElem)(nil),              // 58: server.sdkws.NotificationElem
+	(*Seqs)(nil),                          // 59: server.sdkws.seqs
+	(*DeleteMessageTips)(nil),             // 60: server.sdkws.DeleteMessageTips
+	(*RevokeMsgTips)(nil),                 // 61: server.sdkws.RevokeMsgTips
+	(*MessageRevokedContent)(nil),         // 62: server.sdkws.MessageRevokedContent
+	(*ClearConversationTips)(nil),         // 63: server.sdkws.ClearConversationTips
+	(*DeleteMsgsTips)(nil),                // 64: server.sdkws.DeleteMsgsTips
+	(*MarkAsReadTips)(nil),                // 65: server.sdkws.MarkAsReadTips
+	(*SetAppBackgroundStatusReq)(nil),     // 66: server.sdkws.SetAppBackgroundStatusReq
+	(*SetAppBackgroundStatusResp)(nil),    // 67: server.sdkws.SetAppBackgroundStatusResp
+	(*ProcessUserCommand)(nil),            // 68: server.sdkws.ProcessUserCommand
+	(*RequestPagination)(nil),             // 69: server.sdkws.RequestPagination
+	(*FriendsInfoUpdateTips)(nil),         // 70: server.sdkws.FriendsInfoUpdateTips
+	(*SubUserOnlineStatusElem)(nil),       // 71: server.sdkws.SubUserOnlineStatusElem
+	(*SubUserOnlineStatusTips)(nil),       // 72: server.sdkws.SubUserOnlineStatusTips
+	(*SubUserOnlineStatus)(nil),           // 73: server.sdkws.SubUserOnlineStatus
+	(*StreamMsgTips)(nil),                 // 74: server.sdkws.StreamMsgTips
+	(*ModifyMsgTips)(nil),                 // 75: server.sdkws.ModifyMsgTips
+	(*ConversationDeleteTips)(nil),        // 76: server.sdkws.ConversationDeleteTips
+	nil,                                   // 77: server.sdkws.PullMessageBySeqsResp.MsgsEntry
+	nil,                                   // 78: server.sdkws.PullMessageBySeqsResp.NotificationMsgsEntry
+	nil,                                   // 79: server.sdkws.GetMaxSeqResp.MaxSeqsEntry
+	nil,                                   // 80: server.sdkws.GetMaxSeqResp.MinSeqsEntry
+	nil,                                   // 81: server.sdkws.MsgData.OptionsEntry
+	nil,                                   // 82: server.sdkws.PushMessages.MsgsEntry
+	nil,                                   // 83: server.sdkws.PushMessages.NotificationMsgsEntry
+	(*wrapperspb.StringValue)(nil),        // 84: server.protobuf.StringValue
+	(*wrapperspb.Int32Value)(nil),         // 85: server.protobuf.Int32Value
 }
 var file_sdkws_sdkws_proto_depIdxs = []int32{
-	84, // 0: openim.sdkws.GroupInfoForSet.ex:type_name -> openim.protobuf.StringValue
-	85, // 1: openim.sdkws.GroupInfoForSet.needVerification:type_name -> openim.protobuf.Int32Value
-	85, // 2: openim.sdkws.GroupInfoForSet.lookMemberInfo:type_name -> openim.protobuf.Int32Value
-	85, // 3: openim.sdkws.GroupInfoForSet.applyMemberFriend:type_name -> openim.protobuf.Int32Value
-	84, // 4: openim.sdkws.UserInfoWithEx.nickname:type_name -> openim.protobuf.StringValue
-	84, // 5: openim.sdkws.UserInfoWithEx.faceURL:type_name -> openim.protobuf.StringValue
-	84, // 6: openim.sdkws.UserInfoWithEx.ex:type_name -> openim.protobuf.StringValue
-	85, // 7: openim.sdkws.UserInfoWithEx.globalRecvMsgOpt:type_name -> openim.protobuf.Int32Value
-	5,  // 8: openim.sdkws.FriendInfo.friendUser:type_name -> openim.sdkws.UserInfo
-	4,  // 9: openim.sdkws.BlackInfo.blackUserInfo:type_name -> openim.sdkws.PublicUserInfo
-	4,  // 10: openim.sdkws.GroupRequest.userInfo:type_name -> openim.sdkws.PublicUserInfo
-	1,  // 11: openim.sdkws.GroupRequest.groupInfo:type_name -> openim.sdkws.GroupInfo
-	12, // 12: openim.sdkws.PullMessageBySeqsReq.seqRanges:type_name -> openim.sdkws.SeqRange
-	0,  // 13: openim.sdkws.PullMessageBySeqsReq.order:type_name -> openim.sdkws.PullOrder
-	18, // 14: openim.sdkws.PullMsgs.Msgs:type_name -> openim.sdkws.MsgData
-	77, // 15: openim.sdkws.PullMessageBySeqsResp.msgs:type_name -> openim.sdkws.PullMessageBySeqsResp.MsgsEntry
-	78, // 16: openim.sdkws.PullMessageBySeqsResp.notificationMsgs:type_name -> openim.sdkws.PullMessageBySeqsResp.NotificationMsgsEntry
-	79, // 17: openim.sdkws.GetMaxSeqResp.maxSeqs:type_name -> openim.sdkws.GetMaxSeqResp.MaxSeqsEntry
-	80, // 18: openim.sdkws.GetMaxSeqResp.minSeqs:type_name -> openim.sdkws.GetMaxSeqResp.MinSeqsEntry
-	18, // 19: openim.sdkws.UserSendMsgResp.modify:type_name -> openim.sdkws.MsgData
-	81, // 20: openim.sdkws.MsgData.options:type_name -> openim.sdkws.MsgData.OptionsEntry
-	20, // 21: openim.sdkws.MsgData.offlinePushInfo:type_name -> openim.sdkws.OfflinePushInfo
-	82, // 22: openim.sdkws.PushMessages.msgs:type_name -> openim.sdkws.PushMessages.MsgsEntry
-	83, // 23: openim.sdkws.PushMessages.notificationMsgs:type_name -> openim.sdkws.PushMessages.NotificationMsgsEntry
-	1,  // 24: openim.sdkws.GroupCreatedTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 25: openim.sdkws.GroupCreatedTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	3,  // 26: openim.sdkws.GroupCreatedTips.memberList:type_name -> openim.sdkws.GroupMemberFullInfo
-	3,  // 27: openim.sdkws.GroupCreatedTips.groupOwnerUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	3,  // 28: openim.sdkws.GroupInfoSetTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	1,  // 29: openim.sdkws.GroupInfoSetTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 30: openim.sdkws.GroupInfoSetNameTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	1,  // 31: openim.sdkws.GroupInfoSetNameTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 32: openim.sdkws.GroupInfoSetAnnouncementTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	1,  // 33: openim.sdkws.GroupInfoSetAnnouncementTips.group:type_name -> openim.sdkws.GroupInfo
-	1,  // 34: openim.sdkws.JoinGroupApplicationTips.group:type_name -> openim.sdkws.GroupInfo
-	4,  // 35: openim.sdkws.JoinGroupApplicationTips.applicant:type_name -> openim.sdkws.PublicUserInfo
-	9,  // 36: openim.sdkws.JoinGroupApplicationTips.request:type_name -> openim.sdkws.GroupRequest
-	1,  // 37: openim.sdkws.MemberQuitTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 38: openim.sdkws.MemberQuitTips.quitUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	1,  // 39: openim.sdkws.GroupApplicationAcceptedTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 40: openim.sdkws.GroupApplicationAcceptedTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	9,  // 41: openim.sdkws.GroupApplicationAcceptedTips.request:type_name -> openim.sdkws.GroupRequest
-	1,  // 42: openim.sdkws.GroupApplicationRejectedTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 43: openim.sdkws.GroupApplicationRejectedTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	9,  // 44: openim.sdkws.GroupApplicationRejectedTips.request:type_name -> openim.sdkws.GroupRequest
-	1,  // 45: openim.sdkws.GroupOwnerTransferredTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 46: openim.sdkws.GroupOwnerTransferredTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	3,  // 47: openim.sdkws.GroupOwnerTransferredTips.newGroupOwner:type_name -> openim.sdkws.GroupMemberFullInfo
-	3,  // 48: openim.sdkws.GroupOwnerTransferredTips.oldGroupOwnerInfo:type_name -> openim.sdkws.GroupMemberFullInfo
-	1,  // 49: openim.sdkws.MemberKickedTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 50: openim.sdkws.MemberKickedTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	3,  // 51: openim.sdkws.MemberKickedTips.kickedUserList:type_name -> openim.sdkws.GroupMemberFullInfo
-	1,  // 52: openim.sdkws.MemberInvitedTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 53: openim.sdkws.MemberInvitedTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	3,  // 54: openim.sdkws.MemberInvitedTips.invitedUserList:type_name -> openim.sdkws.GroupMemberFullInfo
-	3,  // 55: openim.sdkws.MemberInvitedTips.inviterUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	1,  // 56: openim.sdkws.MemberEnterTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 57: openim.sdkws.MemberEnterTips.entrantUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	1,  // 58: openim.sdkws.GroupDismissedTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 59: openim.sdkws.GroupDismissedTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	1,  // 60: openim.sdkws.GroupMemberMutedTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 61: openim.sdkws.GroupMemberMutedTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	3,  // 62: openim.sdkws.GroupMemberMutedTips.mutedUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	1,  // 63: openim.sdkws.GroupMemberCancelMutedTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 64: openim.sdkws.GroupMemberCancelMutedTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	3,  // 65: openim.sdkws.GroupMemberCancelMutedTips.mutedUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	1,  // 66: openim.sdkws.GroupMutedTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 67: openim.sdkws.GroupMutedTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	1,  // 68: openim.sdkws.GroupCancelMutedTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 69: openim.sdkws.GroupCancelMutedTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	1,  // 70: openim.sdkws.GroupMemberInfoSetTips.group:type_name -> openim.sdkws.GroupInfo
-	3,  // 71: openim.sdkws.GroupMemberInfoSetTips.opUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	3,  // 72: openim.sdkws.GroupMemberInfoSetTips.changedUser:type_name -> openim.sdkws.GroupMemberFullInfo
-	41, // 73: openim.sdkws.FriendApplicationTips.fromToUserID:type_name -> openim.sdkws.FromToUserID
-	10, // 74: openim.sdkws.FriendApplicationTips.request:type_name -> openim.sdkws.FriendRequest
-	41, // 75: openim.sdkws.FriendApplicationApprovedTips.fromToUserID:type_name -> openim.sdkws.FromToUserID
-	10, // 76: openim.sdkws.FriendApplicationApprovedTips.request:type_name -> openim.sdkws.FriendRequest
-	41, // 77: openim.sdkws.FriendApplicationRejectedTips.fromToUserID:type_name -> openim.sdkws.FromToUserID
-	10, // 78: openim.sdkws.FriendApplicationRejectedTips.request:type_name -> openim.sdkws.FriendRequest
-	7,  // 79: openim.sdkws.FriendAddedTips.friend:type_name -> openim.sdkws.FriendInfo
-	4,  // 80: openim.sdkws.FriendAddedTips.opUser:type_name -> openim.sdkws.PublicUserInfo
-	41, // 81: openim.sdkws.FriendDeletedTips.fromToUserID:type_name -> openim.sdkws.FromToUserID
-	41, // 82: openim.sdkws.BlackAddedTips.fromToUserID:type_name -> openim.sdkws.FromToUserID
-	41, // 83: openim.sdkws.BlackDeletedTips.fromToUserID:type_name -> openim.sdkws.FromToUserID
-	41, // 84: openim.sdkws.FriendInfoChangedTips.fromToUserID:type_name -> openim.sdkws.FromToUserID
-	41, // 85: openim.sdkws.FriendsInfoUpdateTips.fromToUserID:type_name -> openim.sdkws.FromToUserID
-	71, // 86: openim.sdkws.SubUserOnlineStatusTips.subscribers:type_name -> openim.sdkws.SubUserOnlineStatusElem
-	13, // 87: openim.sdkws.PullMessageBySeqsResp.MsgsEntry.value:type_name -> openim.sdkws.PullMsgs
-	13, // 88: openim.sdkws.PullMessageBySeqsResp.NotificationMsgsEntry.value:type_name -> openim.sdkws.PullMsgs
-	13, // 89: openim.sdkws.PushMessages.MsgsEntry.value:type_name -> openim.sdkws.PullMsgs
-	13, // 90: openim.sdkws.PushMessages.NotificationMsgsEntry.value:type_name -> openim.sdkws.PullMsgs
+	84, // 0: server.sdkws.GroupInfoForSet.ex:type_name -> server.protobuf.StringValue
+	85, // 1: server.sdkws.GroupInfoForSet.needVerification:type_name -> server.protobuf.Int32Value
+	85, // 2: server.sdkws.GroupInfoForSet.lookMemberInfo:type_name -> server.protobuf.Int32Value
+	85, // 3: server.sdkws.GroupInfoForSet.applyMemberFriend:type_name -> server.protobuf.Int32Value
+	84, // 4: server.sdkws.UserInfoWithEx.nickname:type_name -> server.protobuf.StringValue
+	84, // 5: server.sdkws.UserInfoWithEx.faceURL:type_name -> server.protobuf.StringValue
+	84, // 6: server.sdkws.UserInfoWithEx.ex:type_name -> server.protobuf.StringValue
+	85, // 7: server.sdkws.UserInfoWithEx.globalRecvMsgOpt:type_name -> server.protobuf.Int32Value
+	5,  // 8: server.sdkws.FriendInfo.friendUser:type_name -> server.sdkws.UserInfo
+	4,  // 9: server.sdkws.BlackInfo.blackUserInfo:type_name -> server.sdkws.PublicUserInfo
+	4,  // 10: server.sdkws.GroupRequest.userInfo:type_name -> server.sdkws.PublicUserInfo
+	1,  // 11: server.sdkws.GroupRequest.groupInfo:type_name -> server.sdkws.GroupInfo
+	12, // 12: server.sdkws.PullMessageBySeqsReq.seqRanges:type_name -> server.sdkws.SeqRange
+	0,  // 13: server.sdkws.PullMessageBySeqsReq.order:type_name -> server.sdkws.PullOrder
+	18, // 14: server.sdkws.PullMsgs.Msgs:type_name -> server.sdkws.MsgData
+	77, // 15: server.sdkws.PullMessageBySeqsResp.msgs:type_name -> server.sdkws.PullMessageBySeqsResp.MsgsEntry
+	78, // 16: server.sdkws.PullMessageBySeqsResp.notificationMsgs:type_name -> server.sdkws.PullMessageBySeqsResp.NotificationMsgsEntry
+	79, // 17: server.sdkws.GetMaxSeqResp.maxSeqs:type_name -> server.sdkws.GetMaxSeqResp.MaxSeqsEntry
+	80, // 18: server.sdkws.GetMaxSeqResp.minSeqs:type_name -> server.sdkws.GetMaxSeqResp.MinSeqsEntry
+	18, // 19: server.sdkws.UserSendMsgResp.modify:type_name -> server.sdkws.MsgData
+	81, // 20: server.sdkws.MsgData.options:type_name -> server.sdkws.MsgData.OptionsEntry
+	20, // 21: server.sdkws.MsgData.offlinePushInfo:type_name -> server.sdkws.OfflinePushInfo
+	82, // 22: server.sdkws.PushMessages.msgs:type_name -> server.sdkws.PushMessages.MsgsEntry
+	83, // 23: server.sdkws.PushMessages.notificationMsgs:type_name -> server.sdkws.PushMessages.NotificationMsgsEntry
+	1,  // 24: server.sdkws.GroupCreatedTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 25: server.sdkws.GroupCreatedTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	3,  // 26: server.sdkws.GroupCreatedTips.memberList:type_name -> server.sdkws.GroupMemberFullInfo
+	3,  // 27: server.sdkws.GroupCreatedTips.groupOwnerUser:type_name -> server.sdkws.GroupMemberFullInfo
+	3,  // 28: server.sdkws.GroupInfoSetTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	1,  // 29: server.sdkws.GroupInfoSetTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 30: server.sdkws.GroupInfoSetNameTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	1,  // 31: server.sdkws.GroupInfoSetNameTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 32: server.sdkws.GroupInfoSetAnnouncementTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	1,  // 33: server.sdkws.GroupInfoSetAnnouncementTips.group:type_name -> server.sdkws.GroupInfo
+	1,  // 34: server.sdkws.JoinGroupApplicationTips.group:type_name -> server.sdkws.GroupInfo
+	4,  // 35: server.sdkws.JoinGroupApplicationTips.applicant:type_name -> server.sdkws.PublicUserInfo
+	9,  // 36: server.sdkws.JoinGroupApplicationTips.request:type_name -> server.sdkws.GroupRequest
+	1,  // 37: server.sdkws.MemberQuitTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 38: server.sdkws.MemberQuitTips.quitUser:type_name -> server.sdkws.GroupMemberFullInfo
+	1,  // 39: server.sdkws.GroupApplicationAcceptedTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 40: server.sdkws.GroupApplicationAcceptedTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	9,  // 41: server.sdkws.GroupApplicationAcceptedTips.request:type_name -> server.sdkws.GroupRequest
+	1,  // 42: server.sdkws.GroupApplicationRejectedTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 43: server.sdkws.GroupApplicationRejectedTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	9,  // 44: server.sdkws.GroupApplicationRejectedTips.request:type_name -> server.sdkws.GroupRequest
+	1,  // 45: server.sdkws.GroupOwnerTransferredTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 46: server.sdkws.GroupOwnerTransferredTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	3,  // 47: server.sdkws.GroupOwnerTransferredTips.newGroupOwner:type_name -> server.sdkws.GroupMemberFullInfo
+	3,  // 48: server.sdkws.GroupOwnerTransferredTips.oldGroupOwnerInfo:type_name -> server.sdkws.GroupMemberFullInfo
+	1,  // 49: server.sdkws.MemberKickedTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 50: server.sdkws.MemberKickedTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	3,  // 51: server.sdkws.MemberKickedTips.kickedUserList:type_name -> server.sdkws.GroupMemberFullInfo
+	1,  // 52: server.sdkws.MemberInvitedTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 53: server.sdkws.MemberInvitedTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	3,  // 54: server.sdkws.MemberInvitedTips.invitedUserList:type_name -> server.sdkws.GroupMemberFullInfo
+	3,  // 55: server.sdkws.MemberInvitedTips.inviterUser:type_name -> server.sdkws.GroupMemberFullInfo
+	1,  // 56: server.sdkws.MemberEnterTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 57: server.sdkws.MemberEnterTips.entrantUser:type_name -> server.sdkws.GroupMemberFullInfo
+	1,  // 58: server.sdkws.GroupDismissedTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 59: server.sdkws.GroupDismissedTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	1,  // 60: server.sdkws.GroupMemberMutedTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 61: server.sdkws.GroupMemberMutedTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	3,  // 62: server.sdkws.GroupMemberMutedTips.mutedUser:type_name -> server.sdkws.GroupMemberFullInfo
+	1,  // 63: server.sdkws.GroupMemberCancelMutedTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 64: server.sdkws.GroupMemberCancelMutedTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	3,  // 65: server.sdkws.GroupMemberCancelMutedTips.mutedUser:type_name -> server.sdkws.GroupMemberFullInfo
+	1,  // 66: server.sdkws.GroupMutedTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 67: server.sdkws.GroupMutedTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	1,  // 68: server.sdkws.GroupCancelMutedTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 69: server.sdkws.GroupCancelMutedTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	1,  // 70: server.sdkws.GroupMemberInfoSetTips.group:type_name -> server.sdkws.GroupInfo
+	3,  // 71: server.sdkws.GroupMemberInfoSetTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
+	3,  // 72: server.sdkws.GroupMemberInfoSetTips.changedUser:type_name -> server.sdkws.GroupMemberFullInfo
+	41, // 73: server.sdkws.FriendApplicationTips.fromToUserID:type_name -> server.sdkws.FromToUserID
+	10, // 74: server.sdkws.FriendApplicationTips.request:type_name -> server.sdkws.FriendRequest
+	41, // 75: server.sdkws.FriendApplicationApprovedTips.fromToUserID:type_name -> server.sdkws.FromToUserID
+	10, // 76: server.sdkws.FriendApplicationApprovedTips.request:type_name -> server.sdkws.FriendRequest
+	41, // 77: server.sdkws.FriendApplicationRejectedTips.fromToUserID:type_name -> server.sdkws.FromToUserID
+	10, // 78: server.sdkws.FriendApplicationRejectedTips.request:type_name -> server.sdkws.FriendRequest
+	7,  // 79: server.sdkws.FriendAddedTips.friend:type_name -> server.sdkws.FriendInfo
+	4,  // 80: server.sdkws.FriendAddedTips.opUser:type_name -> server.sdkws.PublicUserInfo
+	41, // 81: server.sdkws.FriendDeletedTips.fromToUserID:type_name -> server.sdkws.FromToUserID
+	41, // 82: server.sdkws.BlackAddedTips.fromToUserID:type_name -> server.sdkws.FromToUserID
+	41, // 83: server.sdkws.BlackDeletedTips.fromToUserID:type_name -> server.sdkws.FromToUserID
+	41, // 84: server.sdkws.FriendInfoChangedTips.fromToUserID:type_name -> server.sdkws.FromToUserID
+	41, // 85: server.sdkws.FriendsInfoUpdateTips.fromToUserID:type_name -> server.sdkws.FromToUserID
+	71, // 86: server.sdkws.SubUserOnlineStatusTips.subscribers:type_name -> server.sdkws.SubUserOnlineStatusElem
+	13, // 87: server.sdkws.PullMessageBySeqsResp.MsgsEntry.value:type_name -> server.sdkws.PullMsgs
+	13, // 88: server.sdkws.PullMessageBySeqsResp.NotificationMsgsEntry.value:type_name -> server.sdkws.PullMsgs
+	13, // 89: server.sdkws.PushMessages.MsgsEntry.value:type_name -> server.sdkws.PullMsgs
+	13, // 90: server.sdkws.PushMessages.NotificationMsgsEntry.value:type_name -> server.sdkws.PullMsgs
 	91, // [91:91] is the sub-list for method output_type
 	91, // [91:91] is the sub-list for method input_type
 	91, // [91:91] is the sub-list for extension type_name

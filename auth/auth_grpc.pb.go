@@ -19,13 +19,13 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	Auth_GetAdminToken_FullMethodName    = "/openim.auth.Auth/getAdminToken"
-	Auth_GetUserToken_FullMethodName     = "/openim.auth.Auth/getUserToken"
-	Auth_ForceLogout_FullMethodName      = "/openim.auth.Auth/forceLogout"
-	Auth_ParseToken_FullMethodName       = "/openim.auth.Auth/parseToken"
-	Auth_InvalidateToken_FullMethodName  = "/openim.auth.Auth/invalidateToken"
-	Auth_KickTokens_FullMethodName       = "/openim.auth.Auth/kickTokens"
-	Auth_GetExistingToken_FullMethodName = "/openim.auth.Auth/getExistingToken"
+	Auth_GetAdminToken_FullMethodName    = "/server.auth.Auth/getAdminToken"
+	Auth_GetUserToken_FullMethodName     = "/server.auth.Auth/getUserToken"
+	Auth_ForceLogout_FullMethodName      = "/server.auth.Auth/forceLogout"
+	Auth_ParseToken_FullMethodName       = "/server.auth.Auth/parseToken"
+	Auth_InvalidateToken_FullMethodName  = "/server.auth.Auth/invalidateToken"
+	Auth_KickTokens_FullMethodName       = "/server.auth.Auth/kickTokens"
+	Auth_GetExistingToken_FullMethodName = "/server.auth.Auth/getExistingToken"
 )
 
 // AuthClient is the client API for Auth service.
@@ -326,7 +326,7 @@ func _Auth_GetExistingToken_Handler(srv interface{}, ctx context.Context, dec fu
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var Auth_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "openim.auth.Auth",
+	ServiceName: "server.auth.Auth",
 	HandlerType: (*AuthServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{

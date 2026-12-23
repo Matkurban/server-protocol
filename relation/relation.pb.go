@@ -3176,14 +3176,14 @@ var File_relation_relation_proto protoreflect.FileDescriptor
 
 const file_relation_relation_proto_rawDesc = "" +
 	"\n" +
-	"\x17relation/relation.proto\x12\x0fopenim.relation\x1a\x11sdkws/sdkws.proto\x1a\x1bwrapperspb/wrapperspb.proto\"r\n" +
+	"\x17relation/relation.proto\x12\x0fserver.relation\x1a\x11sdkws/sdkws.proto\x1a\x1bwrapperspb/wrapperspb.proto\"r\n" +
 	"\x17getPaginationFriendsReq\x12?\n" +
 	"\n" +
-	"pagination\x18\x01 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x01 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\x12\x16\n" +
 	"\x06userID\x18\x02 \x01(\tR\x06userID\"l\n" +
 	"\x18getPaginationFriendsResp\x12:\n" +
-	"\vfriendsInfo\x18\x01 \x03(\v2\x18.openim.sdkws.FriendInfoR\vfriendsInfo\x12\x14\n" +
+	"\vfriendsInfo\x18\x01 \x03(\v2\x18.server.sdkws.FriendInfoR\vfriendsInfo\x12\x14\n" +
 	"\x05total\x18\x02 \x01(\x05R\x05total\"y\n" +
 	"\x13applyToAddFriendReq\x12\x1e\n" +
 	"\n" +
@@ -3215,11 +3215,11 @@ const file_relation_relation_proto_rawDesc = "" +
 	"\x1egetPaginationFriendsApplyToReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12?\n" +
 	"\n" +
-	"pagination\x18\x02 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x02 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\x12$\n" +
 	"\rhandleResults\x18\x03 \x03(\x05R\rhandleResults\"|\n" +
 	"\x1fgetPaginationFriendsApplyToResp\x12C\n" +
-	"\x0eFriendRequests\x18\x01 \x03(\v2\x1b.openim.sdkws.FriendRequestR\x0eFriendRequests\x12\x14\n" +
+	"\x0eFriendRequests\x18\x01 \x03(\v2\x1b.server.sdkws.FriendRequestR\x0eFriendRequests\x12\x14\n" +
 	"\x05total\x18\x02 \x01(\x05R\x05total\"Z\n" +
 	"\x1cgetDesignatedFriendsApplyReq\x12\x1e\n" +
 	"\n" +
@@ -3227,7 +3227,7 @@ const file_relation_relation_proto_rawDesc = "" +
 	"fromUserID\x12\x1a\n" +
 	"\btoUserID\x18\x02 \x01(\tR\btoUserID\"d\n" +
 	"\x1dgetDesignatedFriendsApplyResp\x12C\n" +
-	"\x0efriendRequests\x18\x01 \x03(\v2\x1b.openim.sdkws.FriendRequestR\x0efriendRequests\"K\n" +
+	"\x0efriendRequests\x18\x01 \x03(\v2\x1b.server.sdkws.FriendRequestR\x0efriendRequests\"K\n" +
 	"\x1dgetSelfUnhandledApplyCountReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x12\n" +
 	"\x04time\x18\x02 \x01(\x03R\x04time\"6\n" +
@@ -3242,7 +3242,7 @@ const file_relation_relation_proto_rawDesc = "" +
 	"\tversionID\x18\x02 \x01(\tR\tversionID\x12\x12\n" +
 	"\x04full\x18\x03 \x01(\bR\x04full\x12$\n" +
 	"\rdeleteUserIds\x18\x04 \x03(\tR\rdeleteUserIds\x125\n" +
-	"\achanges\x18\x05 \x03(\v2\x1b.openim.sdkws.FriendRequestR\achanges\"s\n" +
+	"\achanges\x18\x05 \x03(\v2\x1b.server.sdkws.FriendRequestR\achanges\"s\n" +
 	"!getIncrementalFriendsApplyFromReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x1c\n" +
 	"\tversionID\x18\x02 \x01(\tR\tversionID\x12\x18\n" +
@@ -3252,12 +3252,12 @@ const file_relation_relation_proto_rawDesc = "" +
 	"\tversionID\x18\x02 \x01(\tR\tversionID\x12\x12\n" +
 	"\x04full\x18\x03 \x01(\bR\x04full\x12$\n" +
 	"\rdeleteUserIds\x18\x04 \x03(\tR\rdeleteUserIds\x125\n" +
-	"\achanges\x18\x05 \x03(\v2\x1b.openim.sdkws.FriendRequestR\achanges\"a\n" +
+	"\achanges\x18\x05 \x03(\v2\x1b.server.sdkws.FriendRequestR\achanges\"a\n" +
 	"\x17getDesignatedFriendsReq\x12 \n" +
 	"\vownerUserID\x18\x01 \x01(\tR\vownerUserID\x12$\n" +
 	"\rfriendUserIDs\x18\x02 \x03(\tR\rfriendUserIDs\"V\n" +
 	"\x18getDesignatedFriendsResp\x12:\n" +
-	"\vfriendsInfo\x18\x01 \x03(\v2\x18.openim.sdkws.FriendInfoR\vfriendsInfo\"a\n" +
+	"\vfriendsInfo\x18\x01 \x03(\v2\x18.server.sdkws.FriendInfoR\vfriendsInfo\"a\n" +
 	"\vaddBlackReq\x12 \n" +
 	"\vownerUserID\x18\x01 \x01(\tR\vownerUserID\x12 \n" +
 	"\vblackUserID\x18\x02 \x01(\tR\vblackUserID\x12\x0e\n" +
@@ -3270,10 +3270,10 @@ const file_relation_relation_proto_rawDesc = "" +
 	"\x16getPaginationBlacksReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12?\n" +
 	"\n" +
-	"pagination\x18\x02 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x02 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\"`\n" +
 	"\x17getPaginationBlacksResp\x12/\n" +
-	"\x06blacks\x18\x01 \x03(\v2\x17.openim.sdkws.BlackInfoR\x06blacks\x12\x14\n" +
+	"\x06blacks\x18\x01 \x03(\v2\x17.server.sdkws.BlackInfoR\x06blacks\x12\x14\n" +
 	"\x05total\x18\x02 \x01(\x05R\x05total\"A\n" +
 	"\visFriendReq\x12\x18\n" +
 	"\auserID1\x18\x01 \x01(\tR\auserID1\x12\x18\n" +
@@ -3303,9 +3303,9 @@ const file_relation_relation_proto_rawDesc = "" +
 	"\x10updateFriendsReq\x12 \n" +
 	"\vownerUserID\x18\x01 \x01(\tR\vownerUserID\x12$\n" +
 	"\rfriendUserIDs\x18\x02 \x03(\tR\rfriendUserIDs\x126\n" +
-	"\bisPinned\x18\x03 \x01(\v2\x1a.openim.protobuf.BoolValueR\bisPinned\x124\n" +
-	"\x06remark\x18\x04 \x01(\v2\x1c.openim.protobuf.StringValueR\x06remark\x12,\n" +
-	"\x02ex\x18\x05 \x01(\v2\x1c.openim.protobuf.StringValueR\x02ex\"\x13\n" +
+	"\bisPinned\x18\x03 \x01(\v2\x1a.server.protobuf.BoolValueR\bisPinned\x124\n" +
+	"\x06remark\x18\x04 \x01(\v2\x1c.server.protobuf.StringValueR\x06remark\x12,\n" +
+	"\x02ex\x18\x05 \x01(\v2\x1c.server.protobuf.StringValueR\x02ex\"\x13\n" +
 	"\x11updateFriendsResp\"r\n" +
 	"\x12setFriendRemarkReq\x12 \n" +
 	"\vownerUserID\x18\x01 \x01(\tR\vownerUserID\x12\"\n" +
@@ -3315,11 +3315,11 @@ const file_relation_relation_proto_rawDesc = "" +
 	" getPaginationFriendsApplyFromReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12?\n" +
 	"\n" +
-	"pagination\x18\x02 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x02 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\x12$\n" +
 	"\rhandleResults\x18\x03 \x03(\x05R\rhandleResults\"~\n" +
 	"!getPaginationFriendsApplyFromResp\x12C\n" +
-	"\x0efriendRequests\x18\x01 \x03(\v2\x1b.openim.sdkws.FriendRequestR\x0efriendRequests\x12\x14\n" +
+	"\x0efriendRequests\x18\x01 \x03(\v2\x1b.server.sdkws.FriendRequestR\x0efriendRequests\x12\x14\n" +
 	"\x05total\x18\x02 \x01(\x05R\x05total\")\n" +
 	"\x0fgetFriendIDsReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\"0\n" +
@@ -3331,13 +3331,13 @@ const file_relation_relation_proto_rawDesc = "" +
 	"userIDList\x18\x02 \x03(\tR\n" +
 	"userIDList\"\xc2\x01\n" +
 	"\x1bgetSpecifiedFriendsInfoInfo\x122\n" +
-	"\buserInfo\x18\x01 \x01(\v2\x16.openim.sdkws.UserInfoR\buserInfo\x128\n" +
+	"\buserInfo\x18\x01 \x01(\v2\x16.server.sdkws.UserInfoR\buserInfo\x128\n" +
 	"\n" +
-	"friendInfo\x18\x02 \x01(\v2\x18.openim.sdkws.FriendInfoR\n" +
+	"friendInfo\x18\x02 \x01(\v2\x18.server.sdkws.FriendInfoR\n" +
 	"friendInfo\x125\n" +
-	"\tblackInfo\x18\x03 \x01(\v2\x17.openim.sdkws.BlackInfoR\tblackInfo\"a\n" +
+	"\tblackInfo\x18\x03 \x01(\v2\x17.server.sdkws.BlackInfoR\tblackInfo\"a\n" +
 	"\x1bgetSpecifiedFriendsInfoResp\x12B\n" +
-	"\x05infos\x18\x01 \x03(\v2,.openim.relation.getSpecifiedFriendsInfoInfoR\x05infos\"j\n" +
+	"\x05infos\x18\x01 \x03(\v2,.server.relation.getSpecifiedFriendsInfoInfoR\x05infos\"j\n" +
 	"\x18getIncrementalFriendsReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x1c\n" +
 	"\tversionID\x18\x02 \x01(\tR\tversionID\x12\x18\n" +
@@ -3347,8 +3347,8 @@ const file_relation_relation_proto_rawDesc = "" +
 	"\tversionID\x18\x02 \x01(\tR\tversionID\x12\x12\n" +
 	"\x04full\x18\x03 \x01(\bR\x04full\x12\x16\n" +
 	"\x06delete\x18\x04 \x03(\tR\x06delete\x120\n" +
-	"\x06insert\x18\x05 \x03(\v2\x18.openim.sdkws.FriendInfoR\x06insert\x120\n" +
-	"\x06update\x18\x06 \x03(\v2\x18.openim.sdkws.FriendInfoR\x06update\x12 \n" +
+	"\x06insert\x18\x05 \x03(\v2\x18.server.sdkws.FriendInfoR\x06insert\x120\n" +
+	"\x06update\x18\x06 \x03(\v2\x18.server.sdkws.FriendInfoR\x06update\x12 \n" +
 	"\vsortVersion\x18\a \x01(\x04R\vsortVersion\"i\n" +
 	"\x17getIncrementalBlacksReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x1c\n" +
@@ -3359,15 +3359,15 @@ const file_relation_relation_proto_rawDesc = "" +
 	"\tversionID\x18\x02 \x01(\tR\tversionID\x12\x12\n" +
 	"\x04full\x18\x03 \x01(\bR\x04full\x12\x16\n" +
 	"\x06delete\x18\x04 \x03(\tR\x06delete\x12/\n" +
-	"\x06insert\x18\x05 \x03(\v2\x17.openim.sdkws.BlackInfoR\x06insert\x12/\n" +
-	"\x06update\x18\x06 \x03(\v2\x17.openim.sdkws.BlackInfoR\x06update\"Y\n" +
+	"\x06insert\x18\x05 \x03(\v2\x17.server.sdkws.BlackInfoR\x06insert\x12/\n" +
+	"\x06update\x18\x06 \x03(\v2\x17.server.sdkws.BlackInfoR\x06update\"Y\n" +
 	"\x15GetSpecifiedBlacksReq\x12 \n" +
 	"\vownerUserID\x18\x01 \x01(\tR\vownerUserID\x12\x1e\n" +
 	"\n" +
 	"userIDList\x18\x02 \x03(\tR\n" +
 	"userIDList\"_\n" +
 	"\x16GetSpecifiedBlacksResp\x12/\n" +
-	"\x06blacks\x18\x01 \x03(\v2\x17.openim.sdkws.BlackInfoR\x06blacks\x12\x14\n" +
+	"\x06blacks\x18\x01 \x03(\v2\x17.server.sdkws.BlackInfoR\x06blacks\x12\x14\n" +
 	"\x05total\x18\x02 \x01(\x05R\x05total\"I\n" +
 	"\x17getFullFriendUserIDsReq\x12\x16\n" +
 	"\x06idHash\x18\x01 \x01(\x04R\x06idHash\x12\x16\n" +
@@ -3379,8 +3379,8 @@ const file_relation_relation_proto_rawDesc = "" +
 	"\auserIDs\x18\x04 \x03(\tR\auserIDs\"\xab\x01\n" +
 	"\x1dnotificationUserInfoUpdateReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x128\n" +
-	"\voldUserInfo\x18\x02 \x01(\v2\x16.openim.sdkws.UserInfoR\voldUserInfo\x128\n" +
-	"\vnewUserInfo\x18\x03 \x01(\v2\x16.openim.sdkws.UserInfoR\vnewUserInfo\" \n" +
+	"\voldUserInfo\x18\x02 \x01(\v2\x16.server.sdkws.UserInfoR\voldUserInfo\x128\n" +
+	"\vnewUserInfo\x18\x03 \x01(\v2\x16.server.sdkws.UserInfoR\vnewUserInfo\" \n" +
 	"\x1enotificationUserInfoUpdateResp\"\x80\x02\n" +
 	"\x0eFriendInfoOnly\x12 \n" +
 	"\vownerUserID\x18\x01 \x01(\tR\vownerUserID\x12\"\n" +
@@ -3397,35 +3397,35 @@ const file_relation_relation_proto_rawDesc = "" +
 	"\vownerUserID\x18\x01 \x01(\tR\vownerUserID\x12$\n" +
 	"\rfriendUserIDs\x18\x02 \x03(\tR\rfriendUserIDs\"V\n" +
 	"\x11getFriendInfoResp\x12A\n" +
-	"\vfriendInfos\x18\x01 \x03(\v2\x1f.openim.relation.FriendInfoOnlyR\vfriendInfos2\x8b\x16\n" +
+	"\vfriendInfos\x18\x01 \x03(\v2\x1f.server.relation.FriendInfoOnlyR\vfriendInfos2\x8b\x16\n" +
 	"\x06friend\x12_\n" +
-	"\x10applyToAddFriend\x12$.openim.relation.applyToAddFriendReq\x1a%.openim.relation.applyToAddFriendResp\x12\x80\x01\n" +
-	"\x1bgetPaginationFriendsApplyTo\x12/.openim.relation.getPaginationFriendsApplyToReq\x1a0.openim.relation.getPaginationFriendsApplyToResp\x12\x86\x01\n" +
-	"\x1dgetPaginationFriendsApplyFrom\x121.openim.relation.getPaginationFriendsApplyFromReq\x1a2.openim.relation.getPaginationFriendsApplyFromResp\x12}\n" +
-	"\x1agetSelfUnhandledApplyCount\x12..openim.relation.getSelfUnhandledApplyCountReq\x1a/.openim.relation.getSelfUnhandledApplyCountResp\x12z\n" +
-	"\x19getDesignatedFriendsApply\x12-.openim.relation.getDesignatedFriendsApplyReq\x1a..openim.relation.getDesignatedFriendsApplyResp\x12\x83\x01\n" +
-	"\x1cgetIncrementalFriendsApplyTo\x120.openim.relation.getIncrementalFriendsApplyToReq\x1a1.openim.relation.getIncrementalFriendsApplyToResp\x12\x89\x01\n" +
-	"\x1egetIncrementalFriendsApplyFrom\x122.openim.relation.getIncrementalFriendsApplyFromReq\x1a3.openim.relation.getIncrementalFriendsApplyFromResp\x12G\n" +
-	"\baddBlack\x12\x1c.openim.relation.addBlackReq\x1a\x1d.openim.relation.addBlackResp\x12P\n" +
-	"\vremoveBlack\x12\x1f.openim.relation.removeBlackReq\x1a .openim.relation.removeBlackResp\x12G\n" +
-	"\bisFriend\x12\x1c.openim.relation.isFriendReq\x1a\x1d.openim.relation.isFriendResp\x12D\n" +
-	"\aisBlack\x12\x1b.openim.relation.isBlackReq\x1a\x1c.openim.relation.isBlackResp\x12h\n" +
-	"\x13getPaginationBlacks\x12'.openim.relation.getPaginationBlacksReq\x1a(.openim.relation.getPaginationBlacksResp\x12e\n" +
-	"\x12GetSpecifiedBlacks\x12&.openim.relation.GetSpecifiedBlacksReq\x1a'.openim.relation.GetSpecifiedBlacksResp\x12S\n" +
-	"\fdeleteFriend\x12 .openim.relation.deleteFriendReq\x1a!.openim.relation.deleteFriendResp\x12e\n" +
-	"\x12respondFriendApply\x12&.openim.relation.respondFriendApplyReq\x1a'.openim.relation.respondFriendApplyResp\x12V\n" +
-	"\rupdateFriends\x12!.openim.relation.updateFriendsReq\x1a\".openim.relation.updateFriendsResp\x12\\\n" +
-	"\x0fsetFriendRemark\x12#.openim.relation.setFriendRemarkReq\x1a$.openim.relation.setFriendRemarkResp\x12T\n" +
-	"\rimportFriends\x12 .openim.relation.importFriendReq\x1a!.openim.relation.importFriendResp\x12k\n" +
-	"\x14getDesignatedFriends\x12(.openim.relation.getDesignatedFriendsReq\x1a).openim.relation.getDesignatedFriendsResp\x12k\n" +
-	"\x14getPaginationFriends\x12(.openim.relation.getPaginationFriendsReq\x1a).openim.relation.getPaginationFriendsResp\x12S\n" +
-	"\fgetFriendIDs\x12 .openim.relation.getFriendIDsReq\x1a!.openim.relation.getFriendIDsResp\x12t\n" +
-	"\x17GetSpecifiedFriendsInfo\x12+.openim.relation.getSpecifiedFriendsInfoReq\x1a,.openim.relation.getSpecifiedFriendsInfoResp\x12n\n" +
-	"\x15getIncrementalFriends\x12).openim.relation.getIncrementalFriendsReq\x1a*.openim.relation.getIncrementalFriendsResp\x12k\n" +
-	"\x14getIncrementalBlacks\x12(.openim.relation.getIncrementalBlacksReq\x1a).openim.relation.getIncrementalBlacksResp\x12k\n" +
-	"\x14getFullFriendUserIDs\x12(.openim.relation.getFullFriendUserIDsReq\x1a).openim.relation.getFullFriendUserIDsResp\x12}\n" +
-	"\x1aNotificationUserInfoUpdate\x12..openim.relation.notificationUserInfoUpdateReq\x1a/.openim.relation.notificationUserInfoUpdateResp\x12V\n" +
-	"\rgetFriendInfo\x12!.openim.relation.getFriendInfoReq\x1a\".openim.relation.getFriendInfoRespB/Z-github.com/Matkurban/server-protocol/relationb\x06proto3"
+	"\x10applyToAddFriend\x12$.server.relation.applyToAddFriendReq\x1a%.server.relation.applyToAddFriendResp\x12\x80\x01\n" +
+	"\x1bgetPaginationFriendsApplyTo\x12/.server.relation.getPaginationFriendsApplyToReq\x1a0.server.relation.getPaginationFriendsApplyToResp\x12\x86\x01\n" +
+	"\x1dgetPaginationFriendsApplyFrom\x121.server.relation.getPaginationFriendsApplyFromReq\x1a2.server.relation.getPaginationFriendsApplyFromResp\x12}\n" +
+	"\x1agetSelfUnhandledApplyCount\x12..server.relation.getSelfUnhandledApplyCountReq\x1a/.server.relation.getSelfUnhandledApplyCountResp\x12z\n" +
+	"\x19getDesignatedFriendsApply\x12-.server.relation.getDesignatedFriendsApplyReq\x1a..server.relation.getDesignatedFriendsApplyResp\x12\x83\x01\n" +
+	"\x1cgetIncrementalFriendsApplyTo\x120.server.relation.getIncrementalFriendsApplyToReq\x1a1.server.relation.getIncrementalFriendsApplyToResp\x12\x89\x01\n" +
+	"\x1egetIncrementalFriendsApplyFrom\x122.server.relation.getIncrementalFriendsApplyFromReq\x1a3.server.relation.getIncrementalFriendsApplyFromResp\x12G\n" +
+	"\baddBlack\x12\x1c.server.relation.addBlackReq\x1a\x1d.server.relation.addBlackResp\x12P\n" +
+	"\vremoveBlack\x12\x1f.server.relation.removeBlackReq\x1a .server.relation.removeBlackResp\x12G\n" +
+	"\bisFriend\x12\x1c.server.relation.isFriendReq\x1a\x1d.server.relation.isFriendResp\x12D\n" +
+	"\aisBlack\x12\x1b.server.relation.isBlackReq\x1a\x1c.server.relation.isBlackResp\x12h\n" +
+	"\x13getPaginationBlacks\x12'.server.relation.getPaginationBlacksReq\x1a(.server.relation.getPaginationBlacksResp\x12e\n" +
+	"\x12GetSpecifiedBlacks\x12&.server.relation.GetSpecifiedBlacksReq\x1a'.server.relation.GetSpecifiedBlacksResp\x12S\n" +
+	"\fdeleteFriend\x12 .server.relation.deleteFriendReq\x1a!.server.relation.deleteFriendResp\x12e\n" +
+	"\x12respondFriendApply\x12&.server.relation.respondFriendApplyReq\x1a'.server.relation.respondFriendApplyResp\x12V\n" +
+	"\rupdateFriends\x12!.server.relation.updateFriendsReq\x1a\".server.relation.updateFriendsResp\x12\\\n" +
+	"\x0fsetFriendRemark\x12#.server.relation.setFriendRemarkReq\x1a$.server.relation.setFriendRemarkResp\x12T\n" +
+	"\rimportFriends\x12 .server.relation.importFriendReq\x1a!.server.relation.importFriendResp\x12k\n" +
+	"\x14getDesignatedFriends\x12(.server.relation.getDesignatedFriendsReq\x1a).server.relation.getDesignatedFriendsResp\x12k\n" +
+	"\x14getPaginationFriends\x12(.server.relation.getPaginationFriendsReq\x1a).server.relation.getPaginationFriendsResp\x12S\n" +
+	"\fgetFriendIDs\x12 .server.relation.getFriendIDsReq\x1a!.server.relation.getFriendIDsResp\x12t\n" +
+	"\x17GetSpecifiedFriendsInfo\x12+.server.relation.getSpecifiedFriendsInfoReq\x1a,.server.relation.getSpecifiedFriendsInfoResp\x12n\n" +
+	"\x15getIncrementalFriends\x12).server.relation.getIncrementalFriendsReq\x1a*.server.relation.getIncrementalFriendsResp\x12k\n" +
+	"\x14getIncrementalBlacks\x12(.server.relation.getIncrementalBlacksReq\x1a).server.relation.getIncrementalBlacksResp\x12k\n" +
+	"\x14getFullFriendUserIDs\x12(.server.relation.getFullFriendUserIDsReq\x1a).server.relation.getFullFriendUserIDsResp\x12}\n" +
+	"\x1aNotificationUserInfoUpdate\x12..server.relation.notificationUserInfoUpdateReq\x1a/.server.relation.notificationUserInfoUpdateResp\x12V\n" +
+	"\rgetFriendInfo\x12!.server.relation.getFriendInfoReq\x1a\".server.relation.getFriendInfoRespB/Z-github.com/Matkurban/server-protocol/relationb\x06proto3"
 
 var (
 	file_relation_relation_proto_rawDescOnce sync.Once
@@ -3441,153 +3441,153 @@ func file_relation_relation_proto_rawDescGZIP() []byte {
 
 var file_relation_relation_proto_msgTypes = make([]protoimpl.MessageInfo, 57)
 var file_relation_relation_proto_goTypes = []any{
-	(*GetPaginationFriendsReq)(nil),            // 0: openim.relation.getPaginationFriendsReq
-	(*GetPaginationFriendsResp)(nil),           // 1: openim.relation.getPaginationFriendsResp
-	(*ApplyToAddFriendReq)(nil),                // 2: openim.relation.applyToAddFriendReq
-	(*ApplyToAddFriendResp)(nil),               // 3: openim.relation.applyToAddFriendResp
-	(*FriendInfo)(nil),                         // 4: openim.relation.friendInfo
-	(*ImportFriendReq)(nil),                    // 5: openim.relation.importFriendReq
-	(*ImportFriendResp)(nil),                   // 6: openim.relation.importFriendResp
-	(*GetPaginationFriendsApplyToReq)(nil),     // 7: openim.relation.getPaginationFriendsApplyToReq
-	(*GetPaginationFriendsApplyToResp)(nil),    // 8: openim.relation.getPaginationFriendsApplyToResp
-	(*GetDesignatedFriendsApplyReq)(nil),       // 9: openim.relation.getDesignatedFriendsApplyReq
-	(*GetDesignatedFriendsApplyResp)(nil),      // 10: openim.relation.getDesignatedFriendsApplyResp
-	(*GetSelfUnhandledApplyCountReq)(nil),      // 11: openim.relation.getSelfUnhandledApplyCountReq
-	(*GetSelfUnhandledApplyCountResp)(nil),     // 12: openim.relation.getSelfUnhandledApplyCountResp
-	(*GetIncrementalFriendsApplyToReq)(nil),    // 13: openim.relation.getIncrementalFriendsApplyToReq
-	(*GetIncrementalFriendsApplyToResp)(nil),   // 14: openim.relation.getIncrementalFriendsApplyToResp
-	(*GetIncrementalFriendsApplyFromReq)(nil),  // 15: openim.relation.getIncrementalFriendsApplyFromReq
-	(*GetIncrementalFriendsApplyFromResp)(nil), // 16: openim.relation.getIncrementalFriendsApplyFromResp
-	(*GetDesignatedFriendsReq)(nil),            // 17: openim.relation.getDesignatedFriendsReq
-	(*GetDesignatedFriendsResp)(nil),           // 18: openim.relation.getDesignatedFriendsResp
-	(*AddBlackReq)(nil),                        // 19: openim.relation.addBlackReq
-	(*AddBlackResp)(nil),                       // 20: openim.relation.addBlackResp
-	(*RemoveBlackReq)(nil),                     // 21: openim.relation.removeBlackReq
-	(*RemoveBlackResp)(nil),                    // 22: openim.relation.removeBlackResp
-	(*GetPaginationBlacksReq)(nil),             // 23: openim.relation.getPaginationBlacksReq
-	(*GetPaginationBlacksResp)(nil),            // 24: openim.relation.getPaginationBlacksResp
-	(*IsFriendReq)(nil),                        // 25: openim.relation.isFriendReq
-	(*IsFriendResp)(nil),                       // 26: openim.relation.isFriendResp
-	(*IsBlackReq)(nil),                         // 27: openim.relation.isBlackReq
-	(*IsBlackResp)(nil),                        // 28: openim.relation.isBlackResp
-	(*DeleteFriendReq)(nil),                    // 29: openim.relation.deleteFriendReq
-	(*DeleteFriendResp)(nil),                   // 30: openim.relation.deleteFriendResp
-	(*RespondFriendApplyReq)(nil),              // 31: openim.relation.respondFriendApplyReq
-	(*RespondFriendApplyResp)(nil),             // 32: openim.relation.respondFriendApplyResp
-	(*UpdateFriendsReq)(nil),                   // 33: openim.relation.updateFriendsReq
-	(*UpdateFriendsResp)(nil),                  // 34: openim.relation.updateFriendsResp
-	(*SetFriendRemarkReq)(nil),                 // 35: openim.relation.setFriendRemarkReq
-	(*SetFriendRemarkResp)(nil),                // 36: openim.relation.setFriendRemarkResp
-	(*GetPaginationFriendsApplyFromReq)(nil),   // 37: openim.relation.getPaginationFriendsApplyFromReq
-	(*GetPaginationFriendsApplyFromResp)(nil),  // 38: openim.relation.getPaginationFriendsApplyFromResp
-	(*GetFriendIDsReq)(nil),                    // 39: openim.relation.getFriendIDsReq
-	(*GetFriendIDsResp)(nil),                   // 40: openim.relation.getFriendIDsResp
-	(*GetSpecifiedFriendsInfoReq)(nil),         // 41: openim.relation.getSpecifiedFriendsInfoReq
-	(*GetSpecifiedFriendsInfoInfo)(nil),        // 42: openim.relation.getSpecifiedFriendsInfoInfo
-	(*GetSpecifiedFriendsInfoResp)(nil),        // 43: openim.relation.getSpecifiedFriendsInfoResp
-	(*GetIncrementalFriendsReq)(nil),           // 44: openim.relation.getIncrementalFriendsReq
-	(*GetIncrementalFriendsResp)(nil),          // 45: openim.relation.getIncrementalFriendsResp
-	(*GetIncrementalBlacksReq)(nil),            // 46: openim.relation.getIncrementalBlacksReq
-	(*GetIncrementalBlacksResp)(nil),           // 47: openim.relation.getIncrementalBlacksResp
-	(*GetSpecifiedBlacksReq)(nil),              // 48: openim.relation.GetSpecifiedBlacksReq
-	(*GetSpecifiedBlacksResp)(nil),             // 49: openim.relation.GetSpecifiedBlacksResp
-	(*GetFullFriendUserIDsReq)(nil),            // 50: openim.relation.getFullFriendUserIDsReq
-	(*GetFullFriendUserIDsResp)(nil),           // 51: openim.relation.getFullFriendUserIDsResp
-	(*NotificationUserInfoUpdateReq)(nil),      // 52: openim.relation.notificationUserInfoUpdateReq
-	(*NotificationUserInfoUpdateResp)(nil),     // 53: openim.relation.notificationUserInfoUpdateResp
-	(*FriendInfoOnly)(nil),                     // 54: openim.relation.FriendInfoOnly
-	(*GetFriendInfoReq)(nil),                   // 55: openim.relation.getFriendInfoReq
-	(*GetFriendInfoResp)(nil),                  // 56: openim.relation.getFriendInfoResp
-	(*sdkws.RequestPagination)(nil),            // 57: openim.sdkws.RequestPagination
-	(*sdkws.FriendInfo)(nil),                   // 58: openim.sdkws.FriendInfo
-	(*sdkws.FriendRequest)(nil),                // 59: openim.sdkws.FriendRequest
-	(*sdkws.BlackInfo)(nil),                    // 60: openim.sdkws.BlackInfo
-	(*wrapperspb.BoolValue)(nil),               // 61: openim.protobuf.BoolValue
-	(*wrapperspb.StringValue)(nil),             // 62: openim.protobuf.StringValue
-	(*sdkws.UserInfo)(nil),                     // 63: openim.sdkws.UserInfo
+	(*GetPaginationFriendsReq)(nil),            // 0: server.relation.getPaginationFriendsReq
+	(*GetPaginationFriendsResp)(nil),           // 1: server.relation.getPaginationFriendsResp
+	(*ApplyToAddFriendReq)(nil),                // 2: server.relation.applyToAddFriendReq
+	(*ApplyToAddFriendResp)(nil),               // 3: server.relation.applyToAddFriendResp
+	(*FriendInfo)(nil),                         // 4: server.relation.friendInfo
+	(*ImportFriendReq)(nil),                    // 5: server.relation.importFriendReq
+	(*ImportFriendResp)(nil),                   // 6: server.relation.importFriendResp
+	(*GetPaginationFriendsApplyToReq)(nil),     // 7: server.relation.getPaginationFriendsApplyToReq
+	(*GetPaginationFriendsApplyToResp)(nil),    // 8: server.relation.getPaginationFriendsApplyToResp
+	(*GetDesignatedFriendsApplyReq)(nil),       // 9: server.relation.getDesignatedFriendsApplyReq
+	(*GetDesignatedFriendsApplyResp)(nil),      // 10: server.relation.getDesignatedFriendsApplyResp
+	(*GetSelfUnhandledApplyCountReq)(nil),      // 11: server.relation.getSelfUnhandledApplyCountReq
+	(*GetSelfUnhandledApplyCountResp)(nil),     // 12: server.relation.getSelfUnhandledApplyCountResp
+	(*GetIncrementalFriendsApplyToReq)(nil),    // 13: server.relation.getIncrementalFriendsApplyToReq
+	(*GetIncrementalFriendsApplyToResp)(nil),   // 14: server.relation.getIncrementalFriendsApplyToResp
+	(*GetIncrementalFriendsApplyFromReq)(nil),  // 15: server.relation.getIncrementalFriendsApplyFromReq
+	(*GetIncrementalFriendsApplyFromResp)(nil), // 16: server.relation.getIncrementalFriendsApplyFromResp
+	(*GetDesignatedFriendsReq)(nil),            // 17: server.relation.getDesignatedFriendsReq
+	(*GetDesignatedFriendsResp)(nil),           // 18: server.relation.getDesignatedFriendsResp
+	(*AddBlackReq)(nil),                        // 19: server.relation.addBlackReq
+	(*AddBlackResp)(nil),                       // 20: server.relation.addBlackResp
+	(*RemoveBlackReq)(nil),                     // 21: server.relation.removeBlackReq
+	(*RemoveBlackResp)(nil),                    // 22: server.relation.removeBlackResp
+	(*GetPaginationBlacksReq)(nil),             // 23: server.relation.getPaginationBlacksReq
+	(*GetPaginationBlacksResp)(nil),            // 24: server.relation.getPaginationBlacksResp
+	(*IsFriendReq)(nil),                        // 25: server.relation.isFriendReq
+	(*IsFriendResp)(nil),                       // 26: server.relation.isFriendResp
+	(*IsBlackReq)(nil),                         // 27: server.relation.isBlackReq
+	(*IsBlackResp)(nil),                        // 28: server.relation.isBlackResp
+	(*DeleteFriendReq)(nil),                    // 29: server.relation.deleteFriendReq
+	(*DeleteFriendResp)(nil),                   // 30: server.relation.deleteFriendResp
+	(*RespondFriendApplyReq)(nil),              // 31: server.relation.respondFriendApplyReq
+	(*RespondFriendApplyResp)(nil),             // 32: server.relation.respondFriendApplyResp
+	(*UpdateFriendsReq)(nil),                   // 33: server.relation.updateFriendsReq
+	(*UpdateFriendsResp)(nil),                  // 34: server.relation.updateFriendsResp
+	(*SetFriendRemarkReq)(nil),                 // 35: server.relation.setFriendRemarkReq
+	(*SetFriendRemarkResp)(nil),                // 36: server.relation.setFriendRemarkResp
+	(*GetPaginationFriendsApplyFromReq)(nil),   // 37: server.relation.getPaginationFriendsApplyFromReq
+	(*GetPaginationFriendsApplyFromResp)(nil),  // 38: server.relation.getPaginationFriendsApplyFromResp
+	(*GetFriendIDsReq)(nil),                    // 39: server.relation.getFriendIDsReq
+	(*GetFriendIDsResp)(nil),                   // 40: server.relation.getFriendIDsResp
+	(*GetSpecifiedFriendsInfoReq)(nil),         // 41: server.relation.getSpecifiedFriendsInfoReq
+	(*GetSpecifiedFriendsInfoInfo)(nil),        // 42: server.relation.getSpecifiedFriendsInfoInfo
+	(*GetSpecifiedFriendsInfoResp)(nil),        // 43: server.relation.getSpecifiedFriendsInfoResp
+	(*GetIncrementalFriendsReq)(nil),           // 44: server.relation.getIncrementalFriendsReq
+	(*GetIncrementalFriendsResp)(nil),          // 45: server.relation.getIncrementalFriendsResp
+	(*GetIncrementalBlacksReq)(nil),            // 46: server.relation.getIncrementalBlacksReq
+	(*GetIncrementalBlacksResp)(nil),           // 47: server.relation.getIncrementalBlacksResp
+	(*GetSpecifiedBlacksReq)(nil),              // 48: server.relation.GetSpecifiedBlacksReq
+	(*GetSpecifiedBlacksResp)(nil),             // 49: server.relation.GetSpecifiedBlacksResp
+	(*GetFullFriendUserIDsReq)(nil),            // 50: server.relation.getFullFriendUserIDsReq
+	(*GetFullFriendUserIDsResp)(nil),           // 51: server.relation.getFullFriendUserIDsResp
+	(*NotificationUserInfoUpdateReq)(nil),      // 52: server.relation.notificationUserInfoUpdateReq
+	(*NotificationUserInfoUpdateResp)(nil),     // 53: server.relation.notificationUserInfoUpdateResp
+	(*FriendInfoOnly)(nil),                     // 54: server.relation.FriendInfoOnly
+	(*GetFriendInfoReq)(nil),                   // 55: server.relation.getFriendInfoReq
+	(*GetFriendInfoResp)(nil),                  // 56: server.relation.getFriendInfoResp
+	(*sdkws.RequestPagination)(nil),            // 57: server.sdkws.RequestPagination
+	(*sdkws.FriendInfo)(nil),                   // 58: server.sdkws.FriendInfo
+	(*sdkws.FriendRequest)(nil),                // 59: server.sdkws.FriendRequest
+	(*sdkws.BlackInfo)(nil),                    // 60: server.sdkws.BlackInfo
+	(*wrapperspb.BoolValue)(nil),               // 61: server.protobuf.BoolValue
+	(*wrapperspb.StringValue)(nil),             // 62: server.protobuf.StringValue
+	(*sdkws.UserInfo)(nil),                     // 63: server.sdkws.UserInfo
 }
 var file_relation_relation_proto_depIdxs = []int32{
-	57, // 0: openim.relation.getPaginationFriendsReq.pagination:type_name -> openim.sdkws.RequestPagination
-	58, // 1: openim.relation.getPaginationFriendsResp.friendsInfo:type_name -> openim.sdkws.FriendInfo
-	57, // 2: openim.relation.getPaginationFriendsApplyToReq.pagination:type_name -> openim.sdkws.RequestPagination
-	59, // 3: openim.relation.getPaginationFriendsApplyToResp.FriendRequests:type_name -> openim.sdkws.FriendRequest
-	59, // 4: openim.relation.getDesignatedFriendsApplyResp.friendRequests:type_name -> openim.sdkws.FriendRequest
-	59, // 5: openim.relation.getIncrementalFriendsApplyToResp.changes:type_name -> openim.sdkws.FriendRequest
-	59, // 6: openim.relation.getIncrementalFriendsApplyFromResp.changes:type_name -> openim.sdkws.FriendRequest
-	58, // 7: openim.relation.getDesignatedFriendsResp.friendsInfo:type_name -> openim.sdkws.FriendInfo
-	57, // 8: openim.relation.getPaginationBlacksReq.pagination:type_name -> openim.sdkws.RequestPagination
-	60, // 9: openim.relation.getPaginationBlacksResp.blacks:type_name -> openim.sdkws.BlackInfo
-	61, // 10: openim.relation.updateFriendsReq.isPinned:type_name -> openim.protobuf.BoolValue
-	62, // 11: openim.relation.updateFriendsReq.remark:type_name -> openim.protobuf.StringValue
-	62, // 12: openim.relation.updateFriendsReq.ex:type_name -> openim.protobuf.StringValue
-	57, // 13: openim.relation.getPaginationFriendsApplyFromReq.pagination:type_name -> openim.sdkws.RequestPagination
-	59, // 14: openim.relation.getPaginationFriendsApplyFromResp.friendRequests:type_name -> openim.sdkws.FriendRequest
-	63, // 15: openim.relation.getSpecifiedFriendsInfoInfo.userInfo:type_name -> openim.sdkws.UserInfo
-	58, // 16: openim.relation.getSpecifiedFriendsInfoInfo.friendInfo:type_name -> openim.sdkws.FriendInfo
-	60, // 17: openim.relation.getSpecifiedFriendsInfoInfo.blackInfo:type_name -> openim.sdkws.BlackInfo
-	42, // 18: openim.relation.getSpecifiedFriendsInfoResp.infos:type_name -> openim.relation.getSpecifiedFriendsInfoInfo
-	58, // 19: openim.relation.getIncrementalFriendsResp.insert:type_name -> openim.sdkws.FriendInfo
-	58, // 20: openim.relation.getIncrementalFriendsResp.update:type_name -> openim.sdkws.FriendInfo
-	60, // 21: openim.relation.getIncrementalBlacksResp.insert:type_name -> openim.sdkws.BlackInfo
-	60, // 22: openim.relation.getIncrementalBlacksResp.update:type_name -> openim.sdkws.BlackInfo
-	60, // 23: openim.relation.GetSpecifiedBlacksResp.blacks:type_name -> openim.sdkws.BlackInfo
-	63, // 24: openim.relation.notificationUserInfoUpdateReq.oldUserInfo:type_name -> openim.sdkws.UserInfo
-	63, // 25: openim.relation.notificationUserInfoUpdateReq.newUserInfo:type_name -> openim.sdkws.UserInfo
-	54, // 26: openim.relation.getFriendInfoResp.friendInfos:type_name -> openim.relation.FriendInfoOnly
-	2,  // 27: openim.relation.friend.applyToAddFriend:input_type -> openim.relation.applyToAddFriendReq
-	7,  // 28: openim.relation.friend.getPaginationFriendsApplyTo:input_type -> openim.relation.getPaginationFriendsApplyToReq
-	37, // 29: openim.relation.friend.getPaginationFriendsApplyFrom:input_type -> openim.relation.getPaginationFriendsApplyFromReq
-	11, // 30: openim.relation.friend.getSelfUnhandledApplyCount:input_type -> openim.relation.getSelfUnhandledApplyCountReq
-	9,  // 31: openim.relation.friend.getDesignatedFriendsApply:input_type -> openim.relation.getDesignatedFriendsApplyReq
-	13, // 32: openim.relation.friend.getIncrementalFriendsApplyTo:input_type -> openim.relation.getIncrementalFriendsApplyToReq
-	15, // 33: openim.relation.friend.getIncrementalFriendsApplyFrom:input_type -> openim.relation.getIncrementalFriendsApplyFromReq
-	19, // 34: openim.relation.friend.addBlack:input_type -> openim.relation.addBlackReq
-	21, // 35: openim.relation.friend.removeBlack:input_type -> openim.relation.removeBlackReq
-	25, // 36: openim.relation.friend.isFriend:input_type -> openim.relation.isFriendReq
-	27, // 37: openim.relation.friend.isBlack:input_type -> openim.relation.isBlackReq
-	23, // 38: openim.relation.friend.getPaginationBlacks:input_type -> openim.relation.getPaginationBlacksReq
-	48, // 39: openim.relation.friend.GetSpecifiedBlacks:input_type -> openim.relation.GetSpecifiedBlacksReq
-	29, // 40: openim.relation.friend.deleteFriend:input_type -> openim.relation.deleteFriendReq
-	31, // 41: openim.relation.friend.respondFriendApply:input_type -> openim.relation.respondFriendApplyReq
-	33, // 42: openim.relation.friend.updateFriends:input_type -> openim.relation.updateFriendsReq
-	35, // 43: openim.relation.friend.setFriendRemark:input_type -> openim.relation.setFriendRemarkReq
-	5,  // 44: openim.relation.friend.importFriends:input_type -> openim.relation.importFriendReq
-	17, // 45: openim.relation.friend.getDesignatedFriends:input_type -> openim.relation.getDesignatedFriendsReq
-	0,  // 46: openim.relation.friend.getPaginationFriends:input_type -> openim.relation.getPaginationFriendsReq
-	39, // 47: openim.relation.friend.getFriendIDs:input_type -> openim.relation.getFriendIDsReq
-	41, // 48: openim.relation.friend.GetSpecifiedFriendsInfo:input_type -> openim.relation.getSpecifiedFriendsInfoReq
-	44, // 49: openim.relation.friend.getIncrementalFriends:input_type -> openim.relation.getIncrementalFriendsReq
-	46, // 50: openim.relation.friend.getIncrementalBlacks:input_type -> openim.relation.getIncrementalBlacksReq
-	50, // 51: openim.relation.friend.getFullFriendUserIDs:input_type -> openim.relation.getFullFriendUserIDsReq
-	52, // 52: openim.relation.friend.NotificationUserInfoUpdate:input_type -> openim.relation.notificationUserInfoUpdateReq
-	55, // 53: openim.relation.friend.getFriendInfo:input_type -> openim.relation.getFriendInfoReq
-	3,  // 54: openim.relation.friend.applyToAddFriend:output_type -> openim.relation.applyToAddFriendResp
-	8,  // 55: openim.relation.friend.getPaginationFriendsApplyTo:output_type -> openim.relation.getPaginationFriendsApplyToResp
-	38, // 56: openim.relation.friend.getPaginationFriendsApplyFrom:output_type -> openim.relation.getPaginationFriendsApplyFromResp
-	12, // 57: openim.relation.friend.getSelfUnhandledApplyCount:output_type -> openim.relation.getSelfUnhandledApplyCountResp
-	10, // 58: openim.relation.friend.getDesignatedFriendsApply:output_type -> openim.relation.getDesignatedFriendsApplyResp
-	14, // 59: openim.relation.friend.getIncrementalFriendsApplyTo:output_type -> openim.relation.getIncrementalFriendsApplyToResp
-	16, // 60: openim.relation.friend.getIncrementalFriendsApplyFrom:output_type -> openim.relation.getIncrementalFriendsApplyFromResp
-	20, // 61: openim.relation.friend.addBlack:output_type -> openim.relation.addBlackResp
-	22, // 62: openim.relation.friend.removeBlack:output_type -> openim.relation.removeBlackResp
-	26, // 63: openim.relation.friend.isFriend:output_type -> openim.relation.isFriendResp
-	28, // 64: openim.relation.friend.isBlack:output_type -> openim.relation.isBlackResp
-	24, // 65: openim.relation.friend.getPaginationBlacks:output_type -> openim.relation.getPaginationBlacksResp
-	49, // 66: openim.relation.friend.GetSpecifiedBlacks:output_type -> openim.relation.GetSpecifiedBlacksResp
-	30, // 67: openim.relation.friend.deleteFriend:output_type -> openim.relation.deleteFriendResp
-	32, // 68: openim.relation.friend.respondFriendApply:output_type -> openim.relation.respondFriendApplyResp
-	34, // 69: openim.relation.friend.updateFriends:output_type -> openim.relation.updateFriendsResp
-	36, // 70: openim.relation.friend.setFriendRemark:output_type -> openim.relation.setFriendRemarkResp
-	6,  // 71: openim.relation.friend.importFriends:output_type -> openim.relation.importFriendResp
-	18, // 72: openim.relation.friend.getDesignatedFriends:output_type -> openim.relation.getDesignatedFriendsResp
-	1,  // 73: openim.relation.friend.getPaginationFriends:output_type -> openim.relation.getPaginationFriendsResp
-	40, // 74: openim.relation.friend.getFriendIDs:output_type -> openim.relation.getFriendIDsResp
-	43, // 75: openim.relation.friend.GetSpecifiedFriendsInfo:output_type -> openim.relation.getSpecifiedFriendsInfoResp
-	45, // 76: openim.relation.friend.getIncrementalFriends:output_type -> openim.relation.getIncrementalFriendsResp
-	47, // 77: openim.relation.friend.getIncrementalBlacks:output_type -> openim.relation.getIncrementalBlacksResp
-	51, // 78: openim.relation.friend.getFullFriendUserIDs:output_type -> openim.relation.getFullFriendUserIDsResp
-	53, // 79: openim.relation.friend.NotificationUserInfoUpdate:output_type -> openim.relation.notificationUserInfoUpdateResp
-	56, // 80: openim.relation.friend.getFriendInfo:output_type -> openim.relation.getFriendInfoResp
+	57, // 0: server.relation.getPaginationFriendsReq.pagination:type_name -> server.sdkws.RequestPagination
+	58, // 1: server.relation.getPaginationFriendsResp.friendsInfo:type_name -> server.sdkws.FriendInfo
+	57, // 2: server.relation.getPaginationFriendsApplyToReq.pagination:type_name -> server.sdkws.RequestPagination
+	59, // 3: server.relation.getPaginationFriendsApplyToResp.FriendRequests:type_name -> server.sdkws.FriendRequest
+	59, // 4: server.relation.getDesignatedFriendsApplyResp.friendRequests:type_name -> server.sdkws.FriendRequest
+	59, // 5: server.relation.getIncrementalFriendsApplyToResp.changes:type_name -> server.sdkws.FriendRequest
+	59, // 6: server.relation.getIncrementalFriendsApplyFromResp.changes:type_name -> server.sdkws.FriendRequest
+	58, // 7: server.relation.getDesignatedFriendsResp.friendsInfo:type_name -> server.sdkws.FriendInfo
+	57, // 8: server.relation.getPaginationBlacksReq.pagination:type_name -> server.sdkws.RequestPagination
+	60, // 9: server.relation.getPaginationBlacksResp.blacks:type_name -> server.sdkws.BlackInfo
+	61, // 10: server.relation.updateFriendsReq.isPinned:type_name -> server.protobuf.BoolValue
+	62, // 11: server.relation.updateFriendsReq.remark:type_name -> server.protobuf.StringValue
+	62, // 12: server.relation.updateFriendsReq.ex:type_name -> server.protobuf.StringValue
+	57, // 13: server.relation.getPaginationFriendsApplyFromReq.pagination:type_name -> server.sdkws.RequestPagination
+	59, // 14: server.relation.getPaginationFriendsApplyFromResp.friendRequests:type_name -> server.sdkws.FriendRequest
+	63, // 15: server.relation.getSpecifiedFriendsInfoInfo.userInfo:type_name -> server.sdkws.UserInfo
+	58, // 16: server.relation.getSpecifiedFriendsInfoInfo.friendInfo:type_name -> server.sdkws.FriendInfo
+	60, // 17: server.relation.getSpecifiedFriendsInfoInfo.blackInfo:type_name -> server.sdkws.BlackInfo
+	42, // 18: server.relation.getSpecifiedFriendsInfoResp.infos:type_name -> server.relation.getSpecifiedFriendsInfoInfo
+	58, // 19: server.relation.getIncrementalFriendsResp.insert:type_name -> server.sdkws.FriendInfo
+	58, // 20: server.relation.getIncrementalFriendsResp.update:type_name -> server.sdkws.FriendInfo
+	60, // 21: server.relation.getIncrementalBlacksResp.insert:type_name -> server.sdkws.BlackInfo
+	60, // 22: server.relation.getIncrementalBlacksResp.update:type_name -> server.sdkws.BlackInfo
+	60, // 23: server.relation.GetSpecifiedBlacksResp.blacks:type_name -> server.sdkws.BlackInfo
+	63, // 24: server.relation.notificationUserInfoUpdateReq.oldUserInfo:type_name -> server.sdkws.UserInfo
+	63, // 25: server.relation.notificationUserInfoUpdateReq.newUserInfo:type_name -> server.sdkws.UserInfo
+	54, // 26: server.relation.getFriendInfoResp.friendInfos:type_name -> server.relation.FriendInfoOnly
+	2,  // 27: server.relation.friend.applyToAddFriend:input_type -> server.relation.applyToAddFriendReq
+	7,  // 28: server.relation.friend.getPaginationFriendsApplyTo:input_type -> server.relation.getPaginationFriendsApplyToReq
+	37, // 29: server.relation.friend.getPaginationFriendsApplyFrom:input_type -> server.relation.getPaginationFriendsApplyFromReq
+	11, // 30: server.relation.friend.getSelfUnhandledApplyCount:input_type -> server.relation.getSelfUnhandledApplyCountReq
+	9,  // 31: server.relation.friend.getDesignatedFriendsApply:input_type -> server.relation.getDesignatedFriendsApplyReq
+	13, // 32: server.relation.friend.getIncrementalFriendsApplyTo:input_type -> server.relation.getIncrementalFriendsApplyToReq
+	15, // 33: server.relation.friend.getIncrementalFriendsApplyFrom:input_type -> server.relation.getIncrementalFriendsApplyFromReq
+	19, // 34: server.relation.friend.addBlack:input_type -> server.relation.addBlackReq
+	21, // 35: server.relation.friend.removeBlack:input_type -> server.relation.removeBlackReq
+	25, // 36: server.relation.friend.isFriend:input_type -> server.relation.isFriendReq
+	27, // 37: server.relation.friend.isBlack:input_type -> server.relation.isBlackReq
+	23, // 38: server.relation.friend.getPaginationBlacks:input_type -> server.relation.getPaginationBlacksReq
+	48, // 39: server.relation.friend.GetSpecifiedBlacks:input_type -> server.relation.GetSpecifiedBlacksReq
+	29, // 40: server.relation.friend.deleteFriend:input_type -> server.relation.deleteFriendReq
+	31, // 41: server.relation.friend.respondFriendApply:input_type -> server.relation.respondFriendApplyReq
+	33, // 42: server.relation.friend.updateFriends:input_type -> server.relation.updateFriendsReq
+	35, // 43: server.relation.friend.setFriendRemark:input_type -> server.relation.setFriendRemarkReq
+	5,  // 44: server.relation.friend.importFriends:input_type -> server.relation.importFriendReq
+	17, // 45: server.relation.friend.getDesignatedFriends:input_type -> server.relation.getDesignatedFriendsReq
+	0,  // 46: server.relation.friend.getPaginationFriends:input_type -> server.relation.getPaginationFriendsReq
+	39, // 47: server.relation.friend.getFriendIDs:input_type -> server.relation.getFriendIDsReq
+	41, // 48: server.relation.friend.GetSpecifiedFriendsInfo:input_type -> server.relation.getSpecifiedFriendsInfoReq
+	44, // 49: server.relation.friend.getIncrementalFriends:input_type -> server.relation.getIncrementalFriendsReq
+	46, // 50: server.relation.friend.getIncrementalBlacks:input_type -> server.relation.getIncrementalBlacksReq
+	50, // 51: server.relation.friend.getFullFriendUserIDs:input_type -> server.relation.getFullFriendUserIDsReq
+	52, // 52: server.relation.friend.NotificationUserInfoUpdate:input_type -> server.relation.notificationUserInfoUpdateReq
+	55, // 53: server.relation.friend.getFriendInfo:input_type -> server.relation.getFriendInfoReq
+	3,  // 54: server.relation.friend.applyToAddFriend:output_type -> server.relation.applyToAddFriendResp
+	8,  // 55: server.relation.friend.getPaginationFriendsApplyTo:output_type -> server.relation.getPaginationFriendsApplyToResp
+	38, // 56: server.relation.friend.getPaginationFriendsApplyFrom:output_type -> server.relation.getPaginationFriendsApplyFromResp
+	12, // 57: server.relation.friend.getSelfUnhandledApplyCount:output_type -> server.relation.getSelfUnhandledApplyCountResp
+	10, // 58: server.relation.friend.getDesignatedFriendsApply:output_type -> server.relation.getDesignatedFriendsApplyResp
+	14, // 59: server.relation.friend.getIncrementalFriendsApplyTo:output_type -> server.relation.getIncrementalFriendsApplyToResp
+	16, // 60: server.relation.friend.getIncrementalFriendsApplyFrom:output_type -> server.relation.getIncrementalFriendsApplyFromResp
+	20, // 61: server.relation.friend.addBlack:output_type -> server.relation.addBlackResp
+	22, // 62: server.relation.friend.removeBlack:output_type -> server.relation.removeBlackResp
+	26, // 63: server.relation.friend.isFriend:output_type -> server.relation.isFriendResp
+	28, // 64: server.relation.friend.isBlack:output_type -> server.relation.isBlackResp
+	24, // 65: server.relation.friend.getPaginationBlacks:output_type -> server.relation.getPaginationBlacksResp
+	49, // 66: server.relation.friend.GetSpecifiedBlacks:output_type -> server.relation.GetSpecifiedBlacksResp
+	30, // 67: server.relation.friend.deleteFriend:output_type -> server.relation.deleteFriendResp
+	32, // 68: server.relation.friend.respondFriendApply:output_type -> server.relation.respondFriendApplyResp
+	34, // 69: server.relation.friend.updateFriends:output_type -> server.relation.updateFriendsResp
+	36, // 70: server.relation.friend.setFriendRemark:output_type -> server.relation.setFriendRemarkResp
+	6,  // 71: server.relation.friend.importFriends:output_type -> server.relation.importFriendResp
+	18, // 72: server.relation.friend.getDesignatedFriends:output_type -> server.relation.getDesignatedFriendsResp
+	1,  // 73: server.relation.friend.getPaginationFriends:output_type -> server.relation.getPaginationFriendsResp
+	40, // 74: server.relation.friend.getFriendIDs:output_type -> server.relation.getFriendIDsResp
+	43, // 75: server.relation.friend.GetSpecifiedFriendsInfo:output_type -> server.relation.getSpecifiedFriendsInfoResp
+	45, // 76: server.relation.friend.getIncrementalFriends:output_type -> server.relation.getIncrementalFriendsResp
+	47, // 77: server.relation.friend.getIncrementalBlacks:output_type -> server.relation.getIncrementalBlacksResp
+	51, // 78: server.relation.friend.getFullFriendUserIDs:output_type -> server.relation.getFullFriendUserIDsResp
+	53, // 79: server.relation.friend.NotificationUserInfoUpdate:output_type -> server.relation.notificationUserInfoUpdateResp
+	56, // 80: server.relation.friend.getFriendInfo:output_type -> server.relation.getFriendInfoResp
 	54, // [54:81] is the sub-list for method output_type
 	27, // [27:54] is the sub-list for method input_type
 	27, // [27:27] is the sub-list for extension type_name

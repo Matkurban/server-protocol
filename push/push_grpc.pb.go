@@ -19,8 +19,8 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	PushMsgService_PushMsg_FullMethodName          = "/openim.push.PushMsgService/PushMsg"
-	PushMsgService_DelUserPushToken_FullMethodName = "/openim.push.PushMsgService/DelUserPushToken"
+	PushMsgService_PushMsg_FullMethodName          = "/server.push.PushMsgService/PushMsg"
+	PushMsgService_DelUserPushToken_FullMethodName = "/server.push.PushMsgService/DelUserPushToken"
 )
 
 // PushMsgServiceClient is the client API for PushMsgService service.
@@ -142,7 +142,7 @@ func _PushMsgService_DelUserPushToken_Handler(srv interface{}, ctx context.Conte
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var PushMsgService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "openim.push.PushMsgService",
+	ServiceName: "server.push.PushMsgService",
 	HandlerType: (*PushMsgServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{

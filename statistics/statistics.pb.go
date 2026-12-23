@@ -24,7 +24,7 @@ var File_statistics_statistics_proto protoreflect.FileDescriptor
 
 const file_statistics_statistics_proto_rawDesc = "" +
 	"\n" +
-	"\x1bstatistics/statistics.proto\x12\x11openim.statisticsB1Z/github.com/Matkurban/server-protocol/statisticsb\x06proto3"
+	"\x1bstatistics/statistics.proto\x12\x11server.statisticsB1Z/github.com/Matkurban/server-protocol/statisticsb\x06proto3"
 
 var file_statistics_statistics_proto_goTypes = []any{}
 var file_statistics_statistics_proto_depIdxs = []int32{

@@ -697,7 +697,7 @@ var File_auth_auth_proto protoreflect.FileDescriptor
 
 const file_auth_auth_proto_rawDesc = "" +
 	"\n" +
-	"\x0fauth/auth.proto\x12\vopenim.auth\"B\n" +
+	"\x0fauth/auth.proto\x12\vserver.auth\"B\n" +
 	"\x10getAdminTokenReq\x12\x16\n" +
 	"\x06secret\x18\x01 \x01(\tR\x06secret\x12\x16\n" +
 	"\x06userID\x18\x03 \x01(\tR\x06userID\"W\n" +
@@ -742,20 +742,20 @@ const file_auth_auth_proto_rawDesc = "" +
 	"platformID\x18\x02 \x01(\x05R\n" +
 	"platformID\"\xac\x01\n" +
 	"\x14getExistingTokenResp\x12T\n" +
-	"\vtokenStates\x18\x01 \x03(\v22.openim.auth.getExistingTokenResp.TokenStatesEntryR\vtokenStates\x1a>\n" +
+	"\vtokenStates\x18\x01 \x03(\v22.server.auth.getExistingTokenResp.TokenStatesEntryR\vtokenStates\x1a>\n" +
 	"\x10TokenStatesEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
 	"\x05value\x18\x02 \x01(\x05R\x05value:\x028\x012\xaa\x04\n" +
 	"\x04Auth\x12N\n" +
-	"\rgetAdminToken\x12\x1d.openim.auth.getAdminTokenReq\x1a\x1e.openim.auth.getAdminTokenResp\x12K\n" +
-	"\fgetUserToken\x12\x1c.openim.auth.getUserTokenReq\x1a\x1d.openim.auth.getUserTokenResp\x12H\n" +
-	"\vforceLogout\x12\x1b.openim.auth.forceLogoutReq\x1a\x1c.openim.auth.forceLogoutResp\x12E\n" +
+	"\rgetAdminToken\x12\x1d.server.auth.getAdminTokenReq\x1a\x1e.server.auth.getAdminTokenResp\x12K\n" +
+	"\fgetUserToken\x12\x1c.server.auth.getUserTokenReq\x1a\x1d.server.auth.getUserTokenResp\x12H\n" +
+	"\vforceLogout\x12\x1b.server.auth.forceLogoutReq\x1a\x1c.server.auth.forceLogoutResp\x12E\n" +
 	"\n" +
-	"parseToken\x12\x1a.openim.auth.parseTokenReq\x1a\x1b.openim.auth.parseTokenResp\x12T\n" +
-	"\x0finvalidateToken\x12\x1f.openim.auth.invalidateTokenReq\x1a .openim.auth.invalidateTokenResp\x12E\n" +
+	"parseToken\x12\x1a.server.auth.parseTokenReq\x1a\x1b.server.auth.parseTokenResp\x12T\n" +
+	"\x0finvalidateToken\x12\x1f.server.auth.invalidateTokenReq\x1a .server.auth.invalidateTokenResp\x12E\n" +
 	"\n" +
-	"kickTokens\x12\x1a.openim.auth.kickTokensReq\x1a\x1b.openim.auth.kickTokensResp\x12W\n" +
-	"\x10getExistingToken\x12 .openim.auth.GetExistingTokenReq\x1a!.openim.auth.getExistingTokenRespB+Z)github.com/Matkurban/server-protocol/authb\x06proto3"
+	"kickTokens\x12\x1a.server.auth.kickTokensReq\x1a\x1b.server.auth.kickTokensResp\x12W\n" +
+	"\x10getExistingToken\x12 .server.auth.GetExistingTokenReq\x1a!.server.auth.getExistingTokenRespB+Z)github.com/Matkurban/server-protocol/authb\x06proto3"
 
 var (
 	file_auth_auth_proto_rawDescOnce sync.Once
@@ -771,38 +771,38 @@ func file_auth_auth_proto_rawDescGZIP() []byte {
 
 var file_auth_auth_proto_msgTypes = make([]protoimpl.MessageInfo, 15)
 var file_auth_auth_proto_goTypes = []any{
-	(*GetAdminTokenReq)(nil),     // 0: openim.auth.getAdminTokenReq
-	(*GetAdminTokenResp)(nil),    // 1: openim.auth.getAdminTokenResp
-	(*ForceLogoutReq)(nil),       // 2: openim.auth.forceLogoutReq
-	(*ForceLogoutResp)(nil),      // 3: openim.auth.forceLogoutResp
-	(*ParseTokenReq)(nil),        // 4: openim.auth.parseTokenReq
-	(*ParseTokenResp)(nil),       // 5: openim.auth.parseTokenResp
-	(*GetUserTokenReq)(nil),      // 6: openim.auth.getUserTokenReq
-	(*GetUserTokenResp)(nil),     // 7: openim.auth.getUserTokenResp
-	(*InvalidateTokenReq)(nil),   // 8: openim.auth.invalidateTokenReq
-	(*InvalidateTokenResp)(nil),  // 9: openim.auth.invalidateTokenResp
-	(*KickTokensReq)(nil),        // 10: openim.auth.kickTokensReq
-	(*KickTokensResp)(nil),       // 11: openim.auth.kickTokensResp
-	(*GetExistingTokenReq)(nil),  // 12: openim.auth.GetExistingTokenReq
-	(*GetExistingTokenResp)(nil), // 13: openim.auth.getExistingTokenResp
-	nil,                          // 14: openim.auth.getExistingTokenResp.TokenStatesEntry
+	(*GetAdminTokenReq)(nil),     // 0: server.auth.getAdminTokenReq
+	(*GetAdminTokenResp)(nil),    // 1: server.auth.getAdminTokenResp
+	(*ForceLogoutReq)(nil),       // 2: server.auth.forceLogoutReq
+	(*ForceLogoutResp)(nil),      // 3: server.auth.forceLogoutResp
+	(*ParseTokenReq)(nil),        // 4: server.auth.parseTokenReq
+	(*ParseTokenResp)(nil),       // 5: server.auth.parseTokenResp
+	(*GetUserTokenReq)(nil),      // 6: server.auth.getUserTokenReq
+	(*GetUserTokenResp)(nil),     // 7: server.auth.getUserTokenResp
+	(*InvalidateTokenReq)(nil),   // 8: server.auth.invalidateTokenReq
+	(*InvalidateTokenResp)(nil),  // 9: server.auth.invalidateTokenResp
+	(*KickTokensReq)(nil),        // 10: server.auth.kickTokensReq
+	(*KickTokensResp)(nil),       // 11: server.auth.kickTokensResp
+	(*GetExistingTokenReq)(nil),  // 12: server.auth.GetExistingTokenReq
+	(*GetExistingTokenResp)(nil), // 13: server.auth.getExistingTokenResp
+	nil,                          // 14: server.auth.getExistingTokenResp.TokenStatesEntry
 }
 var file_auth_auth_proto_depIdxs = []int32{
-	14, // 0: openim.auth.getExistingTokenResp.tokenStates:type_name -> openim.auth.getExistingTokenResp.TokenStatesEntry
-	0,  // 1: openim.auth.Auth.getAdminToken:input_type -> openim.auth.getAdminTokenReq
-	6,  // 2: openim.auth.Auth.getUserToken:input_type -> openim.auth.getUserTokenReq
-	2,  // 3: openim.auth.Auth.forceLogout:input_type -> openim.auth.forceLogoutReq
-	4,  // 4: openim.auth.Auth.parseToken:input_type -> openim.auth.parseTokenReq
-	8,  // 5: openim.auth.Auth.invalidateToken:input_type -> openim.auth.invalidateTokenReq
-	10, // 6: openim.auth.Auth.kickTokens:input_type -> openim.auth.kickTokensReq
-	12, // 7: openim.auth.Auth.getExistingToken:input_type -> openim.auth.GetExistingTokenReq
-	1,  // 8: openim.auth.Auth.getAdminToken:output_type -> openim.auth.getAdminTokenResp
-	7,  // 9: openim.auth.Auth.getUserToken:output_type -> openim.auth.getUserTokenResp
-	3,  // 10: openim.auth.Auth.forceLogout:output_type -> openim.auth.forceLogoutResp
-	5,  // 11: openim.auth.Auth.parseToken:output_type -> openim.auth.parseTokenResp
-	9,  // 12: openim.auth.Auth.invalidateToken:output_type -> openim.auth.invalidateTokenResp
-	11, // 13: openim.auth.Auth.kickTokens:output_type -> openim.auth.kickTokensResp
-	13, // 14: openim.auth.Auth.getExistingToken:output_type -> openim.auth.getExistingTokenResp
+	14, // 0: server.auth.getExistingTokenResp.tokenStates:type_name -> server.auth.getExistingTokenResp.TokenStatesEntry
+	0,  // 1: server.auth.Auth.getAdminToken:input_type -> server.auth.getAdminTokenReq
+	6,  // 2: server.auth.Auth.getUserToken:input_type -> server.auth.getUserTokenReq
+	2,  // 3: server.auth.Auth.forceLogout:input_type -> server.auth.forceLogoutReq
+	4,  // 4: server.auth.Auth.parseToken:input_type -> server.auth.parseTokenReq
+	8,  // 5: server.auth.Auth.invalidateToken:input_type -> server.auth.invalidateTokenReq
+	10, // 6: server.auth.Auth.kickTokens:input_type -> server.auth.kickTokensReq
+	12, // 7: server.auth.Auth.getExistingToken:input_type -> server.auth.GetExistingTokenReq
+	1,  // 8: server.auth.Auth.getAdminToken:output_type -> server.auth.getAdminTokenResp
+	7,  // 9: server.auth.Auth.getUserToken:output_type -> server.auth.getUserTokenResp
+	3,  // 10: server.auth.Auth.forceLogout:output_type -> server.auth.forceLogoutResp
+	5,  // 11: server.auth.Auth.parseToken:output_type -> server.auth.parseTokenResp
+	9,  // 12: server.auth.Auth.invalidateToken:output_type -> server.auth.invalidateTokenResp
+	11, // 13: server.auth.Auth.kickTokens:output_type -> server.auth.kickTokensResp
+	13, // 14: server.auth.Auth.getExistingToken:output_type -> server.auth.getExistingTokenResp
 	8,  // [8:15] is the sub-list for method output_type
 	1,  // [1:8] is the sub-list for method input_type
 	1,  // [1:1] is the sub-list for extension type_name

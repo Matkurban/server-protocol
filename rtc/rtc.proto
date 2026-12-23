@@ -1,12 +1,12 @@
 syntax = "proto3";
-package openim.rtc;
+package server.rtc;
 import "sdkws/sdkws.proto";
 option go_package = "github.com/Matkurban/server-protocol/rtc";
 
 message ParticipantMetaData{
-  openim.sdkws.GroupInfo groupInfo = 1;
-  openim.sdkws.GroupMemberFullInfo groupMemberInfo = 2;
-  openim.sdkws.PublicUserInfo userInfo = 3;
+  server.sdkws.GroupInfo groupInfo = 1;
+  server.sdkws.GroupMemberFullInfo groupMemberInfo = 2;
+  server.sdkws.PublicUserInfo userInfo = 3;
 }
 
 message GetJoinTokenReq{

@@ -19,36 +19,36 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	User_GetDesignateUsers_FullMethodName             = "/openim.user.user/getDesignateUsers"
-	User_UpdateUserInfo_FullMethodName                = "/openim.user.user/updateUserInfo"
-	User_UpdateUserInfoEx_FullMethodName              = "/openim.user.user/updateUserInfoEx"
-	User_SetGlobalRecvMessageOpt_FullMethodName       = "/openim.user.user/setGlobalRecvMessageOpt"
-	User_GetGlobalRecvMessageOpt_FullMethodName       = "/openim.user.user/getGlobalRecvMessageOpt"
-	User_AccountCheck_FullMethodName                  = "/openim.user.user/accountCheck"
-	User_GetPaginationUsers_FullMethodName            = "/openim.user.user/getPaginationUsers"
-	User_UserRegister_FullMethodName                  = "/openim.user.user/userRegister"
-	User_GetAllUserID_FullMethodName                  = "/openim.user.user/getAllUserID"
-	User_UserRegisterCount_FullMethodName             = "/openim.user.user/userRegisterCount"
-	User_SubscribeOrCancelUsersStatus_FullMethodName  = "/openim.user.user/subscribeOrCancelUsersStatus"
-	User_GetSubscribeUsersStatus_FullMethodName       = "/openim.user.user/getSubscribeUsersStatus"
-	User_GetUserStatus_FullMethodName                 = "/openim.user.user/getUserStatus"
-	User_SetUserStatus_FullMethodName                 = "/openim.user.user/setUserStatus"
-	User_ProcessUserCommandAdd_FullMethodName         = "/openim.user.user/processUserCommandAdd"
-	User_ProcessUserCommandUpdate_FullMethodName      = "/openim.user.user/processUserCommandUpdate"
-	User_ProcessUserCommandDelete_FullMethodName      = "/openim.user.user/processUserCommandDelete"
-	User_ProcessUserCommandGet_FullMethodName         = "/openim.user.user/processUserCommandGet"
-	User_ProcessUserCommandGetAll_FullMethodName      = "/openim.user.user/processUserCommandGetAll"
-	User_AddNotificationAccount_FullMethodName        = "/openim.user.user/addNotificationAccount"
-	User_UpdateNotificationAccountInfo_FullMethodName = "/openim.user.user/updateNotificationAccountInfo"
-	User_SearchNotificationAccount_FullMethodName     = "/openim.user.user/searchNotificationAccount"
-	User_GetNotificationAccount_FullMethodName        = "/openim.user.user/getNotificationAccount"
-	User_SortQuery_FullMethodName                     = "/openim.user.user/sortQuery"
-	User_SetUserOnlineStatus_FullMethodName           = "/openim.user.user/setUserOnlineStatus"
-	User_GetAllOnlineUsers_FullMethodName             = "/openim.user.user/getAllOnlineUsers"
-	User_GetUserClientConfig_FullMethodName           = "/openim.user.user/getUserClientConfig"
-	User_SetUserClientConfig_FullMethodName           = "/openim.user.user/setUserClientConfig"
-	User_DelUserClientConfig_FullMethodName           = "/openim.user.user/delUserClientConfig"
-	User_PageUserClientConfig_FullMethodName          = "/openim.user.user/pageUserClientConfig"
+	User_GetDesignateUsers_FullMethodName             = "/server.user.user/getDesignateUsers"
+	User_UpdateUserInfo_FullMethodName                = "/server.user.user/updateUserInfo"
+	User_UpdateUserInfoEx_FullMethodName              = "/server.user.user/updateUserInfoEx"
+	User_SetGlobalRecvMessageOpt_FullMethodName       = "/server.user.user/setGlobalRecvMessageOpt"
+	User_GetGlobalRecvMessageOpt_FullMethodName       = "/server.user.user/getGlobalRecvMessageOpt"
+	User_AccountCheck_FullMethodName                  = "/server.user.user/accountCheck"
+	User_GetPaginationUsers_FullMethodName            = "/server.user.user/getPaginationUsers"
+	User_UserRegister_FullMethodName                  = "/server.user.user/userRegister"
+	User_GetAllUserID_FullMethodName                  = "/server.user.user/getAllUserID"
+	User_UserRegisterCount_FullMethodName             = "/server.user.user/userRegisterCount"
+	User_SubscribeOrCancelUsersStatus_FullMethodName  = "/server.user.user/subscribeOrCancelUsersStatus"
+	User_GetSubscribeUsersStatus_FullMethodName       = "/server.user.user/getSubscribeUsersStatus"
+	User_GetUserStatus_FullMethodName                 = "/server.user.user/getUserStatus"
+	User_SetUserStatus_FullMethodName                 = "/server.user.user/setUserStatus"
+	User_ProcessUserCommandAdd_FullMethodName         = "/server.user.user/processUserCommandAdd"
+	User_ProcessUserCommandUpdate_FullMethodName      = "/server.user.user/processUserCommandUpdate"
+	User_ProcessUserCommandDelete_FullMethodName      = "/server.user.user/processUserCommandDelete"
+	User_ProcessUserCommandGet_FullMethodName         = "/server.user.user/processUserCommandGet"
+	User_ProcessUserCommandGetAll_FullMethodName      = "/server.user.user/processUserCommandGetAll"
+	User_AddNotificationAccount_FullMethodName        = "/server.user.user/addNotificationAccount"
+	User_UpdateNotificationAccountInfo_FullMethodName = "/server.user.user/updateNotificationAccountInfo"
+	User_SearchNotificationAccount_FullMethodName     = "/server.user.user/searchNotificationAccount"
+	User_GetNotificationAccount_FullMethodName        = "/server.user.user/getNotificationAccount"
+	User_SortQuery_FullMethodName                     = "/server.user.user/sortQuery"
+	User_SetUserOnlineStatus_FullMethodName           = "/server.user.user/setUserOnlineStatus"
+	User_GetAllOnlineUsers_FullMethodName             = "/server.user.user/getAllOnlineUsers"
+	User_GetUserClientConfig_FullMethodName           = "/server.user.user/getUserClientConfig"
+	User_SetUserClientConfig_FullMethodName           = "/server.user.user/setUserClientConfig"
+	User_DelUserClientConfig_FullMethodName           = "/server.user.user/delUserClientConfig"
+	User_PageUserClientConfig_FullMethodName          = "/server.user.user/pageUserClientConfig"
 )
 
 // UserClient is the client API for User service.
@@ -1140,7 +1140,7 @@ func _User_PageUserClientConfig_Handler(srv interface{}, ctx context.Context, de
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var User_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "openim.user.user",
+	ServiceName: "server.user.user",
 	HandlerType: (*UserServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{

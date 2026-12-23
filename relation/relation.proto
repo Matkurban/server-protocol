@@ -1,5 +1,5 @@
 syntax = "proto3";
-package openim.relation;
+package server.relation;
 
 import "sdkws/sdkws.proto";
 import "wrapperspb/wrapperspb.proto";
@@ -7,11 +7,11 @@ import "wrapperspb/wrapperspb.proto";
 option go_package = "github.com/Matkurban/server-protocol/relation";
 
 message getPaginationFriendsReq {
-  openim.sdkws.RequestPagination pagination = 1;
+  server.sdkws.RequestPagination pagination = 1;
   string userID = 2;
 }
 message getPaginationFriendsResp {
-  repeated openim.sdkws.FriendInfo friendsInfo = 1;
+  repeated server.sdkws.FriendInfo friendsInfo = 1;
   int32 total = 2;
 }
 
@@ -45,11 +45,11 @@ message importFriendResp {}
 
 message getPaginationFriendsApplyToReq {
   string userID = 1;
-  openim.sdkws.RequestPagination pagination = 2;
+  server.sdkws.RequestPagination pagination = 2;
   repeated int32 handleResults = 3;
 }
 message getPaginationFriendsApplyToResp {
-  repeated openim.sdkws.FriendRequest FriendRequests = 1;
+  repeated server.sdkws.FriendRequest FriendRequests = 1;
   int32 total = 2;
 }
 
@@ -59,7 +59,7 @@ message getDesignatedFriendsApplyReq {
 }
 
 message getDesignatedFriendsApplyResp {
-  repeated openim.sdkws.FriendRequest friendRequests = 1;
+  repeated server.sdkws.FriendRequest friendRequests = 1;
 }
 
 message getSelfUnhandledApplyCountReq {
@@ -81,7 +81,7 @@ message getIncrementalFriendsApplyToResp {
   string versionID = 2;
   bool full = 3;
   repeated string deleteUserIds = 4;
-  repeated openim.sdkws.FriendRequest changes = 5;
+  repeated server.sdkws.FriendRequest changes = 5;
 }
 
 message getIncrementalFriendsApplyFromReq {
@@ -94,7 +94,7 @@ message getIncrementalFriendsApplyFromResp {
   string versionID = 2;
   bool full = 3;
   repeated string deleteUserIds = 4;
-  repeated openim.sdkws.FriendRequest changes = 5;
+  repeated server.sdkws.FriendRequest changes = 5;
 }
 
 message getDesignatedFriendsReq {
@@ -102,7 +102,7 @@ message getDesignatedFriendsReq {
   repeated string friendUserIDs = 2;
 }
 message getDesignatedFriendsResp {
-  repeated openim.sdkws.FriendInfo friendsInfo = 1;
+  repeated server.sdkws.FriendInfo friendsInfo = 1;
 }
 
 message addBlackReq {
@@ -120,10 +120,10 @@ message removeBlackResp {}
 
 message getPaginationBlacksReq {
   string userID = 1;
-  openim.sdkws.RequestPagination pagination = 2;
+  server.sdkws.RequestPagination pagination = 2;
 }
 message getPaginationBlacksResp {
-  repeated openim.sdkws.BlackInfo blacks = 1;
+  repeated server.sdkws.BlackInfo blacks = 1;
   int32 total = 2;
 }
 
@@ -164,9 +164,9 @@ message respondFriendApplyResp {}
 message updateFriendsReq {
   string ownerUserID = 1;
   repeated string friendUserIDs = 2;
-  openim.protobuf.BoolValue isPinned = 3;
-  openim.protobuf.StringValue remark = 4;
-  openim.protobuf.StringValue ex = 5;
+  server.protobuf.BoolValue isPinned = 3;
+  server.protobuf.StringValue remark = 4;
+  server.protobuf.StringValue ex = 5;
 }
 message updateFriendsResp {}
 
@@ -179,11 +179,11 @@ message setFriendRemarkResp {}
 
 message getPaginationFriendsApplyFromReq {
   string userID = 1;
-  openim.sdkws.RequestPagination pagination = 2;
+  server.sdkws.RequestPagination pagination = 2;
   repeated int32 handleResults = 3;
 }
 message getPaginationFriendsApplyFromResp {
-  repeated openim.sdkws.FriendRequest friendRequests = 1;
+  repeated server.sdkws.FriendRequest friendRequests = 1;
   int32 total = 2;
 }
 
@@ -201,9 +201,9 @@ message getSpecifiedFriendsInfoReq {
 }
 
 message getSpecifiedFriendsInfoInfo {
-  openim.sdkws.UserInfo userInfo = 1;
-  openim.sdkws.FriendInfo friendInfo = 2;
-  openim.sdkws.BlackInfo blackInfo = 3;
+  server.sdkws.UserInfo userInfo = 1;
+  server.sdkws.FriendInfo friendInfo = 2;
+  server.sdkws.BlackInfo blackInfo = 3;
 }
 
 message getSpecifiedFriendsInfoResp {
@@ -221,8 +221,8 @@ message getIncrementalFriendsResp {
   string versionID = 2;
   bool full = 3;
   repeated string delete = 4;
-  repeated openim.sdkws.FriendInfo insert = 5;
-  repeated openim.sdkws.FriendInfo update = 6;
+  repeated server.sdkws.FriendInfo insert = 5;
+  repeated server.sdkws.FriendInfo update = 6;
   uint64 sortVersion = 7;
 }
 
@@ -236,8 +236,8 @@ message getIncrementalBlacksResp {
   string versionID = 2;
   bool full = 3;
   repeated string delete = 4;
-  repeated openim.sdkws.BlackInfo insert = 5;
-  repeated openim.sdkws.BlackInfo update = 6;
+  repeated server.sdkws.BlackInfo insert = 5;
+  repeated server.sdkws.BlackInfo update = 6;
 }
 
 message GetSpecifiedBlacksReq {
@@ -246,7 +246,7 @@ message GetSpecifiedBlacksReq {
 }
 
 message GetSpecifiedBlacksResp {
-  repeated openim.sdkws.BlackInfo blacks = 1;
+  repeated server.sdkws.BlackInfo blacks = 1;
   int32 total = 2;
 }
 
@@ -264,8 +264,8 @@ message getFullFriendUserIDsResp {
 
 message notificationUserInfoUpdateReq {
   string userID = 1;
-  openim.sdkws.UserInfo oldUserInfo = 2;
-  openim.sdkws.UserInfo newUserInfo = 3;
+  server.sdkws.UserInfo oldUserInfo = 2;
+  server.sdkws.UserInfo newUserInfo = 3;
 }
 
 message notificationUserInfoUpdateResp {}

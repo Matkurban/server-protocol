@@ -1,5 +1,5 @@
 syntax = "proto3";
-package openim.msggateway;
+package server.msggateway;
 
 import "sdkws/sdkws.proto";
 

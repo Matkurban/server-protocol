@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-package openim.protobuf;
+package server.protobuf;
 
 option go_package = "github.com/Matkurban/server-protocol/wrapperspb";
 

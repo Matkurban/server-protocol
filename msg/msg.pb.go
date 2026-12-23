@@ -3596,7 +3596,7 @@ type GetSeqMessageReq struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	UserID        string                 `protobuf:"bytes,1,opt,name=userID,proto3" json:"userID"`
 	Conversations []*ConversationSeqs    `protobuf:"bytes,2,rep,name=conversations,proto3" json:"conversations"`
-	Order         sdkws.PullOrder        `protobuf:"varint,3,opt,name=order,proto3,enum=openim.sdkws.PullOrder" json:"order"`
+	Order         sdkws.PullOrder        `protobuf:"varint,3,opt,name=order,proto3,enum=server.sdkws.PullOrder" json:"order"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -4609,19 +4609,19 @@ var File_msg_msg_proto protoreflect.FileDescriptor
 const file_msg_msg_proto_rawDesc = "" +
 	"\n" +
 	"\rmsg/msg.proto\x12\n" +
-	"openim.msg\x1a\x1fconversation/conversation.proto\x1a\x11sdkws/sdkws.proto\"T\n" +
+	"server.msg\x1a\x1fconversation/conversation.proto\x1a\x11sdkws/sdkws.proto\"T\n" +
 	"\vMsgDataToMQ\x12\x14\n" +
 	"\x05token\x18\x01 \x01(\tR\x05token\x12/\n" +
-	"\amsgData\x18\x02 \x01(\v2\x15.openim.sdkws.MsgDataR\amsgData\">\n" +
+	"\amsgData\x18\x02 \x01(\v2\x15.server.sdkws.MsgDataR\amsgData\">\n" +
 	"\vMsgDataToDB\x12/\n" +
-	"\amsgData\x18\x01 \x01(\v2\x15.openim.sdkws.MsgDataR\amsgData\"j\n" +
+	"\amsgData\x18\x01 \x01(\v2\x15.server.sdkws.MsgDataR\amsgData\"j\n" +
 	"\x0fPushMsgDataToMQ\x12/\n" +
-	"\amsgData\x18\x01 \x01(\v2\x15.openim.sdkws.MsgDataR\amsgData\x12&\n" +
+	"\amsgData\x18\x01 \x01(\v2\x15.server.sdkws.MsgDataR\amsgData\x12&\n" +
 	"\x0econversationID\x18\x02 \x01(\tR\x0econversationID\"\x87\x01\n" +
 	"\x12MsgDataToMongoByMQ\x12\x18\n" +
 	"\alastSeq\x18\x01 \x01(\x03R\alastSeq\x12&\n" +
 	"\x0econversationID\x18\x02 \x01(\tR\x0econversationID\x12/\n" +
-	"\amsgData\x18\x03 \x03(\v2\x15.openim.sdkws.MsgDataR\amsgData\",\n" +
+	"\amsgData\x18\x03 \x03(\v2\x15.server.sdkws.MsgDataR\amsgData\",\n" +
 	"\x12GetMaxAndMinSeqReq\x12\x16\n" +
 	"\x06UserID\x18\x01 \x01(\tR\x06UserID\"E\n" +
 	"\x13GetMaxAndMinSeqResp\x12\x16\n" +
@@ -4629,20 +4629,20 @@ const file_msg_msg_proto_rawDesc = "" +
 	"\x06MinSeq\x18\x02 \x01(\x03R\x06MinSeq\"=\n" +
 	"\n" +
 	"SendMsgReq\x12/\n" +
-	"\amsgData\x18\x03 \x01(\v2\x15.openim.sdkws.MsgDataR\amsgData\"\xae\x01\n" +
+	"\amsgData\x18\x03 \x01(\v2\x15.server.sdkws.MsgDataR\amsgData\"\xae\x01\n" +
 	"\vSendMsgResp\x12 \n" +
 	"\vserverMsgID\x18\x01 \x01(\tR\vserverMsgID\x12 \n" +
 	"\vclientMsgID\x18\x02 \x01(\tR\vclientMsgID\x12\x1a\n" +
 	"\bsendTime\x18\x03 \x01(\x03R\bsendTime\x12-\n" +
-	"\x06modify\x18\x04 \x01(\v2\x15.openim.sdkws.MsgDataR\x06modify\x12\x10\n" +
+	"\x06modify\x18\x04 \x01(\v2\x15.server.sdkws.MsgDataR\x06modify\x12\x10\n" +
 	"\x03seq\x18\x05 \x01(\x03R\x03seq\"C\n" +
 	"\x10SendSimpleMsgReq\x12/\n" +
-	"\amsgData\x18\x03 \x01(\v2\x15.openim.sdkws.MsgDataR\amsgData\"\xa2\x01\n" +
+	"\amsgData\x18\x03 \x01(\v2\x15.server.sdkws.MsgDataR\amsgData\"\xa2\x01\n" +
 	"\x11SendSimpleMsgResp\x12 \n" +
 	"\vserverMsgID\x18\x01 \x01(\tR\vserverMsgID\x12 \n" +
 	"\vclientMsgID\x18\x02 \x01(\tR\vclientMsgID\x12\x1a\n" +
 	"\bsendTime\x18\x03 \x01(\x03R\bsendTime\x12-\n" +
-	"\x06modify\x18\x04 \x01(\v2\x15.openim.sdkws.MsgDataR\x06modify\"-\n" +
+	"\x06modify\x18\x04 \x01(\v2\x15.server.sdkws.MsgDataR\x06modify\"-\n" +
 	"\x13SetSendMsgStatusReq\x12\x16\n" +
 	"\x06status\x18\x01 \x01(\x05R\x06status\"\x16\n" +
 	"\x14SetSendMsgStatusResp\"\x15\n" +
@@ -4650,7 +4650,7 @@ const file_msg_msg_proto_rawDesc = "" +
 	"\x14GetSendMsgStatusResp\x12\x16\n" +
 	"\x06status\x18\x01 \x01(\x05R\x06status\"p\n" +
 	"\x13MsgDataToModifyByMQ\x121\n" +
-	"\bmessages\x18\x01 \x03(\v2\x15.openim.sdkws.MsgDataR\bmessages\x12&\n" +
+	"\bmessages\x18\x01 \x03(\v2\x15.server.sdkws.MsgDataR\bmessages\x12&\n" +
 	"\x0econversationID\x18\x02 \x01(\tR\x0econversationID\"\f\n" +
 	"\n" +
 	"DelMsgsReq\"\r\n" +
@@ -4689,17 +4689,17 @@ const file_msg_msg_proto_rawDesc = "" +
 	"\x18ClearConversationsMsgReq\x12(\n" +
 	"\x0fconversationIDs\x18\x01 \x03(\tR\x0fconversationIDs\x12\x16\n" +
 	"\x06userID\x18\x02 \x01(\tR\x06userID\x12?\n" +
-	"\rdeleteSyncOpt\x18\x03 \x01(\v2\x19.openim.msg.DeleteSyncOptR\rdeleteSyncOpt\"\x1b\n" +
+	"\rdeleteSyncOpt\x18\x03 \x01(\v2\x19.server.msg.DeleteSyncOptR\rdeleteSyncOpt\"\x1b\n" +
 	"\x19ClearConversationsMsgResp\"m\n" +
 	"\x12UserClearAllMsgReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12?\n" +
-	"\rdeleteSyncOpt\x18\x03 \x01(\v2\x19.openim.msg.DeleteSyncOptR\rdeleteSyncOpt\"\x15\n" +
+	"\rdeleteSyncOpt\x18\x03 \x01(\v2\x19.server.msg.DeleteSyncOptR\rdeleteSyncOpt\"\x15\n" +
 	"\x13UserClearAllMsgResp\"\xa4\x01\n" +
 	"\rDeleteMsgsReq\x12&\n" +
 	"\x0econversationID\x18\x01 \x01(\tR\x0econversationID\x12\x12\n" +
 	"\x04seqs\x18\x02 \x03(\x03R\x04seqs\x12\x16\n" +
 	"\x06userID\x18\x03 \x01(\tR\x06userID\x12?\n" +
-	"\rdeleteSyncOpt\x18\x04 \x01(\v2\x19.openim.msg.DeleteSyncOptR\rdeleteSyncOpt\"\x10\n" +
+	"\rdeleteSyncOpt\x18\x04 \x01(\v2\x19.server.msg.DeleteSyncOptR\rdeleteSyncOpt\"\x10\n" +
 	"\x0eDeleteMsgsResp\"^\n" +
 	"\x14DeleteMsgPhysicalReq\x12(\n" +
 	"\x0fconversationIDs\x18\x01 \x03(\tR\x0fconversationIDs\x12\x1c\n" +
@@ -4715,21 +4715,21 @@ const file_msg_msg_proto_rawDesc = "" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12(\n" +
 	"\x0fconversationIDs\x18\x02 \x03(\tR\x0fconversationIDs\"\x8b\x01\n" +
 	"\fSeqsInfoResp\x12?\n" +
-	"\amaxSeqs\x18\x01 \x03(\v2%.openim.msg.SeqsInfoResp.MaxSeqsEntryR\amaxSeqs\x1a:\n" +
+	"\amaxSeqs\x18\x01 \x03(\v2%.server.msg.SeqsInfoResp.MaxSeqsEntryR\amaxSeqs\x1a:\n" +
 	"\fMaxSeqsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
 	"\x05value\x18\x02 \x01(\x03R\x05value:\x028\x01\"\xd1\x01\n" +
 	"\x1aGetMsgByConversationIDsReq\x12(\n" +
 	"\x0fconversationIDs\x18\x01 \x03(\tR\x0fconversationIDs\x12M\n" +
-	"\amaxSeqs\x18\x02 \x03(\v23.openim.msg.GetMsgByConversationIDsReq.MaxSeqsEntryR\amaxSeqs\x1a:\n" +
+	"\amaxSeqs\x18\x02 \x03(\v23.server.msg.GetMsgByConversationIDsReq.MaxSeqsEntryR\amaxSeqs\x1a:\n" +
 	"\fMaxSeqsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
 	"\x05value\x18\x02 \x01(\x03R\x05value:\x028\x01\"\xc4\x01\n" +
 	"\x1bGetMsgByConversationIDsResp\x12Q\n" +
-	"\bmsgDatas\x18\x01 \x03(\v25.openim.msg.GetMsgByConversationIDsResp.MsgDatasEntryR\bmsgDatas\x1aR\n" +
+	"\bmsgDatas\x18\x01 \x03(\v25.server.msg.GetMsgByConversationIDsResp.MsgDatasEntryR\bmsgDatas\x1aR\n" +
 	"\rMsgDatasEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12+\n" +
-	"\x05value\x18\x02 \x01(\v2\x15.openim.sdkws.MsgDataR\x05value:\x028\x01\"B\n" +
+	"\x05value\x18\x02 \x01(\v2\x15.server.sdkws.MsgDataR\x05value:\x028\x01\"B\n" +
 	"\x18GetConversationMaxSeqReq\x12&\n" +
 	"\x0econversationID\x18\x01 \x01(\tR\x0econversationID\"3\n" +
 	"\x19GetConversationMaxSeqResp\x12\x16\n" +
@@ -4747,28 +4747,28 @@ const file_msg_msg_proto_rawDesc = "" +
 	"maxSeqTime\x18\x03 \x01(\x03R\n" +
 	"maxSeqTime\"\xf7\x01\n" +
 	"$GetConversationsHasReadAndMaxSeqResp\x12N\n" +
-	"\x04seqs\x18\x01 \x03(\v2:.openim.msg.GetConversationsHasReadAndMaxSeqResp.SeqsEntryR\x04seqs\x124\n" +
+	"\x04seqs\x18\x01 \x03(\v2:.server.msg.GetConversationsHasReadAndMaxSeqResp.SeqsEntryR\x04seqs\x124\n" +
 	"\x15pinnedConversationIDs\x18\x02 \x03(\tR\x15pinnedConversationIDs\x1aI\n" +
 	"\tSeqsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12&\n" +
-	"\x05value\x18\x02 \x01(\v2\x10.openim.msg.SeqsR\x05value:\x028\x01\"\xa3\x01\n" +
+	"\x05value\x18\x02 \x01(\v2\x10.server.msg.SeqsR\x05value:\x028\x01\"\xa3\x01\n" +
 	"\x10GetActiveUserReq\x12\x14\n" +
 	"\x05start\x18\x01 \x01(\x03R\x05start\x12\x10\n" +
 	"\x03end\x18\x02 \x01(\x03R\x03end\x12\x10\n" +
 	"\x03ase\x18\x03 \x01(\bR\x03ase\x12\x14\n" +
 	"\x05group\x18\x04 \x01(\bR\x05group\x12?\n" +
 	"\n" +
-	"pagination\x18\x05 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x05 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\"N\n" +
 	"\n" +
 	"ActiveUser\x12*\n" +
-	"\x04user\x18\x01 \x01(\v2\x16.openim.sdkws.UserInfoR\x04user\x12\x14\n" +
+	"\x04user\x18\x01 \x01(\v2\x16.server.sdkws.UserInfoR\x04user\x12\x14\n" +
 	"\x05count\x18\x02 \x01(\x03R\x05count\"\x85\x02\n" +
 	"\x11GetActiveUserResp\x12\x1a\n" +
 	"\bmsgCount\x18\x01 \x01(\x03R\bmsgCount\x12\x1c\n" +
 	"\tuserCount\x18\x02 \x01(\x03R\tuserCount\x12J\n" +
-	"\tdateCount\x18\x03 \x03(\v2,.openim.msg.GetActiveUserResp.DateCountEntryR\tdateCount\x12,\n" +
-	"\x05users\x18\x04 \x03(\v2\x16.openim.msg.ActiveUserR\x05users\x1a<\n" +
+	"\tdateCount\x18\x03 \x03(\v2,.server.msg.GetActiveUserResp.DateCountEntryR\tdateCount\x12,\n" +
+	"\x05users\x18\x04 \x03(\v2\x16.server.msg.ActiveUserR\x05users\x1a<\n" +
 	"\x0eDateCountEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
 	"\x05value\x18\x02 \x01(\x03R\x05value:\x028\x01\"\x8e\x01\n" +
@@ -4777,18 +4777,18 @@ const file_msg_msg_proto_rawDesc = "" +
 	"\x03end\x18\x02 \x01(\x03R\x03end\x12\x10\n" +
 	"\x03ase\x18\x03 \x01(\bR\x03ase\x12?\n" +
 	"\n" +
-	"pagination\x18\x04 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x04 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\"R\n" +
 	"\vActiveGroup\x12-\n" +
-	"\x05group\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x12\x14\n" +
+	"\x05group\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x12\x14\n" +
 	"\x05count\x18\x02 \x01(\x03R\x05count\"\x8c\x02\n" +
 	"\x12GetActiveGroupResp\x12\x1a\n" +
 	"\bmsgCount\x18\x01 \x01(\x03R\bmsgCount\x12\x1e\n" +
 	"\n" +
 	"groupCount\x18\x02 \x01(\x03R\n" +
 	"groupCount\x12K\n" +
-	"\tdateCount\x18\x03 \x03(\v2-.openim.msg.GetActiveGroupResp.DateCountEntryR\tdateCount\x12/\n" +
-	"\x06groups\x18\x04 \x03(\v2\x17.openim.msg.ActiveGroupR\x06groups\x1a<\n" +
+	"\tdateCount\x18\x03 \x03(\v2-.server.msg.GetActiveGroupResp.DateCountEntryR\tdateCount\x12/\n" +
+	"\x06groups\x18\x04 \x03(\v2\x17.server.msg.ActiveGroupR\x06groups\x1a<\n" +
 	"\x0eDateCountEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
 	"\x05value\x18\x02 \x01(\x03R\x05value:\x028\x01\"\xe3\x01\n" +
@@ -4799,16 +4799,16 @@ const file_msg_msg_proto_rawDesc = "" +
 	"\bsendTime\x18\x04 \x01(\tR\bsendTime\x12 \n" +
 	"\vsessionType\x18\x05 \x01(\x05R\vsessionType\x12?\n" +
 	"\n" +
-	"pagination\x18\x06 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x06 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\"\\\n" +
 	"\rSearchChatLog\x12-\n" +
-	"\achatLog\x18\x01 \x01(\v2\x13.openim.msg.ChatLogR\achatLog\x12\x1c\n" +
+	"\achatLog\x18\x01 \x01(\v2\x13.server.msg.ChatLogR\achatLog\x12\x1c\n" +
 	"\tisRevoked\x18\x02 \x01(\bR\tisRevoked\"`\n" +
 	"\x0fSearchedMsgData\x12/\n" +
-	"\amsgData\x18\x01 \x01(\v2\x15.openim.sdkws.MsgDataR\amsgData\x12\x1c\n" +
+	"\amsgData\x18\x01 \x01(\v2\x15.server.sdkws.MsgDataR\amsgData\x12\x1c\n" +
 	"\tisRevoked\x18\x02 \x01(\bR\tisRevoked\"l\n" +
 	"\x11SearchMessageResp\x125\n" +
-	"\bchatLogs\x18\x01 \x03(\v2\x19.openim.msg.SearchChatLogR\bchatLogs\x12 \n" +
+	"\bchatLogs\x18\x01 \x03(\v2\x19.server.msg.SearchChatLogR\bchatLogs\x12 \n" +
 	"\vchatLogsNum\x18\x02 \x01(\x05R\vchatLogsNum\"\xcf\x05\n" +
 	"\aChatLog\x12 \n" +
 	"\vserverMsgID\x18\x01 \x01(\tR\vserverMsgID\x12 \n" +
@@ -4843,7 +4843,7 @@ const file_msg_msg_proto_rawDesc = "" +
 	"\n" +
 	"recvIDList\x18\x01 \x03(\tR\n" +
 	"recvIDList\x12/\n" +
-	"\amsgData\x18\x02 \x01(\v2\x15.openim.sdkws.MsgDataR\amsgData\"\x16\n" +
+	"\amsgData\x18\x02 \x01(\v2\x15.server.sdkws.MsgDataR\amsgData\"\x16\n" +
 	"\x14batchSendMessageResp\"\x12\n" +
 	"\x10GetServerTimeReq\"3\n" +
 	"\x11GetServerTimeResp\x12\x1e\n" +
@@ -4851,7 +4851,7 @@ const file_msg_msg_proto_rawDesc = "" +
 	"serverTime\x18\x01 \x01(\x03R\n" +
 	"serverTime\"V\n" +
 	"\vClearMsgReq\x12G\n" +
-	"\rconversations\x18\x01 \x03(\v2!.openim.conversation.ConversationR\rconversations\"\x0e\n" +
+	"\rconversations\x18\x01 \x03(\v2!.server.conversation.ConversationR\rconversations\"\x0e\n" +
 	"\fClearMsgResp\"E\n" +
 	"\x0fDestructMsgsReq\x12\x1c\n" +
 	"\ttimestamp\x18\x01 \x01(\x03R\ttimestamp\x12\x14\n" +
@@ -4868,17 +4868,17 @@ const file_msg_msg_proto_rawDesc = "" +
 	"\x04seqs\x18\x03 \x03(\x03R\x04seqs\"\x9d\x01\n" +
 	"\x10GetSeqMessageReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12B\n" +
-	"\rconversations\x18\x02 \x03(\v2\x1c.openim.msg.ConversationSeqsR\rconversations\x12-\n" +
-	"\x05order\x18\x03 \x01(\x0e2\x17.openim.sdkws.PullOrderR\x05order\"\xdf\x02\n" +
+	"\rconversations\x18\x02 \x03(\v2\x1c.server.msg.ConversationSeqsR\rconversations\x12-\n" +
+	"\x05order\x18\x03 \x01(\x0e2\x17.server.sdkws.PullOrderR\x05order\"\xdf\x02\n" +
 	"\x11GetSeqMessageResp\x12;\n" +
-	"\x04msgs\x18\x01 \x03(\v2'.openim.msg.GetSeqMessageResp.MsgsEntryR\x04msgs\x12_\n" +
-	"\x10notificationMsgs\x18\x02 \x03(\v23.openim.msg.GetSeqMessageResp.NotificationMsgsEntryR\x10notificationMsgs\x1aO\n" +
+	"\x04msgs\x18\x01 \x03(\v2'.server.msg.GetSeqMessageResp.MsgsEntryR\x04msgs\x12_\n" +
+	"\x10notificationMsgs\x18\x02 \x03(\v23.server.msg.GetSeqMessageResp.NotificationMsgsEntryR\x10notificationMsgs\x1aO\n" +
 	"\tMsgsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12,\n" +
-	"\x05value\x18\x02 \x01(\v2\x16.openim.sdkws.PullMsgsR\x05value:\x028\x01\x1a[\n" +
+	"\x05value\x18\x02 \x01(\v2\x16.server.sdkws.PullMsgsR\x05value:\x028\x01\x1a[\n" +
 	"\x15NotificationMsgsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12,\n" +
-	"\x05value\x18\x02 \x01(\v2\x16.openim.sdkws.PullMsgsR\x05value:\x028\x01\"Z\n" +
+	"\x05value\x18\x02 \x01(\v2\x16.server.sdkws.PullMsgsR\x05value:\x028\x01\"Z\n" +
 	"\x18GetActiveConversationReq\x12(\n" +
 	"\x0fconversationIDs\x18\x01 \x03(\tR\x0fconversationIDs\x12\x14\n" +
 	"\x05limit\x18\x02 \x01(\x03R\x05limit\"p\n" +
@@ -4887,7 +4887,7 @@ const file_msg_msg_proto_rawDesc = "" +
 	"\blastTime\x18\x02 \x01(\x03R\blastTime\x12\x16\n" +
 	"\x06maxSeq\x18\x03 \x01(\x03R\x06maxSeq\"a\n" +
 	"\x19GetActiveConversationResp\x12D\n" +
-	"\rconversations\x18\x01 \x03(\v2\x1e.openim.msg.ActiveConversationR\rconversations\"\x80\x01\n" +
+	"\rconversations\x18\x01 \x03(\v2\x1e.server.msg.ActiveConversationR\rconversations\"\x80\x01\n" +
 	"\x1cSetUserConversationMaxSeqReq\x12&\n" +
 	"\x0econversationID\x18\x01 \x01(\tR\x0econversationID\x12 \n" +
 	"\vownerUserID\x18\x02 \x03(\tR\vownerUserID\x12\x16\n" +
@@ -4907,10 +4907,10 @@ const file_msg_msg_proto_rawDesc = "" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12(\n" +
 	"\x0fconversationIDs\x18\x02 \x03(\tR\x0fconversationIDs\"\xa2\x01\n" +
 	"\x12GetLastMessageResp\x12<\n" +
-	"\x04msgs\x18\x01 \x03(\v2(.openim.msg.GetLastMessageResp.MsgsEntryR\x04msgs\x1aN\n" +
+	"\x04msgs\x18\x01 \x03(\v2(.server.msg.GetLastMessageResp.MsgsEntryR\x04msgs\x1aN\n" +
 	"\tMsgsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12+\n" +
-	"\x05value\x18\x02 \x01(\v2\x15.openim.sdkws.MsgDataR\x05value:\x028\x01\"\xaa\x01\n" +
+	"\x05value\x18\x02 \x01(\v2\x15.server.sdkws.MsgDataR\x05value:\x028\x01\"\xaa\x01\n" +
 	"\x12AppendStreamMsgReq\x12&\n" +
 	"\x0econversationID\x18\x01 \x01(\tR\x0econversationID\x12 \n" +
 	"\vclientMsgID\x18\x02 \x01(\tR\vclientMsgID\x12\x1e\n" +
@@ -4942,44 +4942,44 @@ const file_msg_msg_proto_rawDesc = "" +
 	"\fmodifiedTime\x18\x01 \x01(\x03R\fmodifiedTime\x12$\n" +
 	"\rmodifiedCount\x18\x02 \x01(\x03R\rmodifiedCount2\xf5\x18\n" +
 	"\x03msg\x12D\n" +
-	"\tGetMaxSeq\x12\x1a.openim.sdkws.GetMaxSeqReq\x1a\x1b.openim.sdkws.GetMaxSeqResp\x12A\n" +
+	"\tGetMaxSeq\x12\x1a.server.sdkws.GetMaxSeqReq\x1a\x1b.server.sdkws.GetMaxSeqResp\x12A\n" +
 	"\n" +
-	"GetMaxSeqs\x12\x19.openim.msg.GetMaxSeqsReq\x1a\x18.openim.msg.SeqsInfoResp\x12I\n" +
-	"\x0eGetHasReadSeqs\x12\x1d.openim.msg.GetHasReadSeqsReq\x1a\x18.openim.msg.SeqsInfoResp\x12j\n" +
-	"\x17GetMsgByConversationIDs\x12&.openim.msg.GetMsgByConversationIDsReq\x1a'.openim.msg.GetMsgByConversationIDsResp\x12d\n" +
-	"\x15GetConversationMaxSeq\x12$.openim.msg.GetConversationMaxSeqReq\x1a%.openim.msg.GetConversationMaxSeqResp\x12\\\n" +
-	"\x11PullMessageBySeqs\x12\".openim.sdkws.PullMessageBySeqsReq\x1a#.openim.sdkws.PullMessageBySeqsResp\x12L\n" +
-	"\rGetSeqMessage\x12\x1c.openim.msg.GetSeqMessageReq\x1a\x1d.openim.msg.GetSeqMessageResp\x12L\n" +
-	"\rSearchMessage\x12\x1c.openim.msg.SearchMessageReq\x1a\x1d.openim.msg.SearchMessageResp\x12:\n" +
-	"\aSendMsg\x12\x16.openim.msg.SendMsgReq\x1a\x17.openim.msg.SendMsgResp\x12L\n" +
-	"\rSendSimpleMsg\x12\x1c.openim.msg.SendSimpleMsgReq\x1a\x1d.openim.msg.SendSimpleMsgResp\x12s\n" +
-	"\x1aSetUserConversationsMinSeq\x12).openim.msg.SetUserConversationsMinSeqReq\x1a*.openim.msg.SetUserConversationsMinSeqResp\x12d\n" +
-	"\x15ClearConversationsMsg\x12$.openim.msg.ClearConversationsMsgReq\x1a%.openim.msg.ClearConversationsMsgResp\x12R\n" +
-	"\x0fUserClearAllMsg\x12\x1e.openim.msg.UserClearAllMsgReq\x1a\x1f.openim.msg.UserClearAllMsgResp\x12C\n" +
+	"GetMaxSeqs\x12\x19.server.msg.GetMaxSeqsReq\x1a\x18.server.msg.SeqsInfoResp\x12I\n" +
+	"\x0eGetHasReadSeqs\x12\x1d.server.msg.GetHasReadSeqsReq\x1a\x18.server.msg.SeqsInfoResp\x12j\n" +
+	"\x17GetMsgByConversationIDs\x12&.server.msg.GetMsgByConversationIDsReq\x1a'.server.msg.GetMsgByConversationIDsResp\x12d\n" +
+	"\x15GetConversationMaxSeq\x12$.server.msg.GetConversationMaxSeqReq\x1a%.server.msg.GetConversationMaxSeqResp\x12\\\n" +
+	"\x11PullMessageBySeqs\x12\".server.sdkws.PullMessageBySeqsReq\x1a#.server.sdkws.PullMessageBySeqsResp\x12L\n" +
+	"\rGetSeqMessage\x12\x1c.server.msg.GetSeqMessageReq\x1a\x1d.server.msg.GetSeqMessageResp\x12L\n" +
+	"\rSearchMessage\x12\x1c.server.msg.SearchMessageReq\x1a\x1d.server.msg.SearchMessageResp\x12:\n" +
+	"\aSendMsg\x12\x16.server.msg.SendMsgReq\x1a\x17.server.msg.SendMsgResp\x12L\n" +
+	"\rSendSimpleMsg\x12\x1c.server.msg.SendSimpleMsgReq\x1a\x1d.server.msg.SendSimpleMsgResp\x12s\n" +
+	"\x1aSetUserConversationsMinSeq\x12).server.msg.SetUserConversationsMinSeqReq\x1a*.server.msg.SetUserConversationsMinSeqResp\x12d\n" +
+	"\x15ClearConversationsMsg\x12$.server.msg.ClearConversationsMsgReq\x1a%.server.msg.ClearConversationsMsgResp\x12R\n" +
+	"\x0fUserClearAllMsg\x12\x1e.server.msg.UserClearAllMsgReq\x1a\x1f.server.msg.UserClearAllMsgResp\x12C\n" +
 	"\n" +
-	"DeleteMsgs\x12\x19.openim.msg.DeleteMsgsReq\x1a\x1a.openim.msg.DeleteMsgsResp\x12g\n" +
-	"\x16DeleteMsgPhysicalBySeq\x12%.openim.msg.DeleteMsgPhysicalBySeqReq\x1a&.openim.msg.DeleteMsgPhysicalBySeqResp\x12X\n" +
-	"\x11DeleteMsgPhysical\x12 .openim.msg.DeleteMsgPhysicalReq\x1a!.openim.msg.DeleteMsgPhysicalResp\x12U\n" +
-	"\x10SetSendMsgStatus\x12\x1f.openim.msg.SetSendMsgStatusReq\x1a .openim.msg.SetSendMsgStatusResp\x12U\n" +
-	"\x10GetSendMsgStatus\x12\x1f.openim.msg.GetSendMsgStatusReq\x1a .openim.msg.GetSendMsgStatusResp\x12@\n" +
-	"\tRevokeMsg\x12\x18.openim.msg.RevokeMsgReq\x1a\x19.openim.msg.RevokeMsgResp\x12O\n" +
-	"\x0eMarkMsgsAsRead\x12\x1d.openim.msg.MarkMsgsAsReadReq\x1a\x1e.openim.msg.MarkMsgsAsReadResp\x12g\n" +
-	"\x16MarkConversationAsRead\x12%.openim.msg.MarkConversationAsReadReq\x1a&.openim.msg.MarkConversationAsReadResp\x12p\n" +
-	"\x19SetConversationHasReadSeq\x12(.openim.msg.SetConversationHasReadSeqReq\x1a).openim.msg.SetConversationHasReadSeqResp\x12\x85\x01\n" +
-	" GetConversationsHasReadAndMaxSeq\x12/.openim.msg.GetConversationsHasReadAndMaxSeqReq\x1a0.openim.msg.GetConversationsHasReadAndMaxSeqResp\x12L\n" +
-	"\rGetActiveUser\x12\x1c.openim.msg.GetActiveUserReq\x1a\x1d.openim.msg.GetActiveUserResp\x12O\n" +
-	"\x0eGetActiveGroup\x12\x1d.openim.msg.GetActiveGroupReq\x1a\x1e.openim.msg.GetActiveGroupResp\x12L\n" +
-	"\rGetServerTime\x12\x1c.openim.msg.GetServerTimeReq\x1a\x1d.openim.msg.GetServerTimeResp\x12=\n" +
-	"\bClearMsg\x12\x17.openim.msg.ClearMsgReq\x1a\x18.openim.msg.ClearMsgResp\x12I\n" +
-	"\fDestructMsgs\x12\x1b.openim.msg.DestructMsgsReq\x1a\x1c.openim.msg.DestructMsgsResp\x12d\n" +
-	"\x15GetActiveConversation\x12$.openim.msg.GetActiveConversationReq\x1a%.openim.msg.GetActiveConversationResp\x12p\n" +
-	"\x19SetUserConversationMaxSeq\x12(.openim.msg.SetUserConversationMaxSeqReq\x1a).openim.msg.SetUserConversationMaxSeqResp\x12p\n" +
-	"\x19SetUserConversationMinSeq\x12(.openim.msg.SetUserConversationMinSeqReq\x1a).openim.msg.SetUserConversationMinSeqResp\x12j\n" +
-	"\x17GetLastMessageSeqByTime\x12&.openim.msg.GetLastMessageSeqByTimeReq\x1a'.openim.msg.GetLastMessageSeqByTimeResp\x12O\n" +
-	"\x0eGetLastMessage\x12\x1d.openim.msg.GetLastMessageReq\x1a\x1e.openim.msg.GetLastMessageResp\x12R\n" +
-	"\x0fAppendStreamMsg\x12\x1e.openim.msg.AppendStreamMsgReq\x1a\x1f.openim.msg.AppendStreamMsgResp\x12I\n" +
-	"\fGetStreamMsg\x12\x1b.openim.msg.GetStreamMsgReq\x1a\x1c.openim.msg.GetStreamMsgResp\x12L\n" +
-	"\rModifyMessage\x12\x1c.openim.msg.ModifyMessageReq\x1a\x1d.openim.msg.ModifyMessageRespB*Z(github.com/Matkurban/server-protocol/msgb\x06proto3"
+	"DeleteMsgs\x12\x19.server.msg.DeleteMsgsReq\x1a\x1a.server.msg.DeleteMsgsResp\x12g\n" +
+	"\x16DeleteMsgPhysicalBySeq\x12%.server.msg.DeleteMsgPhysicalBySeqReq\x1a&.server.msg.DeleteMsgPhysicalBySeqResp\x12X\n" +
+	"\x11DeleteMsgPhysical\x12 .server.msg.DeleteMsgPhysicalReq\x1a!.server.msg.DeleteMsgPhysicalResp\x12U\n" +
+	"\x10SetSendMsgStatus\x12\x1f.server.msg.SetSendMsgStatusReq\x1a .server.msg.SetSendMsgStatusResp\x12U\n" +
+	"\x10GetSendMsgStatus\x12\x1f.server.msg.GetSendMsgStatusReq\x1a .server.msg.GetSendMsgStatusResp\x12@\n" +
+	"\tRevokeMsg\x12\x18.server.msg.RevokeMsgReq\x1a\x19.server.msg.RevokeMsgResp\x12O\n" +
+	"\x0eMarkMsgsAsRead\x12\x1d.server.msg.MarkMsgsAsReadReq\x1a\x1e.server.msg.MarkMsgsAsReadResp\x12g\n" +
+	"\x16MarkConversationAsRead\x12%.server.msg.MarkConversationAsReadReq\x1a&.server.msg.MarkConversationAsReadResp\x12p\n" +
+	"\x19SetConversationHasReadSeq\x12(.server.msg.SetConversationHasReadSeqReq\x1a).server.msg.SetConversationHasReadSeqResp\x12\x85\x01\n" +
+	" GetConversationsHasReadAndMaxSeq\x12/.server.msg.GetConversationsHasReadAndMaxSeqReq\x1a0.server.msg.GetConversationsHasReadAndMaxSeqResp\x12L\n" +
+	"\rGetActiveUser\x12\x1c.server.msg.GetActiveUserReq\x1a\x1d.server.msg.GetActiveUserResp\x12O\n" +
+	"\x0eGetActiveGroup\x12\x1d.server.msg.GetActiveGroupReq\x1a\x1e.server.msg.GetActiveGroupResp\x12L\n" +
+	"\rGetServerTime\x12\x1c.server.msg.GetServerTimeReq\x1a\x1d.server.msg.GetServerTimeResp\x12=\n" +
+	"\bClearMsg\x12\x17.server.msg.ClearMsgReq\x1a\x18.server.msg.ClearMsgResp\x12I\n" +
+	"\fDestructMsgs\x12\x1b.server.msg.DestructMsgsReq\x1a\x1c.server.msg.DestructMsgsResp\x12d\n" +
+	"\x15GetActiveConversation\x12$.server.msg.GetActiveConversationReq\x1a%.server.msg.GetActiveConversationResp\x12p\n" +
+	"\x19SetUserConversationMaxSeq\x12(.server.msg.SetUserConversationMaxSeqReq\x1a).server.msg.SetUserConversationMaxSeqResp\x12p\n" +
+	"\x19SetUserConversationMinSeq\x12(.server.msg.SetUserConversationMinSeqReq\x1a).server.msg.SetUserConversationMinSeqResp\x12j\n" +
+	"\x17GetLastMessageSeqByTime\x12&.server.msg.GetLastMessageSeqByTimeReq\x1a'.server.msg.GetLastMessageSeqByTimeResp\x12O\n" +
+	"\x0eGetLastMessage\x12\x1d.server.msg.GetLastMessageReq\x1a\x1e.server.msg.GetLastMessageResp\x12R\n" +
+	"\x0fAppendStreamMsg\x12\x1e.server.msg.AppendStreamMsgReq\x1a\x1f.server.msg.AppendStreamMsgResp\x12I\n" +
+	"\fGetStreamMsg\x12\x1b.server.msg.GetStreamMsgReq\x1a\x1c.server.msg.GetStreamMsgResp\x12L\n" +
+	"\rModifyMessage\x12\x1c.server.msg.ModifyMessageReq\x1a\x1d.server.msg.ModifyMessageRespB*Z(github.com/Matkurban/server-protocol/msgb\x06proto3"
 
 var (
 	file_msg_msg_proto_rawDescOnce sync.Once
@@ -4995,228 +4995,228 @@ func file_msg_msg_proto_rawDescGZIP() []byte {
 
 var file_msg_msg_proto_msgTypes = make([]protoimpl.MessageInfo, 96)
 var file_msg_msg_proto_goTypes = []any{
-	(*MsgDataToMQ)(nil),                          // 0: openim.msg.MsgDataToMQ
-	(*MsgDataToDB)(nil),                          // 1: openim.msg.MsgDataToDB
-	(*PushMsgDataToMQ)(nil),                      // 2: openim.msg.PushMsgDataToMQ
-	(*MsgDataToMongoByMQ)(nil),                   // 3: openim.msg.MsgDataToMongoByMQ
-	(*GetMaxAndMinSeqReq)(nil),                   // 4: openim.msg.GetMaxAndMinSeqReq
-	(*GetMaxAndMinSeqResp)(nil),                  // 5: openim.msg.GetMaxAndMinSeqResp
-	(*SendMsgReq)(nil),                           // 6: openim.msg.SendMsgReq
-	(*SendMsgResp)(nil),                          // 7: openim.msg.SendMsgResp
-	(*SendSimpleMsgReq)(nil),                     // 8: openim.msg.SendSimpleMsgReq
-	(*SendSimpleMsgResp)(nil),                    // 9: openim.msg.SendSimpleMsgResp
-	(*SetSendMsgStatusReq)(nil),                  // 10: openim.msg.SetSendMsgStatusReq
-	(*SetSendMsgStatusResp)(nil),                 // 11: openim.msg.SetSendMsgStatusResp
-	(*GetSendMsgStatusReq)(nil),                  // 12: openim.msg.GetSendMsgStatusReq
-	(*GetSendMsgStatusResp)(nil),                 // 13: openim.msg.GetSendMsgStatusResp
-	(*MsgDataToModifyByMQ)(nil),                  // 14: openim.msg.MsgDataToModifyByMQ
-	(*DelMsgsReq)(nil),                           // 15: openim.msg.DelMsgsReq
-	(*DelMsgsResp)(nil),                          // 16: openim.msg.DelMsgsResp
-	(*RevokeMsgReq)(nil),                         // 17: openim.msg.RevokeMsgReq
-	(*RevokeMsgResp)(nil),                        // 18: openim.msg.RevokeMsgResp
-	(*MarkMsgsAsReadReq)(nil),                    // 19: openim.msg.MarkMsgsAsReadReq
-	(*MarkMsgsAsReadResp)(nil),                   // 20: openim.msg.MarkMsgsAsReadResp
-	(*MarkConversationAsReadReq)(nil),            // 21: openim.msg.MarkConversationAsReadReq
-	(*MarkConversationAsReadResp)(nil),           // 22: openim.msg.MarkConversationAsReadResp
-	(*SetConversationHasReadSeqReq)(nil),         // 23: openim.msg.SetConversationHasReadSeqReq
-	(*SetConversationHasReadSeqResp)(nil),        // 24: openim.msg.SetConversationHasReadSeqResp
-	(*DeleteSyncOpt)(nil),                        // 25: openim.msg.DeleteSyncOpt
-	(*ClearConversationsMsgReq)(nil),             // 26: openim.msg.ClearConversationsMsgReq
-	(*ClearConversationsMsgResp)(nil),            // 27: openim.msg.ClearConversationsMsgResp
-	(*UserClearAllMsgReq)(nil),                   // 28: openim.msg.UserClearAllMsgReq
-	(*UserClearAllMsgResp)(nil),                  // 29: openim.msg.UserClearAllMsgResp
-	(*DeleteMsgsReq)(nil),                        // 30: openim.msg.DeleteMsgsReq
-	(*DeleteMsgsResp)(nil),                       // 31: openim.msg.DeleteMsgsResp
-	(*DeleteMsgPhysicalReq)(nil),                 // 32: openim.msg.DeleteMsgPhysicalReq
-	(*DeleteMsgPhysicalResp)(nil),                // 33: openim.msg.DeleteMsgPhysicalResp
-	(*DeleteMsgPhysicalBySeqReq)(nil),            // 34: openim.msg.DeleteMsgPhysicalBySeqReq
-	(*DeleteMsgPhysicalBySeqResp)(nil),           // 35: openim.msg.DeleteMsgPhysicalBySeqResp
-	(*GetMaxSeqsReq)(nil),                        // 36: openim.msg.GetMaxSeqsReq
-	(*GetHasReadSeqsReq)(nil),                    // 37: openim.msg.GetHasReadSeqsReq
-	(*SeqsInfoResp)(nil),                         // 38: openim.msg.SeqsInfoResp
-	(*GetMsgByConversationIDsReq)(nil),           // 39: openim.msg.GetMsgByConversationIDsReq
-	(*GetMsgByConversationIDsResp)(nil),          // 40: openim.msg.GetMsgByConversationIDsResp
-	(*GetConversationMaxSeqReq)(nil),             // 41: openim.msg.GetConversationMaxSeqReq
-	(*GetConversationMaxSeqResp)(nil),            // 42: openim.msg.GetConversationMaxSeqResp
-	(*GetConversationsHasReadAndMaxSeqReq)(nil),  // 43: openim.msg.GetConversationsHasReadAndMaxSeqReq
-	(*Seqs)(nil),                                 // 44: openim.msg.Seqs
-	(*GetConversationsHasReadAndMaxSeqResp)(nil), // 45: openim.msg.GetConversationsHasReadAndMaxSeqResp
-	(*GetActiveUserReq)(nil),                     // 46: openim.msg.GetActiveUserReq
-	(*ActiveUser)(nil),                           // 47: openim.msg.ActiveUser
-	(*GetActiveUserResp)(nil),                    // 48: openim.msg.GetActiveUserResp
-	(*GetActiveGroupReq)(nil),                    // 49: openim.msg.GetActiveGroupReq
-	(*ActiveGroup)(nil),                          // 50: openim.msg.ActiveGroup
-	(*GetActiveGroupResp)(nil),                   // 51: openim.msg.GetActiveGroupResp
-	(*SearchMessageReq)(nil),                     // 52: openim.msg.SearchMessageReq
-	(*SearchChatLog)(nil),                        // 53: openim.msg.SearchChatLog
-	(*SearchedMsgData)(nil),                      // 54: openim.msg.SearchedMsgData
-	(*SearchMessageResp)(nil),                    // 55: openim.msg.SearchMessageResp
-	(*ChatLog)(nil),                              // 56: openim.msg.ChatLog
-	(*BatchSendMessageReq)(nil),                  // 57: openim.msg.batchSendMessageReq
-	(*BatchSendMessageResp)(nil),                 // 58: openim.msg.batchSendMessageResp
-	(*GetServerTimeReq)(nil),                     // 59: openim.msg.GetServerTimeReq
-	(*GetServerTimeResp)(nil),                    // 60: openim.msg.GetServerTimeResp
-	(*ClearMsgReq)(nil),                          // 61: openim.msg.ClearMsgReq
-	(*ClearMsgResp)(nil),                         // 62: openim.msg.ClearMsgResp
-	(*DestructMsgsReq)(nil),                      // 63: openim.msg.DestructMsgsReq
-	(*DestructMsgsResp)(nil),                     // 64: openim.msg.DestructMsgsResp
-	(*SetUserConversationsMinSeqReq)(nil),        // 65: openim.msg.SetUserConversationsMinSeqReq
-	(*SetUserConversationsMinSeqResp)(nil),       // 66: openim.msg.SetUserConversationsMinSeqResp
-	(*ConversationSeqs)(nil),                     // 67: openim.msg.ConversationSeqs
-	(*GetSeqMessageReq)(nil),                     // 68: openim.msg.GetSeqMessageReq
-	(*GetSeqMessageResp)(nil),                    // 69: openim.msg.GetSeqMessageResp
-	(*GetActiveConversationReq)(nil),             // 70: openim.msg.GetActiveConversationReq
-	(*ActiveConversation)(nil),                   // 71: openim.msg.ActiveConversation
-	(*GetActiveConversationResp)(nil),            // 72: openim.msg.GetActiveConversationResp
-	(*SetUserConversationMaxSeqReq)(nil),         // 73: openim.msg.SetUserConversationMaxSeqReq
-	(*SetUserConversationMaxSeqResp)(nil),        // 74: openim.msg.SetUserConversationMaxSeqResp
-	(*SetUserConversationMinSeqReq)(nil),         // 75: openim.msg.SetUserConversationMinSeqReq
-	(*SetUserConversationMinSeqResp)(nil),        // 76: openim.msg.SetUserConversationMinSeqResp
-	(*GetLastMessageSeqByTimeReq)(nil),           // 77: openim.msg.GetLastMessageSeqByTimeReq
-	(*GetLastMessageSeqByTimeResp)(nil),          // 78: openim.msg.GetLastMessageSeqByTimeResp
-	(*GetLastMessageReq)(nil),                    // 79: openim.msg.GetLastMessageReq
-	(*GetLastMessageResp)(nil),                   // 80: openim.msg.GetLastMessageResp
-	(*AppendStreamMsgReq)(nil),                   // 81: openim.msg.AppendStreamMsgReq
-	(*AppendStreamMsgResp)(nil),                  // 82: openim.msg.AppendStreamMsgResp
-	(*GetStreamMsgReq)(nil),                      // 83: openim.msg.GetStreamMsgReq
-	(*GetStreamMsgResp)(nil),                     // 84: openim.msg.GetStreamMsgResp
-	(*ModifyMessageReq)(nil),                     // 85: openim.msg.ModifyMessageReq
-	(*ModifyMessageResp)(nil),                    // 86: openim.msg.ModifyMessageResp
-	nil,                                          // 87: openim.msg.SeqsInfoResp.MaxSeqsEntry
-	nil,                                          // 88: openim.msg.GetMsgByConversationIDsReq.MaxSeqsEntry
-	nil,                                          // 89: openim.msg.GetMsgByConversationIDsResp.MsgDatasEntry
-	nil,                                          // 90: openim.msg.GetConversationsHasReadAndMaxSeqResp.SeqsEntry
-	nil,                                          // 91: openim.msg.GetActiveUserResp.DateCountEntry
-	nil,                                          // 92: openim.msg.GetActiveGroupResp.DateCountEntry
-	nil,                                          // 93: openim.msg.GetSeqMessageResp.MsgsEntry
-	nil,                                          // 94: openim.msg.GetSeqMessageResp.NotificationMsgsEntry
-	nil,                                          // 95: openim.msg.GetLastMessageResp.MsgsEntry
-	(*sdkws.MsgData)(nil),                        // 96: openim.sdkws.MsgData
-	(*sdkws.RequestPagination)(nil),              // 97: openim.sdkws.RequestPagination
-	(*sdkws.UserInfo)(nil),                       // 98: openim.sdkws.UserInfo
-	(*sdkws.GroupInfo)(nil),                      // 99: openim.sdkws.GroupInfo
-	(*conversation.Conversation)(nil),            // 100: openim.conversation.Conversation
-	(sdkws.PullOrder)(0),                         // 101: openim.sdkws.PullOrder
-	(*sdkws.PullMsgs)(nil),                       // 102: openim.sdkws.PullMsgs
-	(*sdkws.GetMaxSeqReq)(nil),                   // 103: openim.sdkws.GetMaxSeqReq
-	(*sdkws.PullMessageBySeqsReq)(nil),           // 104: openim.sdkws.PullMessageBySeqsReq
-	(*sdkws.GetMaxSeqResp)(nil),                  // 105: openim.sdkws.GetMaxSeqResp
-	(*sdkws.PullMessageBySeqsResp)(nil),          // 106: openim.sdkws.PullMessageBySeqsResp
+	(*MsgDataToMQ)(nil),                          // 0: server.msg.MsgDataToMQ
+	(*MsgDataToDB)(nil),                          // 1: server.msg.MsgDataToDB
+	(*PushMsgDataToMQ)(nil),                      // 2: server.msg.PushMsgDataToMQ
+	(*MsgDataToMongoByMQ)(nil),                   // 3: server.msg.MsgDataToMongoByMQ
+	(*GetMaxAndMinSeqReq)(nil),                   // 4: server.msg.GetMaxAndMinSeqReq
+	(*GetMaxAndMinSeqResp)(nil),                  // 5: server.msg.GetMaxAndMinSeqResp
+	(*SendMsgReq)(nil),                           // 6: server.msg.SendMsgReq
+	(*SendMsgResp)(nil),                          // 7: server.msg.SendMsgResp
+	(*SendSimpleMsgReq)(nil),                     // 8: server.msg.SendSimpleMsgReq
+	(*SendSimpleMsgResp)(nil),                    // 9: server.msg.SendSimpleMsgResp
+	(*SetSendMsgStatusReq)(nil),                  // 10: server.msg.SetSendMsgStatusReq
+	(*SetSendMsgStatusResp)(nil),                 // 11: server.msg.SetSendMsgStatusResp
+	(*GetSendMsgStatusReq)(nil),                  // 12: server.msg.GetSendMsgStatusReq
+	(*GetSendMsgStatusResp)(nil),                 // 13: server.msg.GetSendMsgStatusResp
+	(*MsgDataToModifyByMQ)(nil),                  // 14: server.msg.MsgDataToModifyByMQ
+	(*DelMsgsReq)(nil),                           // 15: server.msg.DelMsgsReq
+	(*DelMsgsResp)(nil),                          // 16: server.msg.DelMsgsResp
+	(*RevokeMsgReq)(nil),                         // 17: server.msg.RevokeMsgReq
+	(*RevokeMsgResp)(nil),                        // 18: server.msg.RevokeMsgResp
+	(*MarkMsgsAsReadReq)(nil),                    // 19: server.msg.MarkMsgsAsReadReq
+	(*MarkMsgsAsReadResp)(nil),                   // 20: server.msg.MarkMsgsAsReadResp
+	(*MarkConversationAsReadReq)(nil),            // 21: server.msg.MarkConversationAsReadReq
+	(*MarkConversationAsReadResp)(nil),           // 22: server.msg.MarkConversationAsReadResp
+	(*SetConversationHasReadSeqReq)(nil),         // 23: server.msg.SetConversationHasReadSeqReq
+	(*SetConversationHasReadSeqResp)(nil),        // 24: server.msg.SetConversationHasReadSeqResp
+	(*DeleteSyncOpt)(nil),                        // 25: server.msg.DeleteSyncOpt
+	(*ClearConversationsMsgReq)(nil),             // 26: server.msg.ClearConversationsMsgReq
+	(*ClearConversationsMsgResp)(nil),            // 27: server.msg.ClearConversationsMsgResp
+	(*UserClearAllMsgReq)(nil),                   // 28: server.msg.UserClearAllMsgReq
+	(*UserClearAllMsgResp)(nil),                  // 29: server.msg.UserClearAllMsgResp
+	(*DeleteMsgsReq)(nil),                        // 30: server.msg.DeleteMsgsReq
+	(*DeleteMsgsResp)(nil),                       // 31: server.msg.DeleteMsgsResp
+	(*DeleteMsgPhysicalReq)(nil),                 // 32: server.msg.DeleteMsgPhysicalReq
+	(*DeleteMsgPhysicalResp)(nil),                // 33: server.msg.DeleteMsgPhysicalResp
+	(*DeleteMsgPhysicalBySeqReq)(nil),            // 34: server.msg.DeleteMsgPhysicalBySeqReq
+	(*DeleteMsgPhysicalBySeqResp)(nil),           // 35: server.msg.DeleteMsgPhysicalBySeqResp
+	(*GetMaxSeqsReq)(nil),                        // 36: server.msg.GetMaxSeqsReq
+	(*GetHasReadSeqsReq)(nil),                    // 37: server.msg.GetHasReadSeqsReq
+	(*SeqsInfoResp)(nil),                         // 38: server.msg.SeqsInfoResp
+	(*GetMsgByConversationIDsReq)(nil),           // 39: server.msg.GetMsgByConversationIDsReq
+	(*GetMsgByConversationIDsResp)(nil),          // 40: server.msg.GetMsgByConversationIDsResp
+	(*GetConversationMaxSeqReq)(nil),             // 41: server.msg.GetConversationMaxSeqReq
+	(*GetConversationMaxSeqResp)(nil),            // 42: server.msg.GetConversationMaxSeqResp
+	(*GetConversationsHasReadAndMaxSeqReq)(nil),  // 43: server.msg.GetConversationsHasReadAndMaxSeqReq
+	(*Seqs)(nil),                                 // 44: server.msg.Seqs
+	(*GetConversationsHasReadAndMaxSeqResp)(nil), // 45: server.msg.GetConversationsHasReadAndMaxSeqResp
+	(*GetActiveUserReq)(nil),                     // 46: server.msg.GetActiveUserReq
+	(*ActiveUser)(nil),                           // 47: server.msg.ActiveUser
+	(*GetActiveUserResp)(nil),                    // 48: server.msg.GetActiveUserResp
+	(*GetActiveGroupReq)(nil),                    // 49: server.msg.GetActiveGroupReq
+	(*ActiveGroup)(nil),                          // 50: server.msg.ActiveGroup
+	(*GetActiveGroupResp)(nil),                   // 51: server.msg.GetActiveGroupResp
+	(*SearchMessageReq)(nil),                     // 52: server.msg.SearchMessageReq
+	(*SearchChatLog)(nil),                        // 53: server.msg.SearchChatLog
+	(*SearchedMsgData)(nil),                      // 54: server.msg.SearchedMsgData
+	(*SearchMessageResp)(nil),                    // 55: server.msg.SearchMessageResp
+	(*ChatLog)(nil),                              // 56: server.msg.ChatLog
+	(*BatchSendMessageReq)(nil),                  // 57: server.msg.batchSendMessageReq
+	(*BatchSendMessageResp)(nil),                 // 58: server.msg.batchSendMessageResp
+	(*GetServerTimeReq)(nil),                     // 59: server.msg.GetServerTimeReq
+	(*GetServerTimeResp)(nil),                    // 60: server.msg.GetServerTimeResp
+	(*ClearMsgReq)(nil),                          // 61: server.msg.ClearMsgReq
+	(*ClearMsgResp)(nil),                         // 62: server.msg.ClearMsgResp
+	(*DestructMsgsReq)(nil),                      // 63: server.msg.DestructMsgsReq
+	(*DestructMsgsResp)(nil),                     // 64: server.msg.DestructMsgsResp
+	(*SetUserConversationsMinSeqReq)(nil),        // 65: server.msg.SetUserConversationsMinSeqReq
+	(*SetUserConversationsMinSeqResp)(nil),       // 66: server.msg.SetUserConversationsMinSeqResp
+	(*ConversationSeqs)(nil),                     // 67: server.msg.ConversationSeqs
+	(*GetSeqMessageReq)(nil),                     // 68: server.msg.GetSeqMessageReq
+	(*GetSeqMessageResp)(nil),                    // 69: server.msg.GetSeqMessageResp
+	(*GetActiveConversationReq)(nil),             // 70: server.msg.GetActiveConversationReq
+	(*ActiveConversation)(nil),                   // 71: server.msg.ActiveConversation
+	(*GetActiveConversationResp)(nil),            // 72: server.msg.GetActiveConversationResp
+	(*SetUserConversationMaxSeqReq)(nil),         // 73: server.msg.SetUserConversationMaxSeqReq
+	(*SetUserConversationMaxSeqResp)(nil),        // 74: server.msg.SetUserConversationMaxSeqResp
+	(*SetUserConversationMinSeqReq)(nil),         // 75: server.msg.SetUserConversationMinSeqReq
+	(*SetUserConversationMinSeqResp)(nil),        // 76: server.msg.SetUserConversationMinSeqResp
+	(*GetLastMessageSeqByTimeReq)(nil),           // 77: server.msg.GetLastMessageSeqByTimeReq
+	(*GetLastMessageSeqByTimeResp)(nil),          // 78: server.msg.GetLastMessageSeqByTimeResp
+	(*GetLastMessageReq)(nil),                    // 79: server.msg.GetLastMessageReq
+	(*GetLastMessageResp)(nil),                   // 80: server.msg.GetLastMessageResp
+	(*AppendStreamMsgReq)(nil),                   // 81: server.msg.AppendStreamMsgReq
+	(*AppendStreamMsgResp)(nil),                  // 82: server.msg.AppendStreamMsgResp
+	(*GetStreamMsgReq)(nil),                      // 83: server.msg.GetStreamMsgReq
+	(*GetStreamMsgResp)(nil),                     // 84: server.msg.GetStreamMsgResp
+	(*ModifyMessageReq)(nil),                     // 85: server.msg.ModifyMessageReq
+	(*ModifyMessageResp)(nil),                    // 86: server.msg.ModifyMessageResp
+	nil,                                          // 87: server.msg.SeqsInfoResp.MaxSeqsEntry
+	nil,                                          // 88: server.msg.GetMsgByConversationIDsReq.MaxSeqsEntry
+	nil,                                          // 89: server.msg.GetMsgByConversationIDsResp.MsgDatasEntry
+	nil,                                          // 90: server.msg.GetConversationsHasReadAndMaxSeqResp.SeqsEntry
+	nil,                                          // 91: server.msg.GetActiveUserResp.DateCountEntry
+	nil,                                          // 92: server.msg.GetActiveGroupResp.DateCountEntry
+	nil,                                          // 93: server.msg.GetSeqMessageResp.MsgsEntry
+	nil,                                          // 94: server.msg.GetSeqMessageResp.NotificationMsgsEntry
+	nil,                                          // 95: server.msg.GetLastMessageResp.MsgsEntry
+	(*sdkws.MsgData)(nil),                        // 96: server.sdkws.MsgData
+	(*sdkws.RequestPagination)(nil),              // 97: server.sdkws.RequestPagination
+	(*sdkws.UserInfo)(nil),                       // 98: server.sdkws.UserInfo
+	(*sdkws.GroupInfo)(nil),                      // 99: server.sdkws.GroupInfo
+	(*conversation.Conversation)(nil),            // 100: server.conversation.Conversation
+	(sdkws.PullOrder)(0),                         // 101: server.sdkws.PullOrder
+	(*sdkws.PullMsgs)(nil),                       // 102: server.sdkws.PullMsgs
+	(*sdkws.GetMaxSeqReq)(nil),                   // 103: server.sdkws.GetMaxSeqReq
+	(*sdkws.PullMessageBySeqsReq)(nil),           // 104: server.sdkws.PullMessageBySeqsReq
+	(*sdkws.GetMaxSeqResp)(nil),                  // 105: server.sdkws.GetMaxSeqResp
+	(*sdkws.PullMessageBySeqsResp)(nil),          // 106: server.sdkws.PullMessageBySeqsResp
 }
 var file_msg_msg_proto_depIdxs = []int32{
-	96,  // 0: openim.msg.MsgDataToMQ.msgData:type_name -> openim.sdkws.MsgData
-	96,  // 1: openim.msg.MsgDataToDB.msgData:type_name -> openim.sdkws.MsgData
-	96,  // 2: openim.msg.PushMsgDataToMQ.msgData:type_name -> openim.sdkws.MsgData
-	96,  // 3: openim.msg.MsgDataToMongoByMQ.msgData:type_name -> openim.sdkws.MsgData
-	96,  // 4: openim.msg.SendMsgReq.msgData:type_name -> openim.sdkws.MsgData
-	96,  // 5: openim.msg.SendMsgResp.modify:type_name -> openim.sdkws.MsgData
-	96,  // 6: openim.msg.SendSimpleMsgReq.msgData:type_name -> openim.sdkws.MsgData
-	96,  // 7: openim.msg.SendSimpleMsgResp.modify:type_name -> openim.sdkws.MsgData
-	96,  // 8: openim.msg.MsgDataToModifyByMQ.messages:type_name -> openim.sdkws.MsgData
-	25,  // 9: openim.msg.ClearConversationsMsgReq.deleteSyncOpt:type_name -> openim.msg.DeleteSyncOpt
-	25,  // 10: openim.msg.UserClearAllMsgReq.deleteSyncOpt:type_name -> openim.msg.DeleteSyncOpt
-	25,  // 11: openim.msg.DeleteMsgsReq.deleteSyncOpt:type_name -> openim.msg.DeleteSyncOpt
-	87,  // 12: openim.msg.SeqsInfoResp.maxSeqs:type_name -> openim.msg.SeqsInfoResp.MaxSeqsEntry
-	88,  // 13: openim.msg.GetMsgByConversationIDsReq.maxSeqs:type_name -> openim.msg.GetMsgByConversationIDsReq.MaxSeqsEntry
-	89,  // 14: openim.msg.GetMsgByConversationIDsResp.msgDatas:type_name -> openim.msg.GetMsgByConversationIDsResp.MsgDatasEntry
-	90,  // 15: openim.msg.GetConversationsHasReadAndMaxSeqResp.seqs:type_name -> openim.msg.GetConversationsHasReadAndMaxSeqResp.SeqsEntry
-	97,  // 16: openim.msg.GetActiveUserReq.pagination:type_name -> openim.sdkws.RequestPagination
-	98,  // 17: openim.msg.ActiveUser.user:type_name -> openim.sdkws.UserInfo
-	91,  // 18: openim.msg.GetActiveUserResp.dateCount:type_name -> openim.msg.GetActiveUserResp.DateCountEntry
-	47,  // 19: openim.msg.GetActiveUserResp.users:type_name -> openim.msg.ActiveUser
-	97,  // 20: openim.msg.GetActiveGroupReq.pagination:type_name -> openim.sdkws.RequestPagination
-	99,  // 21: openim.msg.ActiveGroup.group:type_name -> openim.sdkws.GroupInfo
-	92,  // 22: openim.msg.GetActiveGroupResp.dateCount:type_name -> openim.msg.GetActiveGroupResp.DateCountEntry
-	50,  // 23: openim.msg.GetActiveGroupResp.groups:type_name -> openim.msg.ActiveGroup
-	97,  // 24: openim.msg.SearchMessageReq.pagination:type_name -> openim.sdkws.RequestPagination
-	56,  // 25: openim.msg.SearchChatLog.chatLog:type_name -> openim.msg.ChatLog
-	96,  // 26: openim.msg.SearchedMsgData.msgData:type_name -> openim.sdkws.MsgData
-	53,  // 27: openim.msg.SearchMessageResp.chatLogs:type_name -> openim.msg.SearchChatLog
-	96,  // 28: openim.msg.batchSendMessageReq.msgData:type_name -> openim.sdkws.MsgData
-	100, // 29: openim.msg.ClearMsgReq.conversations:type_name -> openim.conversation.Conversation
-	67,  // 30: openim.msg.GetSeqMessageReq.conversations:type_name -> openim.msg.ConversationSeqs
-	101, // 31: openim.msg.GetSeqMessageReq.order:type_name -> openim.sdkws.PullOrder
-	93,  // 32: openim.msg.GetSeqMessageResp.msgs:type_name -> openim.msg.GetSeqMessageResp.MsgsEntry
-	94,  // 33: openim.msg.GetSeqMessageResp.notificationMsgs:type_name -> openim.msg.GetSeqMessageResp.NotificationMsgsEntry
-	71,  // 34: openim.msg.GetActiveConversationResp.conversations:type_name -> openim.msg.ActiveConversation
-	95,  // 35: openim.msg.GetLastMessageResp.msgs:type_name -> openim.msg.GetLastMessageResp.MsgsEntry
-	96,  // 36: openim.msg.GetMsgByConversationIDsResp.MsgDatasEntry.value:type_name -> openim.sdkws.MsgData
-	44,  // 37: openim.msg.GetConversationsHasReadAndMaxSeqResp.SeqsEntry.value:type_name -> openim.msg.Seqs
-	102, // 38: openim.msg.GetSeqMessageResp.MsgsEntry.value:type_name -> openim.sdkws.PullMsgs
-	102, // 39: openim.msg.GetSeqMessageResp.NotificationMsgsEntry.value:type_name -> openim.sdkws.PullMsgs
-	96,  // 40: openim.msg.GetLastMessageResp.MsgsEntry.value:type_name -> openim.sdkws.MsgData
-	103, // 41: openim.msg.msg.GetMaxSeq:input_type -> openim.sdkws.GetMaxSeqReq
-	36,  // 42: openim.msg.msg.GetMaxSeqs:input_type -> openim.msg.GetMaxSeqsReq
-	37,  // 43: openim.msg.msg.GetHasReadSeqs:input_type -> openim.msg.GetHasReadSeqsReq
-	39,  // 44: openim.msg.msg.GetMsgByConversationIDs:input_type -> openim.msg.GetMsgByConversationIDsReq
-	41,  // 45: openim.msg.msg.GetConversationMaxSeq:input_type -> openim.msg.GetConversationMaxSeqReq
-	104, // 46: openim.msg.msg.PullMessageBySeqs:input_type -> openim.sdkws.PullMessageBySeqsReq
-	68,  // 47: openim.msg.msg.GetSeqMessage:input_type -> openim.msg.GetSeqMessageReq
-	52,  // 48: openim.msg.msg.SearchMessage:input_type -> openim.msg.SearchMessageReq
-	6,   // 49: openim.msg.msg.SendMsg:input_type -> openim.msg.SendMsgReq
-	8,   // 50: openim.msg.msg.SendSimpleMsg:input_type -> openim.msg.SendSimpleMsgReq
-	65,  // 51: openim.msg.msg.SetUserConversationsMinSeq:input_type -> openim.msg.SetUserConversationsMinSeqReq
-	26,  // 52: openim.msg.msg.ClearConversationsMsg:input_type -> openim.msg.ClearConversationsMsgReq
-	28,  // 53: openim.msg.msg.UserClearAllMsg:input_type -> openim.msg.UserClearAllMsgReq
-	30,  // 54: openim.msg.msg.DeleteMsgs:input_type -> openim.msg.DeleteMsgsReq
-	34,  // 55: openim.msg.msg.DeleteMsgPhysicalBySeq:input_type -> openim.msg.DeleteMsgPhysicalBySeqReq
-	32,  // 56: openim.msg.msg.DeleteMsgPhysical:input_type -> openim.msg.DeleteMsgPhysicalReq
-	10,  // 57: openim.msg.msg.SetSendMsgStatus:input_type -> openim.msg.SetSendMsgStatusReq
-	12,  // 58: openim.msg.msg.GetSendMsgStatus:input_type -> openim.msg.GetSendMsgStatusReq
-	17,  // 59: openim.msg.msg.RevokeMsg:input_type -> openim.msg.RevokeMsgReq
-	19,  // 60: openim.msg.msg.MarkMsgsAsRead:input_type -> openim.msg.MarkMsgsAsReadReq
-	21,  // 61: openim.msg.msg.MarkConversationAsRead:input_type -> openim.msg.MarkConversationAsReadReq
-	23,  // 62: openim.msg.msg.SetConversationHasReadSeq:input_type -> openim.msg.SetConversationHasReadSeqReq
-	43,  // 63: openim.msg.msg.GetConversationsHasReadAndMaxSeq:input_type -> openim.msg.GetConversationsHasReadAndMaxSeqReq
-	46,  // 64: openim.msg.msg.GetActiveUser:input_type -> openim.msg.GetActiveUserReq
-	49,  // 65: openim.msg.msg.GetActiveGroup:input_type -> openim.msg.GetActiveGroupReq
-	59,  // 66: openim.msg.msg.GetServerTime:input_type -> openim.msg.GetServerTimeReq
-	61,  // 67: openim.msg.msg.ClearMsg:input_type -> openim.msg.ClearMsgReq
-	63,  // 68: openim.msg.msg.DestructMsgs:input_type -> openim.msg.DestructMsgsReq
-	70,  // 69: openim.msg.msg.GetActiveConversation:input_type -> openim.msg.GetActiveConversationReq
-	73,  // 70: openim.msg.msg.SetUserConversationMaxSeq:input_type -> openim.msg.SetUserConversationMaxSeqReq
-	75,  // 71: openim.msg.msg.SetUserConversationMinSeq:input_type -> openim.msg.SetUserConversationMinSeqReq
-	77,  // 72: openim.msg.msg.GetLastMessageSeqByTime:input_type -> openim.msg.GetLastMessageSeqByTimeReq
-	79,  // 73: openim.msg.msg.GetLastMessage:input_type -> openim.msg.GetLastMessageReq
-	81,  // 74: openim.msg.msg.AppendStreamMsg:input_type -> openim.msg.AppendStreamMsgReq
-	83,  // 75: openim.msg.msg.GetStreamMsg:input_type -> openim.msg.GetStreamMsgReq
-	85,  // 76: openim.msg.msg.ModifyMessage:input_type -> openim.msg.ModifyMessageReq
-	105, // 77: openim.msg.msg.GetMaxSeq:output_type -> openim.sdkws.GetMaxSeqResp
-	38,  // 78: openim.msg.msg.GetMaxSeqs:output_type -> openim.msg.SeqsInfoResp
-	38,  // 79: openim.msg.msg.GetHasReadSeqs:output_type -> openim.msg.SeqsInfoResp
-	40,  // 80: openim.msg.msg.GetMsgByConversationIDs:output_type -> openim.msg.GetMsgByConversationIDsResp
-	42,  // 81: openim.msg.msg.GetConversationMaxSeq:output_type -> openim.msg.GetConversationMaxSeqResp
-	106, // 82: openim.msg.msg.PullMessageBySeqs:output_type -> openim.sdkws.PullMessageBySeqsResp
-	69,  // 83: openim.msg.msg.GetSeqMessage:output_type -> openim.msg.GetSeqMessageResp
-	55,  // 84: openim.msg.msg.SearchMessage:output_type -> openim.msg.SearchMessageResp
-	7,   // 85: openim.msg.msg.SendMsg:output_type -> openim.msg.SendMsgResp
-	9,   // 86: openim.msg.msg.SendSimpleMsg:output_type -> openim.msg.SendSimpleMsgResp
-	66,  // 87: openim.msg.msg.SetUserConversationsMinSeq:output_type -> openim.msg.SetUserConversationsMinSeqResp
-	27,  // 88: openim.msg.msg.ClearConversationsMsg:output_type -> openim.msg.ClearConversationsMsgResp
-	29,  // 89: openim.msg.msg.UserClearAllMsg:output_type -> openim.msg.UserClearAllMsgResp
-	31,  // 90: openim.msg.msg.DeleteMsgs:output_type -> openim.msg.DeleteMsgsResp
-	35,  // 91: openim.msg.msg.DeleteMsgPhysicalBySeq:output_type -> openim.msg.DeleteMsgPhysicalBySeqResp
-	33,  // 92: openim.msg.msg.DeleteMsgPhysical:output_type -> openim.msg.DeleteMsgPhysicalResp
-	11,  // 93: openim.msg.msg.SetSendMsgStatus:output_type -> openim.msg.SetSendMsgStatusResp
-	13,  // 94: openim.msg.msg.GetSendMsgStatus:output_type -> openim.msg.GetSendMsgStatusResp
-	18,  // 95: openim.msg.msg.RevokeMsg:output_type -> openim.msg.RevokeMsgResp
-	20,  // 96: openim.msg.msg.MarkMsgsAsRead:output_type -> openim.msg.MarkMsgsAsReadResp
-	22,  // 97: openim.msg.msg.MarkConversationAsRead:output_type -> openim.msg.MarkConversationAsReadResp
-	24,  // 98: openim.msg.msg.SetConversationHasReadSeq:output_type -> openim.msg.SetConversationHasReadSeqResp
-	45,  // 99: openim.msg.msg.GetConversationsHasReadAndMaxSeq:output_type -> openim.msg.GetConversationsHasReadAndMaxSeqResp
-	48,  // 100: openim.msg.msg.GetActiveUser:output_type -> openim.msg.GetActiveUserResp
-	51,  // 101: openim.msg.msg.GetActiveGroup:output_type -> openim.msg.GetActiveGroupResp
-	60,  // 102: openim.msg.msg.GetServerTime:output_type -> openim.msg.GetServerTimeResp
-	62,  // 103: openim.msg.msg.ClearMsg:output_type -> openim.msg.ClearMsgResp
-	64,  // 104: openim.msg.msg.DestructMsgs:output_type -> openim.msg.DestructMsgsResp
-	72,  // 105: openim.msg.msg.GetActiveConversation:output_type -> openim.msg.GetActiveConversationResp
-	74,  // 106: openim.msg.msg.SetUserConversationMaxSeq:output_type -> openim.msg.SetUserConversationMaxSeqResp
-	76,  // 107: openim.msg.msg.SetUserConversationMinSeq:output_type -> openim.msg.SetUserConversationMinSeqResp
-	78,  // 108: openim.msg.msg.GetLastMessageSeqByTime:output_type -> openim.msg.GetLastMessageSeqByTimeResp
-	80,  // 109: openim.msg.msg.GetLastMessage:output_type -> openim.msg.GetLastMessageResp
-	82,  // 110: openim.msg.msg.AppendStreamMsg:output_type -> openim.msg.AppendStreamMsgResp
-	84,  // 111: openim.msg.msg.GetStreamMsg:output_type -> openim.msg.GetStreamMsgResp
-	86,  // 112: openim.msg.msg.ModifyMessage:output_type -> openim.msg.ModifyMessageResp
+	96,  // 0: server.msg.MsgDataToMQ.msgData:type_name -> server.sdkws.MsgData
+	96,  // 1: server.msg.MsgDataToDB.msgData:type_name -> server.sdkws.MsgData
+	96,  // 2: server.msg.PushMsgDataToMQ.msgData:type_name -> server.sdkws.MsgData
+	96,  // 3: server.msg.MsgDataToMongoByMQ.msgData:type_name -> server.sdkws.MsgData
+	96,  // 4: server.msg.SendMsgReq.msgData:type_name -> server.sdkws.MsgData
+	96,  // 5: server.msg.SendMsgResp.modify:type_name -> server.sdkws.MsgData
+	96,  // 6: server.msg.SendSimpleMsgReq.msgData:type_name -> server.sdkws.MsgData
+	96,  // 7: server.msg.SendSimpleMsgResp.modify:type_name -> server.sdkws.MsgData
+	96,  // 8: server.msg.MsgDataToModifyByMQ.messages:type_name -> server.sdkws.MsgData
+	25,  // 9: server.msg.ClearConversationsMsgReq.deleteSyncOpt:type_name -> server.msg.DeleteSyncOpt
+	25,  // 10: server.msg.UserClearAllMsgReq.deleteSyncOpt:type_name -> server.msg.DeleteSyncOpt
+	25,  // 11: server.msg.DeleteMsgsReq.deleteSyncOpt:type_name -> server.msg.DeleteSyncOpt
+	87,  // 12: server.msg.SeqsInfoResp.maxSeqs:type_name -> server.msg.SeqsInfoResp.MaxSeqsEntry
+	88,  // 13: server.msg.GetMsgByConversationIDsReq.maxSeqs:type_name -> server.msg.GetMsgByConversationIDsReq.MaxSeqsEntry
+	89,  // 14: server.msg.GetMsgByConversationIDsResp.msgDatas:type_name -> server.msg.GetMsgByConversationIDsResp.MsgDatasEntry
+	90,  // 15: server.msg.GetConversationsHasReadAndMaxSeqResp.seqs:type_name -> server.msg.GetConversationsHasReadAndMaxSeqResp.SeqsEntry
+	97,  // 16: server.msg.GetActiveUserReq.pagination:type_name -> server.sdkws.RequestPagination
+	98,  // 17: server.msg.ActiveUser.user:type_name -> server.sdkws.UserInfo
+	91,  // 18: server.msg.GetActiveUserResp.dateCount:type_name -> server.msg.GetActiveUserResp.DateCountEntry
+	47,  // 19: server.msg.GetActiveUserResp.users:type_name -> server.msg.ActiveUser
+	97,  // 20: server.msg.GetActiveGroupReq.pagination:type_name -> server.sdkws.RequestPagination
+	99,  // 21: server.msg.ActiveGroup.group:type_name -> server.sdkws.GroupInfo
+	92,  // 22: server.msg.GetActiveGroupResp.dateCount:type_name -> server.msg.GetActiveGroupResp.DateCountEntry
+	50,  // 23: server.msg.GetActiveGroupResp.groups:type_name -> server.msg.ActiveGroup
+	97,  // 24: server.msg.SearchMessageReq.pagination:type_name -> server.sdkws.RequestPagination
+	56,  // 25: server.msg.SearchChatLog.chatLog:type_name -> server.msg.ChatLog
+	96,  // 26: server.msg.SearchedMsgData.msgData:type_name -> server.sdkws.MsgData
+	53,  // 27: server.msg.SearchMessageResp.chatLogs:type_name -> server.msg.SearchChatLog
+	96,  // 28: server.msg.batchSendMessageReq.msgData:type_name -> server.sdkws.MsgData
+	100, // 29: server.msg.ClearMsgReq.conversations:type_name -> server.conversation.Conversation
+	67,  // 30: server.msg.GetSeqMessageReq.conversations:type_name -> server.msg.ConversationSeqs
+	101, // 31: server.msg.GetSeqMessageReq.order:type_name -> server.sdkws.PullOrder
+	93,  // 32: server.msg.GetSeqMessageResp.msgs:type_name -> server.msg.GetSeqMessageResp.MsgsEntry
+	94,  // 33: server.msg.GetSeqMessageResp.notificationMsgs:type_name -> server.msg.GetSeqMessageResp.NotificationMsgsEntry
+	71,  // 34: server.msg.GetActiveConversationResp.conversations:type_name -> server.msg.ActiveConversation
+	95,  // 35: server.msg.GetLastMessageResp.msgs:type_name -> server.msg.GetLastMessageResp.MsgsEntry
+	96,  // 36: server.msg.GetMsgByConversationIDsResp.MsgDatasEntry.value:type_name -> server.sdkws.MsgData
+	44,  // 37: server.msg.GetConversationsHasReadAndMaxSeqResp.SeqsEntry.value:type_name -> server.msg.Seqs
+	102, // 38: server.msg.GetSeqMessageResp.MsgsEntry.value:type_name -> server.sdkws.PullMsgs
+	102, // 39: server.msg.GetSeqMessageResp.NotificationMsgsEntry.value:type_name -> server.sdkws.PullMsgs
+	96,  // 40: server.msg.GetLastMessageResp.MsgsEntry.value:type_name -> server.sdkws.MsgData
+	103, // 41: server.msg.msg.GetMaxSeq:input_type -> server.sdkws.GetMaxSeqReq
+	36,  // 42: server.msg.msg.GetMaxSeqs:input_type -> server.msg.GetMaxSeqsReq
+	37,  // 43: server.msg.msg.GetHasReadSeqs:input_type -> server.msg.GetHasReadSeqsReq
+	39,  // 44: server.msg.msg.GetMsgByConversationIDs:input_type -> server.msg.GetMsgByConversationIDsReq
+	41,  // 45: server.msg.msg.GetConversationMaxSeq:input_type -> server.msg.GetConversationMaxSeqReq
+	104, // 46: server.msg.msg.PullMessageBySeqs:input_type -> server.sdkws.PullMessageBySeqsReq
+	68,  // 47: server.msg.msg.GetSeqMessage:input_type -> server.msg.GetSeqMessageReq
+	52,  // 48: server.msg.msg.SearchMessage:input_type -> server.msg.SearchMessageReq
+	6,   // 49: server.msg.msg.SendMsg:input_type -> server.msg.SendMsgReq
+	8,   // 50: server.msg.msg.SendSimpleMsg:input_type -> server.msg.SendSimpleMsgReq
+	65,  // 51: server.msg.msg.SetUserConversationsMinSeq:input_type -> server.msg.SetUserConversationsMinSeqReq
+	26,  // 52: server.msg.msg.ClearConversationsMsg:input_type -> server.msg.ClearConversationsMsgReq
+	28,  // 53: server.msg.msg.UserClearAllMsg:input_type -> server.msg.UserClearAllMsgReq
+	30,  // 54: server.msg.msg.DeleteMsgs:input_type -> server.msg.DeleteMsgsReq
+	34,  // 55: server.msg.msg.DeleteMsgPhysicalBySeq:input_type -> server.msg.DeleteMsgPhysicalBySeqReq
+	32,  // 56: server.msg.msg.DeleteMsgPhysical:input_type -> server.msg.DeleteMsgPhysicalReq
+	10,  // 57: server.msg.msg.SetSendMsgStatus:input_type -> server.msg.SetSendMsgStatusReq
+	12,  // 58: server.msg.msg.GetSendMsgStatus:input_type -> server.msg.GetSendMsgStatusReq
+	17,  // 59: server.msg.msg.RevokeMsg:input_type -> server.msg.RevokeMsgReq
+	19,  // 60: server.msg.msg.MarkMsgsAsRead:input_type -> server.msg.MarkMsgsAsReadReq
+	21,  // 61: server.msg.msg.MarkConversationAsRead:input_type -> server.msg.MarkConversationAsReadReq
+	23,  // 62: server.msg.msg.SetConversationHasReadSeq:input_type -> server.msg.SetConversationHasReadSeqReq
+	43,  // 63: server.msg.msg.GetConversationsHasReadAndMaxSeq:input_type -> server.msg.GetConversationsHasReadAndMaxSeqReq
+	46,  // 64: server.msg.msg.GetActiveUser:input_type -> server.msg.GetActiveUserReq
+	49,  // 65: server.msg.msg.GetActiveGroup:input_type -> server.msg.GetActiveGroupReq
+	59,  // 66: server.msg.msg.GetServerTime:input_type -> server.msg.GetServerTimeReq
+	61,  // 67: server.msg.msg.ClearMsg:input_type -> server.msg.ClearMsgReq
+	63,  // 68: server.msg.msg.DestructMsgs:input_type -> server.msg.DestructMsgsReq
+	70,  // 69: server.msg.msg.GetActiveConversation:input_type -> server.msg.GetActiveConversationReq
+	73,  // 70: server.msg.msg.SetUserConversationMaxSeq:input_type -> server.msg.SetUserConversationMaxSeqReq
+	75,  // 71: server.msg.msg.SetUserConversationMinSeq:input_type -> server.msg.SetUserConversationMinSeqReq
+	77,  // 72: server.msg.msg.GetLastMessageSeqByTime:input_type -> server.msg.GetLastMessageSeqByTimeReq
+	79,  // 73: server.msg.msg.GetLastMessage:input_type -> server.msg.GetLastMessageReq
+	81,  // 74: server.msg.msg.AppendStreamMsg:input_type -> server.msg.AppendStreamMsgReq
+	83,  // 75: server.msg.msg.GetStreamMsg:input_type -> server.msg.GetStreamMsgReq
+	85,  // 76: server.msg.msg.ModifyMessage:input_type -> server.msg.ModifyMessageReq
+	105, // 77: server.msg.msg.GetMaxSeq:output_type -> server.sdkws.GetMaxSeqResp
+	38,  // 78: server.msg.msg.GetMaxSeqs:output_type -> server.msg.SeqsInfoResp
+	38,  // 79: server.msg.msg.GetHasReadSeqs:output_type -> server.msg.SeqsInfoResp
+	40,  // 80: server.msg.msg.GetMsgByConversationIDs:output_type -> server.msg.GetMsgByConversationIDsResp
+	42,  // 81: server.msg.msg.GetConversationMaxSeq:output_type -> server.msg.GetConversationMaxSeqResp
+	106, // 82: server.msg.msg.PullMessageBySeqs:output_type -> server.sdkws.PullMessageBySeqsResp
+	69,  // 83: server.msg.msg.GetSeqMessage:output_type -> server.msg.GetSeqMessageResp
+	55,  // 84: server.msg.msg.SearchMessage:output_type -> server.msg.SearchMessageResp
+	7,   // 85: server.msg.msg.SendMsg:output_type -> server.msg.SendMsgResp
+	9,   // 86: server.msg.msg.SendSimpleMsg:output_type -> server.msg.SendSimpleMsgResp
+	66,  // 87: server.msg.msg.SetUserConversationsMinSeq:output_type -> server.msg.SetUserConversationsMinSeqResp
+	27,  // 88: server.msg.msg.ClearConversationsMsg:output_type -> server.msg.ClearConversationsMsgResp
+	29,  // 89: server.msg.msg.UserClearAllMsg:output_type -> server.msg.UserClearAllMsgResp
+	31,  // 90: server.msg.msg.DeleteMsgs:output_type -> server.msg.DeleteMsgsResp
+	35,  // 91: server.msg.msg.DeleteMsgPhysicalBySeq:output_type -> server.msg.DeleteMsgPhysicalBySeqResp
+	33,  // 92: server.msg.msg.DeleteMsgPhysical:output_type -> server.msg.DeleteMsgPhysicalResp
+	11,  // 93: server.msg.msg.SetSendMsgStatus:output_type -> server.msg.SetSendMsgStatusResp
+	13,  // 94: server.msg.msg.GetSendMsgStatus:output_type -> server.msg.GetSendMsgStatusResp
+	18,  // 95: server.msg.msg.RevokeMsg:output_type -> server.msg.RevokeMsgResp
+	20,  // 96: server.msg.msg.MarkMsgsAsRead:output_type -> server.msg.MarkMsgsAsReadResp
+	22,  // 97: server.msg.msg.MarkConversationAsRead:output_type -> server.msg.MarkConversationAsReadResp
+	24,  // 98: server.msg.msg.SetConversationHasReadSeq:output_type -> server.msg.SetConversationHasReadSeqResp
+	45,  // 99: server.msg.msg.GetConversationsHasReadAndMaxSeq:output_type -> server.msg.GetConversationsHasReadAndMaxSeqResp
+	48,  // 100: server.msg.msg.GetActiveUser:output_type -> server.msg.GetActiveUserResp
+	51,  // 101: server.msg.msg.GetActiveGroup:output_type -> server.msg.GetActiveGroupResp
+	60,  // 102: server.msg.msg.GetServerTime:output_type -> server.msg.GetServerTimeResp
+	62,  // 103: server.msg.msg.ClearMsg:output_type -> server.msg.ClearMsgResp
+	64,  // 104: server.msg.msg.DestructMsgs:output_type -> server.msg.DestructMsgsResp
+	72,  // 105: server.msg.msg.GetActiveConversation:output_type -> server.msg.GetActiveConversationResp
+	74,  // 106: server.msg.msg.SetUserConversationMaxSeq:output_type -> server.msg.SetUserConversationMaxSeqResp
+	76,  // 107: server.msg.msg.SetUserConversationMinSeq:output_type -> server.msg.SetUserConversationMinSeqResp
+	78,  // 108: server.msg.msg.GetLastMessageSeqByTime:output_type -> server.msg.GetLastMessageSeqByTimeResp
+	80,  // 109: server.msg.msg.GetLastMessage:output_type -> server.msg.GetLastMessageResp
+	82,  // 110: server.msg.msg.AppendStreamMsg:output_type -> server.msg.AppendStreamMsgResp
+	84,  // 111: server.msg.msg.GetStreamMsg:output_type -> server.msg.GetStreamMsgResp
+	86,  // 112: server.msg.msg.ModifyMessage:output_type -> server.msg.ModifyMessageResp
 	77,  // [77:113] is the sub-list for method output_type
 	41,  // [41:77] is the sub-list for method input_type
 	41,  // [41:41] is the sub-list for extension type_name

@@ -1,5 +1,5 @@
 syntax = "proto3";
-package openim.conversation;
+package server.conversation;
 
 import "sdkws/sdkws.proto";
 import "wrapperspb/wrapperspb.proto";
@@ -31,17 +31,17 @@ message ConversationReq {
   int32 conversationType = 2;
   string userID = 3;
   string groupID = 4;
-  openim.protobuf.Int32Value recvMsgOpt = 5;
-  openim.protobuf.BoolValue isPinned = 6;
-  openim.protobuf.StringValue attachedInfo = 7;
-  openim.protobuf.BoolValue isPrivateChat = 8;
-  openim.protobuf.StringValue ex = 9;
-  openim.protobuf.Int32Value burnDuration = 10;
-  openim.protobuf.Int64Value minSeq = 11;
-  openim.protobuf.Int64Value maxSeq = 12;
-  openim.protobuf.Int32Value groupAtType = 13;
-  openim.protobuf.Int64Value msgDestructTime = 14;
-  openim.protobuf.BoolValue isMsgDestruct = 15;
+  server.protobuf.Int32Value recvMsgOpt = 5;
+  server.protobuf.BoolValue isPinned = 6;
+  server.protobuf.StringValue attachedInfo = 7;
+  server.protobuf.BoolValue isPrivateChat = 8;
+  server.protobuf.StringValue ex = 9;
+  server.protobuf.Int32Value burnDuration = 10;
+  server.protobuf.Int64Value minSeq = 11;
+  server.protobuf.Int64Value maxSeq = 12;
+  server.protobuf.Int32Value groupAtType = 13;
+  server.protobuf.Int64Value msgDestructTime = 14;
+  server.protobuf.BoolValue isMsgDestruct = 15;
 }
 
 message SetConversationReq {
@@ -207,18 +207,18 @@ message GetConversationNotReceiveMessageUserIDsResp {
 message UpdateConversationReq {
   string conversationID = 1;
   repeated string userIDs = 2;
-  openim.protobuf.Int32Value recvMsgOpt = 3;
-  openim.protobuf.BoolValue isPinned = 4;
-  openim.protobuf.StringValue attachedInfo = 5;
-  openim.protobuf.BoolValue isPrivateChat = 6;
-  openim.protobuf.StringValue ex = 7;
-  openim.protobuf.Int32Value burnDuration = 8;
-  openim.protobuf.Int64Value minSeq = 9;
-  openim.protobuf.Int64Value maxSeq = 10;
-  openim.protobuf.Int32Value groupAtType = 11;
-  openim.protobuf.Int64Value msgDestructTime = 12;
-  openim.protobuf.BoolValue isMsgDestruct = 13;
-  openim.protobuf.Int64Value latestMsgDestructTime = 14;
+  server.protobuf.Int32Value recvMsgOpt = 3;
+  server.protobuf.BoolValue isPinned = 4;
+  server.protobuf.StringValue attachedInfo = 5;
+  server.protobuf.BoolValue isPrivateChat = 6;
+  server.protobuf.StringValue ex = 7;
+  server.protobuf.Int32Value burnDuration = 8;
+  server.protobuf.Int64Value minSeq = 9;
+  server.protobuf.Int64Value maxSeq = 10;
+  server.protobuf.Int32Value groupAtType = 11;
+  server.protobuf.Int64Value msgDestructTime = 12;
+  server.protobuf.BoolValue isMsgDestruct = 13;
+  server.protobuf.Int64Value latestMsgDestructTime = 14;
 }
 
 message UpdateConversationResp {}
@@ -252,7 +252,7 @@ message GetIncrementalConversationResp {
 
 message GetOwnerConversationReq {
   string userID = 1;
-  openim.sdkws.RequestPagination pagination = 2;
+  server.sdkws.RequestPagination pagination = 2;
 }
 
 message GetOwnerConversationResp {
@@ -292,7 +292,7 @@ message ClearUserConversationMsgResp {
 
 message UpdateConversationsByUserReq {
   string userID = 1;
-  openim.protobuf.StringValue ex = 2;
+  server.protobuf.StringValue ex = 2;
 }
 
 message UpdateConversationsByUserResp {}

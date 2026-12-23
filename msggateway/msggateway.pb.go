@@ -910,23 +910,23 @@ var File_msggateway_msggateway_proto protoreflect.FileDescriptor
 
 const file_msggateway_msggateway_proto_rawDesc = "" +
 	"\n" +
-	"\x1bmsggateway/msggateway.proto\x12\x11openim.msggateway\x1a\x11sdkws/sdkws.proto\"g\n" +
+	"\x1bmsggateway/msggateway.proto\x12\x11server.msggateway\x1a\x11sdkws/sdkws.proto\"g\n" +
 	"\x10OnlinePushMsgReq\x12/\n" +
-	"\amsgData\x18\x01 \x01(\v2\x15.openim.sdkws.MsgDataR\amsgData\x12\"\n" +
+	"\amsgData\x18\x01 \x01(\v2\x15.server.sdkws.MsgDataR\amsgData\x12\"\n" +
 	"\fpushToUserID\x18\x02 \x01(\tR\fpushToUserID\"S\n" +
 	"\x11OnlinePushMsgResp\x12>\n" +
-	"\x04resp\x18\x01 \x03(\v2*.openim.msggateway.SingleMsgToUserPlatformR\x04resp\"\x90\x01\n" +
+	"\x04resp\x18\x01 \x03(\v2*.server.msggateway.SingleMsgToUserPlatformR\x04resp\"\x90\x01\n" +
 	"\x16SingleMsgToUserResults\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12>\n" +
-	"\x04resp\x18\x02 \x03(\v2*.openim.msggateway.SingleMsgToUserPlatformR\x04resp\x12\x1e\n" +
+	"\x04resp\x18\x02 \x03(\v2*.server.msggateway.SingleMsgToUserPlatformR\x04resp\x12\x1e\n" +
 	"\n" +
 	"onlinePush\x18\x03 \x01(\bR\n" +
 	"onlinePush\"q\n" +
 	"\x18OnlineBatchPushOneMsgReq\x12/\n" +
-	"\amsgData\x18\x01 \x01(\v2\x15.openim.sdkws.MsgDataR\amsgData\x12$\n" +
+	"\amsgData\x18\x01 \x01(\v2\x15.server.sdkws.MsgDataR\amsgData\x12$\n" +
 	"\rpushToUserIDs\x18\x02 \x03(\tR\rpushToUserIDs\"r\n" +
 	"\x19OnlineBatchPushOneMsgResp\x12U\n" +
-	"\x10singlePushResult\x18\x01 \x03(\v2).openim.msggateway.SingleMsgToUserResultsR\x10singlePushResult\"y\n" +
+	"\x10singlePushResult\x18\x01 \x03(\v2).server.msggateway.SingleMsgToUserResultsR\x10singlePushResult\"y\n" +
 	"\x17SingleMsgToUserPlatform\x12\x1e\n" +
 	"\n" +
 	"ResultCode\x18\x01 \x01(\x03R\n" +
@@ -936,8 +936,8 @@ const file_msggateway_msggateway_proto_rawDesc = "" +
 	"\x17GetUsersOnlineStatusReq\x12\x18\n" +
 	"\auserIDs\x18\x01 \x03(\tR\auserIDs\"\xb6\x04\n" +
 	"\x18GetUsersOnlineStatusResp\x12_\n" +
-	"\rsuccessResult\x18\x01 \x03(\v29.openim.msggateway.GetUsersOnlineStatusResp.SuccessResultR\rsuccessResult\x12\\\n" +
-	"\ffailedResult\x18\x02 \x03(\v28.openim.msggateway.GetUsersOnlineStatusResp.FailedDetailR\ffailedResult\x1a\x81\x01\n" +
+	"\rsuccessResult\x18\x01 \x03(\v29.server.msggateway.GetUsersOnlineStatusResp.SuccessResultR\rsuccessResult\x12\\\n" +
+	"\ffailedResult\x18\x02 \x03(\v28.server.msggateway.GetUsersOnlineStatusResp.FailedDetailR\ffailedResult\x1a\x81\x01\n" +
 	"\rSuccessDetail\x12\x1e\n" +
 	"\n" +
 	"platformID\x18\x01 \x01(\x05R\n" +
@@ -950,11 +950,11 @@ const file_msggateway_msggateway_proto_rawDesc = "" +
 	"\rSuccessResult\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x16\n" +
 	"\x06status\x18\x02 \x01(\x05R\x06status\x12m\n" +
-	"\x14detailPlatformStatus\x18\x03 \x03(\v29.openim.msggateway.GetUsersOnlineStatusResp.SuccessDetailR\x14detailPlatformStatus\"\x98\x01\n" +
+	"\x14detailPlatformStatus\x18\x03 \x03(\v29.server.msggateway.GetUsersOnlineStatusResp.SuccessDetailR\x14detailPlatformStatus\"\x98\x01\n" +
 	"\fSingleDetail\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x16\n" +
 	"\x06status\x18\x02 \x01(\x05R\x06status\x12X\n" +
-	"\x13singlePlatformToken\x18\x03 \x03(\v2&.openim.msggateway.SinglePlatformTokenR\x13singlePlatformToken\"a\n" +
+	"\x13singlePlatformToken\x18\x03 \x03(\v2&.server.msggateway.SinglePlatformTokenR\x13singlePlatformToken\"a\n" +
 	"\x13SinglePlatformToken\x12\x1e\n" +
 	"\n" +
 	"platformID\x18\x01 \x01(\x05R\n" +
@@ -976,12 +976,12 @@ const file_msggateway_msggateway_proto_rawDesc = "" +
 	"\x1bMultiTerminalLoginCheckResp2\xa7\x05\n" +
 	"\n" +
 	"msgGateway\x12Z\n" +
-	"\rOnlinePushMsg\x12#.openim.msggateway.OnlinePushMsgReq\x1a$.openim.msggateway.OnlinePushMsgResp\x12o\n" +
-	"\x14GetUsersOnlineStatus\x12*.openim.msggateway.GetUsersOnlineStatusReq\x1a+.openim.msggateway.GetUsersOnlineStatusResp\x12r\n" +
-	"\x15OnlineBatchPushOneMsg\x12+.openim.msggateway.OnlineBatchPushOneMsgReq\x1a,.openim.msggateway.OnlineBatchPushOneMsgResp\x12|\n" +
-	"\x1fSuperGroupOnlineBatchPushOneMsg\x12+.openim.msggateway.OnlineBatchPushOneMsgReq\x1a,.openim.msggateway.OnlineBatchPushOneMsgResp\x12`\n" +
-	"\x0fKickUserOffline\x12%.openim.msggateway.KickUserOfflineReq\x1a&.openim.msggateway.KickUserOfflineResp\x12x\n" +
-	"\x17MultiTerminalLoginCheck\x12-.openim.msggateway.MultiTerminalLoginCheckReq\x1a..openim.msggateway.MultiTerminalLoginCheckRespB1Z/github.com/Matkurban/server-protocol/msggatewayb\x06proto3"
+	"\rOnlinePushMsg\x12#.server.msggateway.OnlinePushMsgReq\x1a$.server.msggateway.OnlinePushMsgResp\x12o\n" +
+	"\x14GetUsersOnlineStatus\x12*.server.msggateway.GetUsersOnlineStatusReq\x1a+.server.msggateway.GetUsersOnlineStatusResp\x12r\n" +
+	"\x15OnlineBatchPushOneMsg\x12+.server.msggateway.OnlineBatchPushOneMsgReq\x1a,.server.msggateway.OnlineBatchPushOneMsgResp\x12|\n" +
+	"\x1fSuperGroupOnlineBatchPushOneMsg\x12+.server.msggateway.OnlineBatchPushOneMsgReq\x1a,.server.msggateway.OnlineBatchPushOneMsgResp\x12`\n" +
+	"\x0fKickUserOffline\x12%.server.msggateway.KickUserOfflineReq\x1a&.server.msggateway.KickUserOfflineResp\x12x\n" +
+	"\x17MultiTerminalLoginCheck\x12-.server.msggateway.MultiTerminalLoginCheckReq\x1a..server.msggateway.MultiTerminalLoginCheckRespB1Z/github.com/Matkurban/server-protocol/msggatewayb\x06proto3"
 
 var (
 	file_msggateway_msggateway_proto_rawDescOnce sync.Once
@@ -997,47 +997,47 @@ func file_msggateway_msggateway_proto_rawDescGZIP() []byte {
 
 var file_msggateway_msggateway_proto_msgTypes = make([]protoimpl.MessageInfo, 17)
 var file_msggateway_msggateway_proto_goTypes = []any{
-	(*OnlinePushMsgReq)(nil),                       // 0: openim.msggateway.OnlinePushMsgReq
-	(*OnlinePushMsgResp)(nil),                      // 1: openim.msggateway.OnlinePushMsgResp
-	(*SingleMsgToUserResults)(nil),                 // 2: openim.msggateway.SingleMsgToUserResults
-	(*OnlineBatchPushOneMsgReq)(nil),               // 3: openim.msggateway.OnlineBatchPushOneMsgReq
-	(*OnlineBatchPushOneMsgResp)(nil),              // 4: openim.msggateway.OnlineBatchPushOneMsgResp
-	(*SingleMsgToUserPlatform)(nil),                // 5: openim.msggateway.SingleMsgToUserPlatform
-	(*GetUsersOnlineStatusReq)(nil),                // 6: openim.msggateway.GetUsersOnlineStatusReq
-	(*GetUsersOnlineStatusResp)(nil),               // 7: openim.msggateway.GetUsersOnlineStatusResp
-	(*SingleDetail)(nil),                           // 8: openim.msggateway.SingleDetail
-	(*SinglePlatformToken)(nil),                    // 9: openim.msggateway.SinglePlatformToken
-	(*KickUserOfflineReq)(nil),                     // 10: openim.msggateway.KickUserOfflineReq
-	(*KickUserOfflineResp)(nil),                    // 11: openim.msggateway.KickUserOfflineResp
-	(*MultiTerminalLoginCheckReq)(nil),             // 12: openim.msggateway.MultiTerminalLoginCheckReq
-	(*MultiTerminalLoginCheckResp)(nil),            // 13: openim.msggateway.MultiTerminalLoginCheckResp
-	(*GetUsersOnlineStatusResp_SuccessDetail)(nil), // 14: openim.msggateway.GetUsersOnlineStatusResp.SuccessDetail
-	(*GetUsersOnlineStatusResp_FailedDetail)(nil),  // 15: openim.msggateway.GetUsersOnlineStatusResp.FailedDetail
-	(*GetUsersOnlineStatusResp_SuccessResult)(nil), // 16: openim.msggateway.GetUsersOnlineStatusResp.SuccessResult
-	(*sdkws.MsgData)(nil),                          // 17: openim.sdkws.MsgData
+	(*OnlinePushMsgReq)(nil),                       // 0: server.msggateway.OnlinePushMsgReq
+	(*OnlinePushMsgResp)(nil),                      // 1: server.msggateway.OnlinePushMsgResp
+	(*SingleMsgToUserResults)(nil),                 // 2: server.msggateway.SingleMsgToUserResults
+	(*OnlineBatchPushOneMsgReq)(nil),               // 3: server.msggateway.OnlineBatchPushOneMsgReq
+	(*OnlineBatchPushOneMsgResp)(nil),              // 4: server.msggateway.OnlineBatchPushOneMsgResp
+	(*SingleMsgToUserPlatform)(nil),                // 5: server.msggateway.SingleMsgToUserPlatform
+	(*GetUsersOnlineStatusReq)(nil),                // 6: server.msggateway.GetUsersOnlineStatusReq
+	(*GetUsersOnlineStatusResp)(nil),               // 7: server.msggateway.GetUsersOnlineStatusResp
+	(*SingleDetail)(nil),                           // 8: server.msggateway.SingleDetail
+	(*SinglePlatformToken)(nil),                    // 9: server.msggateway.SinglePlatformToken
+	(*KickUserOfflineReq)(nil),                     // 10: server.msggateway.KickUserOfflineReq
+	(*KickUserOfflineResp)(nil),                    // 11: server.msggateway.KickUserOfflineResp
+	(*MultiTerminalLoginCheckReq)(nil),             // 12: server.msggateway.MultiTerminalLoginCheckReq
+	(*MultiTerminalLoginCheckResp)(nil),            // 13: server.msggateway.MultiTerminalLoginCheckResp
+	(*GetUsersOnlineStatusResp_SuccessDetail)(nil), // 14: server.msggateway.GetUsersOnlineStatusResp.SuccessDetail
+	(*GetUsersOnlineStatusResp_FailedDetail)(nil),  // 15: server.msggateway.GetUsersOnlineStatusResp.FailedDetail
+	(*GetUsersOnlineStatusResp_SuccessResult)(nil), // 16: server.msggateway.GetUsersOnlineStatusResp.SuccessResult
+	(*sdkws.MsgData)(nil),                          // 17: server.sdkws.MsgData
 }
 var file_msggateway_msggateway_proto_depIdxs = []int32{
-	17, // 0: openim.msggateway.OnlinePushMsgReq.msgData:type_name -> openim.sdkws.MsgData
-	5,  // 1: openim.msggateway.OnlinePushMsgResp.resp:type_name -> openim.msggateway.SingleMsgToUserPlatform
-	5,  // 2: openim.msggateway.SingleMsgToUserResults.resp:type_name -> openim.msggateway.SingleMsgToUserPlatform
-	17, // 3: openim.msggateway.OnlineBatchPushOneMsgReq.msgData:type_name -> openim.sdkws.MsgData
-	2,  // 4: openim.msggateway.OnlineBatchPushOneMsgResp.singlePushResult:type_name -> openim.msggateway.SingleMsgToUserResults
-	16, // 5: openim.msggateway.GetUsersOnlineStatusResp.successResult:type_name -> openim.msggateway.GetUsersOnlineStatusResp.SuccessResult
-	15, // 6: openim.msggateway.GetUsersOnlineStatusResp.failedResult:type_name -> openim.msggateway.GetUsersOnlineStatusResp.FailedDetail
-	9,  // 7: openim.msggateway.SingleDetail.singlePlatformToken:type_name -> openim.msggateway.SinglePlatformToken
-	14, // 8: openim.msggateway.GetUsersOnlineStatusResp.SuccessResult.detailPlatformStatus:type_name -> openim.msggateway.GetUsersOnlineStatusResp.SuccessDetail
-	0,  // 9: openim.msggateway.msgGateway.OnlinePushMsg:input_type -> openim.msggateway.OnlinePushMsgReq
-	6,  // 10: openim.msggateway.msgGateway.GetUsersOnlineStatus:input_type -> openim.msggateway.GetUsersOnlineStatusReq
-	3,  // 11: openim.msggateway.msgGateway.OnlineBatchPushOneMsg:input_type -> openim.msggateway.OnlineBatchPushOneMsgReq
-	3,  // 12: openim.msggateway.msgGateway.SuperGroupOnlineBatchPushOneMsg:input_type -> openim.msggateway.OnlineBatchPushOneMsgReq
-	10, // 13: openim.msggateway.msgGateway.KickUserOffline:input_type -> openim.msggateway.KickUserOfflineReq
-	12, // 14: openim.msggateway.msgGateway.MultiTerminalLoginCheck:input_type -> openim.msggateway.MultiTerminalLoginCheckReq
-	1,  // 15: openim.msggateway.msgGateway.OnlinePushMsg:output_type -> openim.msggateway.OnlinePushMsgResp
-	7,  // 16: openim.msggateway.msgGateway.GetUsersOnlineStatus:output_type -> openim.msggateway.GetUsersOnlineStatusResp
-	4,  // 17: openim.msggateway.msgGateway.OnlineBatchPushOneMsg:output_type -> openim.msggateway.OnlineBatchPushOneMsgResp
-	4,  // 18: openim.msggateway.msgGateway.SuperGroupOnlineBatchPushOneMsg:output_type -> openim.msggateway.OnlineBatchPushOneMsgResp
-	11, // 19: openim.msggateway.msgGateway.KickUserOffline:output_type -> openim.msggateway.KickUserOfflineResp
-	13, // 20: openim.msggateway.msgGateway.MultiTerminalLoginCheck:output_type -> openim.msggateway.MultiTerminalLoginCheckResp
+	17, // 0: server.msggateway.OnlinePushMsgReq.msgData:type_name -> server.sdkws.MsgData
+	5,  // 1: server.msggateway.OnlinePushMsgResp.resp:type_name -> server.msggateway.SingleMsgToUserPlatform
+	5,  // 2: server.msggateway.SingleMsgToUserResults.resp:type_name -> server.msggateway.SingleMsgToUserPlatform
+	17, // 3: server.msggateway.OnlineBatchPushOneMsgReq.msgData:type_name -> server.sdkws.MsgData
+	2,  // 4: server.msggateway.OnlineBatchPushOneMsgResp.singlePushResult:type_name -> server.msggateway.SingleMsgToUserResults
+	16, // 5: server.msggateway.GetUsersOnlineStatusResp.successResult:type_name -> server.msggateway.GetUsersOnlineStatusResp.SuccessResult
+	15, // 6: server.msggateway.GetUsersOnlineStatusResp.failedResult:type_name -> server.msggateway.GetUsersOnlineStatusResp.FailedDetail
+	9,  // 7: server.msggateway.SingleDetail.singlePlatformToken:type_name -> server.msggateway.SinglePlatformToken
+	14, // 8: server.msggateway.GetUsersOnlineStatusResp.SuccessResult.detailPlatformStatus:type_name -> server.msggateway.GetUsersOnlineStatusResp.SuccessDetail
+	0,  // 9: server.msggateway.msgGateway.OnlinePushMsg:input_type -> server.msggateway.OnlinePushMsgReq
+	6,  // 10: server.msggateway.msgGateway.GetUsersOnlineStatus:input_type -> server.msggateway.GetUsersOnlineStatusReq
+	3,  // 11: server.msggateway.msgGateway.OnlineBatchPushOneMsg:input_type -> server.msggateway.OnlineBatchPushOneMsgReq
+	3,  // 12: server.msggateway.msgGateway.SuperGroupOnlineBatchPushOneMsg:input_type -> server.msggateway.OnlineBatchPushOneMsgReq
+	10, // 13: server.msggateway.msgGateway.KickUserOffline:input_type -> server.msggateway.KickUserOfflineReq
+	12, // 14: server.msggateway.msgGateway.MultiTerminalLoginCheck:input_type -> server.msggateway.MultiTerminalLoginCheckReq
+	1,  // 15: server.msggateway.msgGateway.OnlinePushMsg:output_type -> server.msggateway.OnlinePushMsgResp
+	7,  // 16: server.msggateway.msgGateway.GetUsersOnlineStatus:output_type -> server.msggateway.GetUsersOnlineStatusResp
+	4,  // 17: server.msggateway.msgGateway.OnlineBatchPushOneMsg:output_type -> server.msggateway.OnlineBatchPushOneMsgResp
+	4,  // 18: server.msggateway.msgGateway.SuperGroupOnlineBatchPushOneMsg:output_type -> server.msggateway.OnlineBatchPushOneMsgResp
+	11, // 19: server.msggateway.msgGateway.KickUserOffline:output_type -> server.msggateway.KickUserOfflineResp
+	13, // 20: server.msggateway.msgGateway.MultiTerminalLoginCheck:output_type -> server.msggateway.MultiTerminalLoginCheckResp
 	15, // [15:21] is the sub-list for method output_type
 	9,  // [9:15] is the sub-list for method input_type
 	9,  // [9:9] is the sub-list for extension type_name

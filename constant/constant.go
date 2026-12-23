@@ -346,7 +346,7 @@ func GroupIsBanPrivateChat(status int32) bool {
 	return true
 }
 
-const LogFileName = "OpenIM.log"
+const LogFileName = "server.log"
 
 const LocalHost = "0.0.0.0"
 
@@ -359,7 +359,7 @@ const (
 	FlagConf                  = "config_folder_path"
 )
 
-const OpenIMCommonConfigKey = "OpenIMServerConfig"
+const ServerCommonConfigKey = "ServerConfig"
 
 const CallbackCommand = "command"
 

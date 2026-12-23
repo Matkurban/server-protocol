@@ -1,5 +1,5 @@
 syntax = "proto3";
-package openim.msg;
+package server.msg;
 
 import "conversation/conversation.proto";
 import "sdkws/sdkws.proto";

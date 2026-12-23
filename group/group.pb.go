@@ -4427,39 +4427,39 @@ var File_group_group_proto protoreflect.FileDescriptor
 
 const file_group_group_proto_rawDesc = "" +
 	"\n" +
-	"\x11group/group.proto\x12\fopenim.group\x1a\x11sdkws/sdkws.proto\x1a\x1bwrapperspb/wrapperspb.proto\"\xea\x01\n" +
+	"\x11group/group.proto\x12\fserver.group\x1a\x11sdkws/sdkws.proto\x1a\x1bwrapperspb/wrapperspb.proto\"\xea\x01\n" +
 	"\x0eCreateGroupReq\x12$\n" +
 	"\rmemberUserIDs\x18\x01 \x03(\tR\rmemberUserIDs\x125\n" +
-	"\tgroupInfo\x18\x02 \x01(\v2\x17.openim.sdkws.GroupInfoR\tgroupInfo\x12\"\n" +
+	"\tgroupInfo\x18\x02 \x01(\v2\x17.server.sdkws.GroupInfoR\tgroupInfo\x12\"\n" +
 	"\fadminUserIDs\x18\x03 \x03(\tR\fadminUserIDs\x12 \n" +
 	"\vownerUserID\x18\x04 \x01(\tR\vownerUserID\x12%\n" +
 	"\vsendMessage\x18\x05 \x01(\bH\x00R\vsendMessage\x88\x01\x01B\x0e\n" +
 	"\f_sendMessage\"H\n" +
 	"\x0fCreateGroupResp\x125\n" +
-	"\tgroupInfo\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\tgroupInfo\".\n" +
+	"\tgroupInfo\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\tgroupInfo\".\n" +
 	"\x10GetGroupsInfoReq\x12\x1a\n" +
 	"\bgroupIDs\x18\x01 \x03(\tR\bgroupIDs\"L\n" +
 	"\x11GetGroupsInfoResp\x127\n" +
 	"\n" +
-	"groupInfos\x18\x01 \x03(\v2\x17.openim.sdkws.GroupInfoR\n" +
+	"groupInfos\x18\x01 \x03(\v2\x17.server.sdkws.GroupInfoR\n" +
 	"groupInfos\"Z\n" +
 	"\x0fSetGroupInfoReq\x12G\n" +
-	"\x0fgroupInfoForSet\x18\x01 \x01(\v2\x1d.openim.sdkws.GroupInfoForSetR\x0fgroupInfoForSet\"\x12\n" +
+	"\x0fgroupInfoForSet\x18\x01 \x01(\v2\x1d.server.sdkws.GroupInfoForSetR\x0fgroupInfoForSet\"\x12\n" +
 	"\x10SetGroupInfoResp\"\xac\x04\n" +
 	"\x11SetGroupInfoExReq\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\x12:\n" +
-	"\tgroupName\x18\x02 \x01(\v2\x1c.openim.protobuf.StringValueR\tgroupName\x12@\n" +
-	"\fnotification\x18\x03 \x01(\v2\x1c.openim.protobuf.StringValueR\fnotification\x12@\n" +
-	"\fintroduction\x18\x04 \x01(\v2\x1c.openim.protobuf.StringValueR\fintroduction\x126\n" +
-	"\afaceURL\x18\x05 \x01(\v2\x1c.openim.protobuf.StringValueR\afaceURL\x12,\n" +
-	"\x02ex\x18\x06 \x01(\v2\x1c.openim.protobuf.StringValueR\x02ex\x12G\n" +
-	"\x10needVerification\x18\a \x01(\v2\x1b.openim.protobuf.Int32ValueR\x10needVerification\x12C\n" +
-	"\x0elookMemberInfo\x18\b \x01(\v2\x1b.openim.protobuf.Int32ValueR\x0elookMemberInfo\x12I\n" +
-	"\x11applyMemberFriend\x18\t \x01(\v2\x1b.openim.protobuf.Int32ValueR\x11applyMemberFriend\"\x14\n" +
+	"\tgroupName\x18\x02 \x01(\v2\x1c.server.protobuf.StringValueR\tgroupName\x12@\n" +
+	"\fnotification\x18\x03 \x01(\v2\x1c.server.protobuf.StringValueR\fnotification\x12@\n" +
+	"\fintroduction\x18\x04 \x01(\v2\x1c.server.protobuf.StringValueR\fintroduction\x126\n" +
+	"\afaceURL\x18\x05 \x01(\v2\x1c.server.protobuf.StringValueR\afaceURL\x12,\n" +
+	"\x02ex\x18\x06 \x01(\v2\x1c.server.protobuf.StringValueR\x02ex\x12G\n" +
+	"\x10needVerification\x18\a \x01(\v2\x1b.server.protobuf.Int32ValueR\x10needVerification\x12C\n" +
+	"\x0elookMemberInfo\x18\b \x01(\v2\x1b.server.protobuf.Int32ValueR\x0elookMemberInfo\x12I\n" +
+	"\x11applyMemberFriend\x18\t \x01(\v2\x1b.server.protobuf.Int32ValueR\x11applyMemberFriend\"\x14\n" +
 	"\x12SetGroupInfoExResp\"\xbf\x01\n" +
 	"\x1aGetGroupApplicationListReq\x12?\n" +
 	"\n" +
-	"pagination\x18\x01 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x01 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\x12\x1e\n" +
 	"\n" +
 	"fromUserID\x18\x02 \x01(\tR\n" +
@@ -4468,7 +4468,7 @@ const file_group_group_proto_rawDesc = "" +
 	"\rhandleResults\x18\x04 \x03(\x05R\rhandleResults\"u\n" +
 	"\x1bGetGroupApplicationListResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\rR\x05total\x12@\n" +
-	"\rgroupRequests\x18\x02 \x03(\v2\x1a.openim.sdkws.GroupRequestR\rgroupRequests\"R\n" +
+	"\rgroupRequests\x18\x02 \x03(\v2\x1a.server.sdkws.GroupRequestR\rgroupRequests\"R\n" +
 	"$GetGroupApplicationUnhandledCountReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x12\n" +
 	"\x04time\x18\x02 \x01(\x03R\x04time\"=\n" +
@@ -4476,20 +4476,20 @@ const file_group_group_proto_rawDesc = "" +
 	"\x05count\x18\x01 \x01(\x03R\x05count\"\xb9\x01\n" +
 	"\x1cGetUserReqApplicationListReq\x12?\n" +
 	"\n" +
-	"pagination\x18\x01 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x01 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\x12\x16\n" +
 	"\x06userID\x18\x02 \x01(\tR\x06userID\x12\x1a\n" +
 	"\bgroupIDs\x18\x03 \x03(\tR\bgroupIDs\x12$\n" +
 	"\rhandleResults\x18\x04 \x03(\x05R\rhandleResults\"w\n" +
 	"\x1dGetUserReqApplicationListResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\rR\x05total\x12@\n" +
-	"\rgroupRequests\x18\x02 \x03(\v2\x1a.openim.sdkws.GroupRequestR\rgroupRequests\"W\n" +
+	"\rgroupRequests\x18\x02 \x03(\v2\x1a.server.sdkws.GroupRequestR\rgroupRequests\"W\n" +
 	"#GetSpecifiedUserGroupRequestInfoReq\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\x12\x16\n" +
 	"\x06userID\x18\x02 \x01(\tR\x06userID\"~\n" +
 	"$GetSpecifiedUserGroupRequestInfoResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\rR\x05total\x12@\n" +
-	"\rgroupRequests\x18\x02 \x03(\v2\x1a.openim.sdkws.GroupRequestR\rgroupRequests\"\x81\x01\n" +
+	"\rgroupRequests\x18\x02 \x03(\v2\x1a.server.sdkws.GroupRequestR\rgroupRequests\"\x81\x01\n" +
 	"\x15TransferGroupOwnerReq\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\x12&\n" +
 	"\x0eoldOwnerUserID\x18\x02 \x01(\tR\x0eoldOwnerUserID\x12&\n" +
@@ -4522,19 +4522,19 @@ const file_group_group_proto_rawDesc = "" +
 	"\rQuitGroupResp\"\xa4\x01\n" +
 	"\x15GetGroupMemberListReq\x12?\n" +
 	"\n" +
-	"pagination\x18\x01 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x01 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\x12\x18\n" +
 	"\agroupID\x18\x02 \x01(\tR\agroupID\x12\x16\n" +
 	"\x06filter\x18\x03 \x01(\x05R\x06filter\x12\x18\n" +
 	"\akeyword\x18\x04 \x01(\tR\akeyword\"k\n" +
 	"\x16GetGroupMemberListResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\rR\x05total\x12;\n" +
-	"\amembers\x18\x02 \x03(\v2!.openim.sdkws.GroupMemberFullInfoR\amembers\"L\n" +
+	"\amembers\x18\x02 \x03(\v2!.server.sdkws.GroupMemberFullInfoR\amembers\"L\n" +
 	"\x16GetGroupMembersInfoReq\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\x12\x18\n" +
 	"\auserIDs\x18\x02 \x03(\tR\auserIDs\"V\n" +
 	"\x17GetGroupMembersInfoResp\x12;\n" +
-	"\amembers\x18\x01 \x03(\v2!.openim.sdkws.GroupMemberFullInfoR\amembers\"\xa3\x01\n" +
+	"\amembers\x18\x01 \x03(\v2!.server.sdkws.GroupMemberFullInfoR\amembers\"\xa3\x01\n" +
 	"\x12KickGroupMemberReq\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\x12$\n" +
 	"\rkickedUserIDs\x18\x02 \x03(\tR\rkickedUserIDs\x12\x16\n" +
@@ -4544,14 +4544,14 @@ const file_group_group_proto_rawDesc = "" +
 	"\x13KickGroupMemberResp\"x\n" +
 	"\x15GetJoinedGroupListReq\x12?\n" +
 	"\n" +
-	"pagination\x18\x01 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x01 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\x12\x1e\n" +
 	"\n" +
 	"fromUserID\x18\x02 \x01(\tR\n" +
 	"fromUserID\"_\n" +
 	"\x16GetJoinedGroupListResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\rR\x05total\x12/\n" +
-	"\x06groups\x18\x02 \x03(\v2\x17.openim.sdkws.GroupInfoR\x06groups\"\xa7\x01\n" +
+	"\x06groups\x18\x02 \x03(\v2\x17.server.sdkws.GroupInfoR\x06groups\"\xa7\x01\n" +
 	"\x14InviteUserToGroupReq\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\x12\x16\n" +
 	"\x06reason\x18\x02 \x01(\tR\x06reason\x12&\n" +
@@ -4561,35 +4561,35 @@ const file_group_group_proto_rawDesc = "" +
 	"\x15InviteUserToGroupResp\"q\n" +
 	"\x14GetGroupAllMemberReq\x12?\n" +
 	"\n" +
-	"pagination\x18\x01 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x01 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\x12\x18\n" +
 	"\agroupID\x18\x02 \x01(\tR\agroupID\"T\n" +
 	"\x15GetGroupAllMemberResp\x12;\n" +
-	"\amembers\x18\x01 \x03(\v2!.openim.sdkws.GroupMemberFullInfoR\amembers\"\x9d\x01\n" +
+	"\amembers\x18\x01 \x03(\v2!.server.sdkws.GroupMemberFullInfoR\amembers\"\x9d\x01\n" +
 	"\bCMSGroup\x125\n" +
-	"\tgroupInfo\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\tgroupInfo\x12.\n" +
+	"\tgroupInfo\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\tgroupInfo\x12.\n" +
 	"\x12groupOwnerUserName\x18\x02 \x01(\tR\x12groupOwnerUserName\x12*\n" +
 	"\x10groupOwnerUserID\x18\x03 \x01(\tR\x10groupOwnerUserID\"\x87\x01\n" +
 	"\fGetGroupsReq\x12?\n" +
 	"\n" +
-	"pagination\x18\x01 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x01 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\x12\x1c\n" +
 	"\tgroupName\x18\x02 \x01(\tR\tgroupName\x12\x18\n" +
 	"\agroupID\x18\x03 \x01(\tR\agroupID\"U\n" +
 	"\rGetGroupsResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\rR\x05total\x12.\n" +
-	"\x06groups\x18\x02 \x03(\v2\x16.openim.group.CMSGroupR\x06groups\"-\n" +
+	"\x06groups\x18\x02 \x03(\v2\x16.server.group.CMSGroupR\x06groups\"-\n" +
 	"\x11GetGroupMemberReq\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\"\x8e\x01\n" +
 	"\x15GetGroupMembersCMSReq\x12?\n" +
 	"\n" +
-	"pagination\x18\x01 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x01 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\x12\x18\n" +
 	"\agroupID\x18\x02 \x01(\tR\agroupID\x12\x1a\n" +
 	"\buserName\x18\x03 \x01(\tR\buserName\"k\n" +
 	"\x16GetGroupMembersCMSResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\rR\x05total\x12;\n" +
-	"\amembers\x18\x02 \x03(\v2!.openim.sdkws.GroupMemberFullInfoR\amembers\"\x86\x01\n" +
+	"\amembers\x18\x02 \x03(\v2!.server.sdkws.GroupMemberFullInfoR\amembers\"\x86\x01\n" +
 	"\x0fDismissGroupReq\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\x12\"\n" +
 	"\fdeleteMember\x18\x02 \x01(\bR\fdeleteMember\x12%\n" +
@@ -4614,12 +4614,12 @@ const file_group_group_proto_rawDesc = "" +
 	"\x12SetGroupMemberInfo\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\x12\x16\n" +
 	"\x06userID\x18\x02 \x01(\tR\x06userID\x128\n" +
-	"\bnickname\x18\x03 \x01(\v2\x1c.openim.protobuf.StringValueR\bnickname\x126\n" +
-	"\afaceURL\x18\x04 \x01(\v2\x1c.openim.protobuf.StringValueR\afaceURL\x129\n" +
-	"\troleLevel\x18\x05 \x01(\v2\x1b.openim.protobuf.Int32ValueR\troleLevel\x12,\n" +
-	"\x02ex\x18\x06 \x01(\v2\x1c.openim.protobuf.StringValueR\x02ex\"S\n" +
+	"\bnickname\x18\x03 \x01(\v2\x1c.server.protobuf.StringValueR\bnickname\x126\n" +
+	"\afaceURL\x18\x04 \x01(\v2\x1c.server.protobuf.StringValueR\afaceURL\x129\n" +
+	"\troleLevel\x18\x05 \x01(\v2\x1b.server.protobuf.Int32ValueR\troleLevel\x12,\n" +
+	"\x02ex\x18\x06 \x01(\v2\x1c.server.protobuf.StringValueR\x02ex\"S\n" +
 	"\x15SetGroupMemberInfoReq\x12:\n" +
-	"\amembers\x18\x01 \x03(\v2 .openim.group.SetGroupMemberInfoR\amembers\"\x18\n" +
+	"\amembers\x18\x01 \x03(\v2 .server.group.SetGroupMemberInfoR\amembers\"\x18\n" +
 	"\x16SetGroupMemberInfoResp\"5\n" +
 	"\x17GetGroupAbstractInfoReq\x12\x1a\n" +
 	"\bgroupIDs\x18\x01 \x03(\tR\bgroupIDs\"\x8d\x01\n" +
@@ -4628,12 +4628,12 @@ const file_group_group_proto_rawDesc = "" +
 	"\x11groupMemberNumber\x18\x02 \x01(\rR\x11groupMemberNumber\x120\n" +
 	"\x13groupMemberListHash\x18\x03 \x01(\x04R\x13groupMemberListHash\"k\n" +
 	"\x18GetGroupAbstractInfoResp\x12O\n" +
-	"\x12groupAbstractInfos\x18\x01 \x03(\v2\x1f.openim.group.GroupAbstractInfoR\x12groupAbstractInfos\"N\n" +
+	"\x12groupAbstractInfos\x18\x01 \x03(\v2\x1f.server.group.GroupAbstractInfoR\x12groupAbstractInfos\"N\n" +
 	"\x18GetUserInGroupMembersReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x1a\n" +
 	"\bgroupIDs\x18\x02 \x03(\tR\bgroupIDs\"X\n" +
 	"\x19GetUserInGroupMembersResp\x12;\n" +
-	"\amembers\x18\x01 \x03(\v2!.openim.sdkws.GroupMemberFullInfoR\amembers\"4\n" +
+	"\amembers\x18\x01 \x03(\v2!.server.sdkws.GroupMemberFullInfoR\amembers\"4\n" +
 	"\x18GetGroupMemberUserIDsReq\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\"5\n" +
 	"\x19GetGroupMemberUserIDsResp\x12\x18\n" +
@@ -4644,23 +4644,23 @@ const file_group_group_proto_rawDesc = "" +
 	"roleLevels\x18\x02 \x03(\x05R\n" +
 	"roleLevels\"Z\n" +
 	"\x1bGetGroupMemberRoleLevelResp\x12;\n" +
-	"\amembers\x18\x01 \x03(\v2!.openim.sdkws.GroupMemberFullInfoR\amembers\"0\n" +
+	"\amembers\x18\x01 \x03(\v2!.server.sdkws.GroupMemberFullInfoR\amembers\"0\n" +
 	"\x14GetGroupInfoCacheReq\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\"N\n" +
 	"\x15GetGroupInfoCacheResp\x125\n" +
-	"\tgroupInfo\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\tgroupInfo\"X\n" +
+	"\tgroupInfo\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\tgroupInfo\"X\n" +
 	"\x16GetGroupMemberCacheReq\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\x12$\n" +
 	"\rgroupMemberID\x18\x02 \x01(\tR\rgroupMemberID\"T\n" +
 	"\x17GetGroupMemberCacheResp\x129\n" +
-	"\x06member\x18\x01 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x06member\"=\n" +
+	"\x06member\x18\x01 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x06member\"=\n" +
 	"\x13GroupCreateCountReq\x12\x14\n" +
 	"\x05start\x18\x01 \x01(\x03R\x05start\x12\x10\n" +
 	"\x03end\x18\x02 \x01(\x03R\x03end\"\xc3\x01\n" +
 	"\x14GroupCreateCountResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\x03R\x05total\x12\x16\n" +
 	"\x06before\x18\x02 \x01(\x03R\x06before\x12C\n" +
-	"\x05count\x18\x03 \x03(\v2-.openim.group.GroupCreateCountResp.CountEntryR\x05count\x1a8\n" +
+	"\x05count\x18\x03 \x03(\v2-.server.group.GroupCreateCountResp.CountEntryR\x05count\x1a8\n" +
 	"\n" +
 	"CountEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
@@ -4670,11 +4670,11 @@ const file_group_group_proto_rawDesc = "" +
 	"\auserIDs\x18\x02 \x03(\tR\auserIDs\"}\n" +
 	"#getGroupUsersReqApplicationListResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\x03R\x05total\x12@\n" +
-	"\rgroupRequests\x18\x02 \x03(\v2\x1a.openim.sdkws.GroupRequestR\rgroupRequests\"\xab\x01\n" +
+	"\rgroupRequests\x18\x02 \x03(\v2\x1a.server.sdkws.GroupRequestR\rgroupRequests\"\xab\x01\n" +
 	"\x1dnotificationUserInfoUpdateReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x128\n" +
-	"\voldUserInfo\x18\x02 \x01(\v2\x16.openim.sdkws.UserInfoR\voldUserInfo\x128\n" +
-	"\vnewUserInfo\x18\x03 \x01(\v2\x16.openim.sdkws.UserInfoR\vnewUserInfo\" \n" +
+	"\voldUserInfo\x18\x02 \x01(\v2\x16.server.sdkws.UserInfoR\voldUserInfo\x128\n" +
+	"\vnewUserInfo\x18\x03 \x01(\v2\x16.server.sdkws.UserInfoR\vnewUserInfo\" \n" +
 	"\x1enotificationUserInfoUpdateResp\"p\n" +
 	"\x1cgetIncrementalGroupMemberReq\x12\x18\n" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\x12\x1c\n" +
@@ -4685,9 +4685,9 @@ const file_group_group_proto_rawDesc = "" +
 	"\tversionID\x18\x02 \x01(\tR\tversionID\x12\x12\n" +
 	"\x04full\x18\x03 \x01(\bR\x04full\x12\x16\n" +
 	"\x06delete\x18\x04 \x03(\tR\x06delete\x129\n" +
-	"\x06insert\x18\x05 \x03(\v2!.openim.sdkws.GroupMemberFullInfoR\x06insert\x129\n" +
-	"\x06update\x18\x06 \x03(\v2!.openim.sdkws.GroupMemberFullInfoR\x06update\x12-\n" +
-	"\x05group\x18\a \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x12 \n" +
+	"\x06insert\x18\x05 \x03(\v2!.server.sdkws.GroupMemberFullInfoR\x06insert\x129\n" +
+	"\x06update\x18\x06 \x03(\v2!.server.sdkws.GroupMemberFullInfoR\x06update\x12-\n" +
+	"\x05group\x18\a \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x12 \n" +
 	"\vsortVersion\x18\b \x01(\x04R\vsortVersion\"l\n" +
 	"\x1agetIncrementalJoinGroupReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x1c\n" +
@@ -4698,8 +4698,8 @@ const file_group_group_proto_rawDesc = "" +
 	"\tversionID\x18\x02 \x01(\tR\tversionID\x12\x12\n" +
 	"\x04full\x18\x03 \x01(\bR\x04full\x12\x16\n" +
 	"\x06delete\x18\x04 \x03(\tR\x06delete\x12/\n" +
-	"\x06insert\x18\x05 \x03(\v2\x17.openim.sdkws.GroupInfoR\x06insert\x12/\n" +
-	"\x06update\x18\x06 \x03(\v2\x17.openim.sdkws.GroupInfoR\x06update\x12 \n" +
+	"\x06insert\x18\x05 \x03(\v2\x17.server.sdkws.GroupInfoR\x06insert\x12/\n" +
+	"\x06update\x18\x06 \x03(\v2\x17.server.sdkws.GroupInfoR\x06update\x12 \n" +
 	"\vsortVersion\x18\a \x01(\x04R\vsortVersion\"P\n" +
 	"\x1cGetFullGroupMemberUserIDsReq\x12\x16\n" +
 	"\x06idHash\x18\x01 \x01(\x04R\x06idHash\x12\x18\n" +
@@ -4719,52 +4719,52 @@ const file_group_group_proto_rawDesc = "" +
 	"\bgroupIDs\x18\x04 \x03(\tR\bgroupIDs\"\x81\x01\n" +
 	"!BatchGetIncrementalGroupMemberReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12D\n" +
-	"\areqList\x18\x02 \x03(\v2*.openim.group.getIncrementalGroupMemberReqR\areqList\"\xea\x01\n" +
+	"\areqList\x18\x02 \x03(\v2*.server.group.getIncrementalGroupMemberReqR\areqList\"\xea\x01\n" +
 	"\"BatchGetIncrementalGroupMemberResp\x12Z\n" +
-	"\brespList\x18\x01 \x03(\v2>.openim.group.BatchGetIncrementalGroupMemberResp.RespListEntryR\brespList\x1ah\n" +
+	"\brespList\x18\x01 \x03(\v2>.server.group.BatchGetIncrementalGroupMemberResp.RespListEntryR\brespList\x1ah\n" +
 	"\rRespListEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12A\n" +
-	"\x05value\x18\x02 \x01(\v2+.openim.group.getIncrementalGroupMemberRespR\x05value:\x028\x012\xcd\x1e\n" +
+	"\x05value\x18\x02 \x01(\v2+.server.group.getIncrementalGroupMemberRespR\x05value:\x028\x012\xcd\x1e\n" +
 	"\x05group\x12J\n" +
-	"\vcreateGroup\x12\x1c.openim.group.CreateGroupReq\x1a\x1d.openim.group.CreateGroupResp\x12D\n" +
-	"\tjoinGroup\x12\x1a.openim.group.JoinGroupReq\x1a\x1b.openim.group.JoinGroupResp\x12D\n" +
-	"\tquitGroup\x12\x1a.openim.group.QuitGroupReq\x1a\x1b.openim.group.QuitGroupResp\x12P\n" +
-	"\rgetGroupsInfo\x12\x1e.openim.group.GetGroupsInfoReq\x1a\x1f.openim.group.GetGroupsInfoResp\x12M\n" +
-	"\fsetGroupInfo\x12\x1d.openim.group.SetGroupInfoReq\x1a\x1e.openim.group.SetGroupInfoResp\x12S\n" +
-	"\x0esetGroupInfoEx\x12\x1f.openim.group.SetGroupInfoExReq\x1a .openim.group.SetGroupInfoExResp\x12n\n" +
-	"\x17getGroupApplicationList\x12(.openim.group.GetGroupApplicationListReq\x1a).openim.group.GetGroupApplicationListResp\x12\x8c\x01\n" +
-	"!getGroupApplicationUnhandledCount\x122.openim.group.GetGroupApplicationUnhandledCountReq\x1a3.openim.group.GetGroupApplicationUnhandledCountResp\x12t\n" +
-	"\x19getUserReqApplicationList\x12*.openim.group.GetUserReqApplicationListReq\x1a+.openim.group.GetUserReqApplicationListResp\x12\x86\x01\n" +
-	"\x1fgetGroupUsersReqApplicationList\x120.openim.group.getGroupUsersReqApplicationListReq\x1a1.openim.group.getGroupUsersReqApplicationListResp\x12\x89\x01\n" +
-	" getSpecifiedUserGroupRequestInfo\x121.openim.group.GetSpecifiedUserGroupRequestInfoReq\x1a2.openim.group.GetSpecifiedUserGroupRequestInfoResp\x12_\n" +
-	"\x12transferGroupOwner\x12#.openim.group.TransferGroupOwnerReq\x1a$.openim.group.TransferGroupOwnerResp\x12q\n" +
-	"\x18groupApplicationResponse\x12).openim.group.GroupApplicationResponseReq\x1a*.openim.group.GroupApplicationResponseResp\x12_\n" +
-	"\x12getGroupMemberList\x12#.openim.group.GetGroupMemberListReq\x1a$.openim.group.GetGroupMemberListResp\x12b\n" +
-	"\x13getGroupMembersInfo\x12$.openim.group.GetGroupMembersInfoReq\x1a%.openim.group.GetGroupMembersInfoResp\x12V\n" +
-	"\x0fkickGroupMember\x12 .openim.group.KickGroupMemberReq\x1a!.openim.group.KickGroupMemberResp\x12_\n" +
-	"\x12getJoinedGroupList\x12#.openim.group.GetJoinedGroupListReq\x1a$.openim.group.GetJoinedGroupListResp\x12\\\n" +
-	"\x11inviteUserToGroup\x12\".openim.group.InviteUserToGroupReq\x1a#.openim.group.InviteUserToGroupResp\x12D\n" +
-	"\tgetGroups\x12\x1a.openim.group.GetGroupsReq\x1a\x1b.openim.group.GetGroupsResp\x12_\n" +
-	"\x12getGroupMembersCMS\x12#.openim.group.GetGroupMembersCMSReq\x1a$.openim.group.GetGroupMembersCMSResp\x12M\n" +
-	"\fdismissGroup\x12\x1d.openim.group.DismissGroupReq\x1a\x1e.openim.group.DismissGroupResp\x12V\n" +
-	"\x0fmuteGroupMember\x12 .openim.group.MuteGroupMemberReq\x1a!.openim.group.MuteGroupMemberResp\x12h\n" +
-	"\x15cancelMuteGroupMember\x12&.openim.group.CancelMuteGroupMemberReq\x1a'.openim.group.CancelMuteGroupMemberResp\x12D\n" +
-	"\tmuteGroup\x12\x1a.openim.group.MuteGroupReq\x1a\x1b.openim.group.MuteGroupResp\x12V\n" +
-	"\x0fcancelMuteGroup\x12 .openim.group.CancelMuteGroupReq\x1a!.openim.group.CancelMuteGroupResp\x12_\n" +
-	"\x12setGroupMemberInfo\x12#.openim.group.SetGroupMemberInfoReq\x1a$.openim.group.SetGroupMemberInfoResp\x12e\n" +
-	"\x14getGroupAbstractInfo\x12%.openim.group.GetGroupAbstractInfoReq\x1a&.openim.group.GetGroupAbstractInfoResp\x12h\n" +
-	"\x15getUserInGroupMembers\x12&.openim.group.GetUserInGroupMembersReq\x1a'.openim.group.GetUserInGroupMembersResp\x12h\n" +
-	"\x15getGroupMemberUserIDs\x12&.openim.group.GetGroupMemberUserIDsReq\x1a'.openim.group.GetGroupMemberUserIDsResp\x12n\n" +
-	"\x17GetGroupMemberRoleLevel\x12(.openim.group.GetGroupMemberRoleLevelReq\x1a).openim.group.GetGroupMemberRoleLevelResp\x12\\\n" +
-	"\x11GetGroupInfoCache\x12\".openim.group.GetGroupInfoCacheReq\x1a#.openim.group.GetGroupInfoCacheResp\x12b\n" +
-	"\x13GetGroupMemberCache\x12$.openim.group.GetGroupMemberCacheReq\x1a%.openim.group.GetGroupMemberCacheResp\x12Y\n" +
-	"\x10GroupCreateCount\x12!.openim.group.GroupCreateCountReq\x1a\".openim.group.GroupCreateCountResp\x12w\n" +
-	"\x1aNotificationUserInfoUpdate\x12+.openim.group.notificationUserInfoUpdateReq\x1a,.openim.group.notificationUserInfoUpdateResp\x12t\n" +
-	"\x19getIncrementalGroupMember\x12*.openim.group.getIncrementalGroupMemberReq\x1a+.openim.group.getIncrementalGroupMemberResp\x12\x83\x01\n" +
-	"\x1eBatchGetIncrementalGroupMember\x12/.openim.group.BatchGetIncrementalGroupMemberReq\x1a0.openim.group.BatchGetIncrementalGroupMemberResp\x12n\n" +
-	"\x17getIncrementalJoinGroup\x12(.openim.group.getIncrementalJoinGroupReq\x1a).openim.group.getIncrementalJoinGroupResp\x12t\n" +
-	"\x19GetFullGroupMemberUserIDs\x12*.openim.group.GetFullGroupMemberUserIDsReq\x1a+.openim.group.GetFullGroupMemberUserIDsResp\x12b\n" +
-	"\x13GetFullJoinGroupIDs\x12$.openim.group.GetFullJoinGroupIDsReq\x1a%.openim.group.GetFullJoinGroupIDsRespB,Z*github.com/Matkurban/server-protocol/groupb\x06proto3"
+	"\vcreateGroup\x12\x1c.server.group.CreateGroupReq\x1a\x1d.server.group.CreateGroupResp\x12D\n" +
+	"\tjoinGroup\x12\x1a.server.group.JoinGroupReq\x1a\x1b.server.group.JoinGroupResp\x12D\n" +
+	"\tquitGroup\x12\x1a.server.group.QuitGroupReq\x1a\x1b.server.group.QuitGroupResp\x12P\n" +
+	"\rgetGroupsInfo\x12\x1e.server.group.GetGroupsInfoReq\x1a\x1f.server.group.GetGroupsInfoResp\x12M\n" +
+	"\fsetGroupInfo\x12\x1d.server.group.SetGroupInfoReq\x1a\x1e.server.group.SetGroupInfoResp\x12S\n" +
+	"\x0esetGroupInfoEx\x12\x1f.server.group.SetGroupInfoExReq\x1a .server.group.SetGroupInfoExResp\x12n\n" +
+	"\x17getGroupApplicationList\x12(.server.group.GetGroupApplicationListReq\x1a).server.group.GetGroupApplicationListResp\x12\x8c\x01\n" +
+	"!getGroupApplicationUnhandledCount\x122.server.group.GetGroupApplicationUnhandledCountReq\x1a3.server.group.GetGroupApplicationUnhandledCountResp\x12t\n" +
+	"\x19getUserReqApplicationList\x12*.server.group.GetUserReqApplicationListReq\x1a+.server.group.GetUserReqApplicationListResp\x12\x86\x01\n" +
+	"\x1fgetGroupUsersReqApplicationList\x120.server.group.getGroupUsersReqApplicationListReq\x1a1.server.group.getGroupUsersReqApplicationListResp\x12\x89\x01\n" +
+	" getSpecifiedUserGroupRequestInfo\x121.server.group.GetSpecifiedUserGroupRequestInfoReq\x1a2.server.group.GetSpecifiedUserGroupRequestInfoResp\x12_\n" +
+	"\x12transferGroupOwner\x12#.server.group.TransferGroupOwnerReq\x1a$.server.group.TransferGroupOwnerResp\x12q\n" +
+	"\x18groupApplicationResponse\x12).server.group.GroupApplicationResponseReq\x1a*.server.group.GroupApplicationResponseResp\x12_\n" +
+	"\x12getGroupMemberList\x12#.server.group.GetGroupMemberListReq\x1a$.server.group.GetGroupMemberListResp\x12b\n" +
+	"\x13getGroupMembersInfo\x12$.server.group.GetGroupMembersInfoReq\x1a%.server.group.GetGroupMembersInfoResp\x12V\n" +
+	"\x0fkickGroupMember\x12 .server.group.KickGroupMemberReq\x1a!.server.group.KickGroupMemberResp\x12_\n" +
+	"\x12getJoinedGroupList\x12#.server.group.GetJoinedGroupListReq\x1a$.server.group.GetJoinedGroupListResp\x12\\\n" +
+	"\x11inviteUserToGroup\x12\".server.group.InviteUserToGroupReq\x1a#.server.group.InviteUserToGroupResp\x12D\n" +
+	"\tgetGroups\x12\x1a.server.group.GetGroupsReq\x1a\x1b.server.group.GetGroupsResp\x12_\n" +
+	"\x12getGroupMembersCMS\x12#.server.group.GetGroupMembersCMSReq\x1a$.server.group.GetGroupMembersCMSResp\x12M\n" +
+	"\fdismissGroup\x12\x1d.server.group.DismissGroupReq\x1a\x1e.server.group.DismissGroupResp\x12V\n" +
+	"\x0fmuteGroupMember\x12 .server.group.MuteGroupMemberReq\x1a!.server.group.MuteGroupMemberResp\x12h\n" +
+	"\x15cancelMuteGroupMember\x12&.server.group.CancelMuteGroupMemberReq\x1a'.server.group.CancelMuteGroupMemberResp\x12D\n" +
+	"\tmuteGroup\x12\x1a.server.group.MuteGroupReq\x1a\x1b.server.group.MuteGroupResp\x12V\n" +
+	"\x0fcancelMuteGroup\x12 .server.group.CancelMuteGroupReq\x1a!.server.group.CancelMuteGroupResp\x12_\n" +
+	"\x12setGroupMemberInfo\x12#.server.group.SetGroupMemberInfoReq\x1a$.server.group.SetGroupMemberInfoResp\x12e\n" +
+	"\x14getGroupAbstractInfo\x12%.server.group.GetGroupAbstractInfoReq\x1a&.server.group.GetGroupAbstractInfoResp\x12h\n" +
+	"\x15getUserInGroupMembers\x12&.server.group.GetUserInGroupMembersReq\x1a'.server.group.GetUserInGroupMembersResp\x12h\n" +
+	"\x15getGroupMemberUserIDs\x12&.server.group.GetGroupMemberUserIDsReq\x1a'.server.group.GetGroupMemberUserIDsResp\x12n\n" +
+	"\x17GetGroupMemberRoleLevel\x12(.server.group.GetGroupMemberRoleLevelReq\x1a).server.group.GetGroupMemberRoleLevelResp\x12\\\n" +
+	"\x11GetGroupInfoCache\x12\".server.group.GetGroupInfoCacheReq\x1a#.server.group.GetGroupInfoCacheResp\x12b\n" +
+	"\x13GetGroupMemberCache\x12$.server.group.GetGroupMemberCacheReq\x1a%.server.group.GetGroupMemberCacheResp\x12Y\n" +
+	"\x10GroupCreateCount\x12!.server.group.GroupCreateCountReq\x1a\".server.group.GroupCreateCountResp\x12w\n" +
+	"\x1aNotificationUserInfoUpdate\x12+.server.group.notificationUserInfoUpdateReq\x1a,.server.group.notificationUserInfoUpdateResp\x12t\n" +
+	"\x19getIncrementalGroupMember\x12*.server.group.getIncrementalGroupMemberReq\x1a+.server.group.getIncrementalGroupMemberResp\x12\x83\x01\n" +
+	"\x1eBatchGetIncrementalGroupMember\x12/.server.group.BatchGetIncrementalGroupMemberReq\x1a0.server.group.BatchGetIncrementalGroupMemberResp\x12n\n" +
+	"\x17getIncrementalJoinGroup\x12(.server.group.getIncrementalJoinGroupReq\x1a).server.group.getIncrementalJoinGroupResp\x12t\n" +
+	"\x19GetFullGroupMemberUserIDs\x12*.server.group.GetFullGroupMemberUserIDsReq\x1a+.server.group.GetFullGroupMemberUserIDsResp\x12b\n" +
+	"\x13GetFullJoinGroupIDs\x12$.server.group.GetFullJoinGroupIDsReq\x1a%.server.group.GetFullJoinGroupIDsRespB,Z*github.com/Matkurban/server-protocol/groupb\x06proto3"
 
 var (
 	file_group_group_proto_rawDescOnce sync.Once
@@ -4780,231 +4780,231 @@ func file_group_group_proto_rawDescGZIP() []byte {
 
 var file_group_group_proto_msgTypes = make([]protoimpl.MessageInfo, 86)
 var file_group_group_proto_goTypes = []any{
-	(*CreateGroupReq)(nil),                        // 0: openim.group.CreateGroupReq
-	(*CreateGroupResp)(nil),                       // 1: openim.group.CreateGroupResp
-	(*GetGroupsInfoReq)(nil),                      // 2: openim.group.GetGroupsInfoReq
-	(*GetGroupsInfoResp)(nil),                     // 3: openim.group.GetGroupsInfoResp
-	(*SetGroupInfoReq)(nil),                       // 4: openim.group.SetGroupInfoReq
-	(*SetGroupInfoResp)(nil),                      // 5: openim.group.SetGroupInfoResp
-	(*SetGroupInfoExReq)(nil),                     // 6: openim.group.SetGroupInfoExReq
-	(*SetGroupInfoExResp)(nil),                    // 7: openim.group.SetGroupInfoExResp
-	(*GetGroupApplicationListReq)(nil),            // 8: openim.group.GetGroupApplicationListReq
-	(*GetGroupApplicationListResp)(nil),           // 9: openim.group.GetGroupApplicationListResp
-	(*GetGroupApplicationUnhandledCountReq)(nil),  // 10: openim.group.GetGroupApplicationUnhandledCountReq
-	(*GetGroupApplicationUnhandledCountResp)(nil), // 11: openim.group.GetGroupApplicationUnhandledCountResp
-	(*GetUserReqApplicationListReq)(nil),          // 12: openim.group.GetUserReqApplicationListReq
-	(*GetUserReqApplicationListResp)(nil),         // 13: openim.group.GetUserReqApplicationListResp
-	(*GetSpecifiedUserGroupRequestInfoReq)(nil),   // 14: openim.group.GetSpecifiedUserGroupRequestInfoReq
-	(*GetSpecifiedUserGroupRequestInfoResp)(nil),  // 15: openim.group.GetSpecifiedUserGroupRequestInfoResp
-	(*TransferGroupOwnerReq)(nil),                 // 16: openim.group.TransferGroupOwnerReq
-	(*TransferGroupOwnerResp)(nil),                // 17: openim.group.TransferGroupOwnerResp
-	(*JoinGroupReq)(nil),                          // 18: openim.group.JoinGroupReq
-	(*JoinGroupResp)(nil),                         // 19: openim.group.JoinGroupResp
-	(*GroupApplicationResponseReq)(nil),           // 20: openim.group.GroupApplicationResponseReq
-	(*GroupApplicationResponseResp)(nil),          // 21: openim.group.GroupApplicationResponseResp
-	(*QuitGroupReq)(nil),                          // 22: openim.group.QuitGroupReq
-	(*QuitGroupResp)(nil),                         // 23: openim.group.QuitGroupResp
-	(*GetGroupMemberListReq)(nil),                 // 24: openim.group.GetGroupMemberListReq
-	(*GetGroupMemberListResp)(nil),                // 25: openim.group.GetGroupMemberListResp
-	(*GetGroupMembersInfoReq)(nil),                // 26: openim.group.GetGroupMembersInfoReq
-	(*GetGroupMembersInfoResp)(nil),               // 27: openim.group.GetGroupMembersInfoResp
-	(*KickGroupMemberReq)(nil),                    // 28: openim.group.KickGroupMemberReq
-	(*KickGroupMemberResp)(nil),                   // 29: openim.group.KickGroupMemberResp
-	(*GetJoinedGroupListReq)(nil),                 // 30: openim.group.GetJoinedGroupListReq
-	(*GetJoinedGroupListResp)(nil),                // 31: openim.group.GetJoinedGroupListResp
-	(*InviteUserToGroupReq)(nil),                  // 32: openim.group.InviteUserToGroupReq
-	(*InviteUserToGroupResp)(nil),                 // 33: openim.group.InviteUserToGroupResp
-	(*GetGroupAllMemberReq)(nil),                  // 34: openim.group.GetGroupAllMemberReq
-	(*GetGroupAllMemberResp)(nil),                 // 35: openim.group.GetGroupAllMemberResp
-	(*CMSGroup)(nil),                              // 36: openim.group.CMSGroup
-	(*GetGroupsReq)(nil),                          // 37: openim.group.GetGroupsReq
-	(*GetGroupsResp)(nil),                         // 38: openim.group.GetGroupsResp
-	(*GetGroupMemberReq)(nil),                     // 39: openim.group.GetGroupMemberReq
-	(*GetGroupMembersCMSReq)(nil),                 // 40: openim.group.GetGroupMembersCMSReq
-	(*GetGroupMembersCMSResp)(nil),                // 41: openim.group.GetGroupMembersCMSResp
-	(*DismissGroupReq)(nil),                       // 42: openim.group.DismissGroupReq
-	(*DismissGroupResp)(nil),                      // 43: openim.group.DismissGroupResp
-	(*MuteGroupMemberReq)(nil),                    // 44: openim.group.MuteGroupMemberReq
-	(*MuteGroupMemberResp)(nil),                   // 45: openim.group.MuteGroupMemberResp
-	(*CancelMuteGroupMemberReq)(nil),              // 46: openim.group.CancelMuteGroupMemberReq
-	(*CancelMuteGroupMemberResp)(nil),             // 47: openim.group.CancelMuteGroupMemberResp
-	(*MuteGroupReq)(nil),                          // 48: openim.group.MuteGroupReq
-	(*MuteGroupResp)(nil),                         // 49: openim.group.MuteGroupResp
-	(*CancelMuteGroupReq)(nil),                    // 50: openim.group.CancelMuteGroupReq
-	(*CancelMuteGroupResp)(nil),                   // 51: openim.group.CancelMuteGroupResp
-	(*SetGroupMemberInfo)(nil),                    // 52: openim.group.SetGroupMemberInfo
-	(*SetGroupMemberInfoReq)(nil),                 // 53: openim.group.SetGroupMemberInfoReq
-	(*SetGroupMemberInfoResp)(nil),                // 54: openim.group.SetGroupMemberInfoResp
-	(*GetGroupAbstractInfoReq)(nil),               // 55: openim.group.GetGroupAbstractInfoReq
-	(*GroupAbstractInfo)(nil),                     // 56: openim.group.GroupAbstractInfo
-	(*GetGroupAbstractInfoResp)(nil),              // 57: openim.group.GetGroupAbstractInfoResp
-	(*GetUserInGroupMembersReq)(nil),              // 58: openim.group.GetUserInGroupMembersReq
-	(*GetUserInGroupMembersResp)(nil),             // 59: openim.group.GetUserInGroupMembersResp
-	(*GetGroupMemberUserIDsReq)(nil),              // 60: openim.group.GetGroupMemberUserIDsReq
-	(*GetGroupMemberUserIDsResp)(nil),             // 61: openim.group.GetGroupMemberUserIDsResp
-	(*GetGroupMemberRoleLevelReq)(nil),            // 62: openim.group.GetGroupMemberRoleLevelReq
-	(*GetGroupMemberRoleLevelResp)(nil),           // 63: openim.group.GetGroupMemberRoleLevelResp
-	(*GetGroupInfoCacheReq)(nil),                  // 64: openim.group.GetGroupInfoCacheReq
-	(*GetGroupInfoCacheResp)(nil),                 // 65: openim.group.GetGroupInfoCacheResp
-	(*GetGroupMemberCacheReq)(nil),                // 66: openim.group.GetGroupMemberCacheReq
-	(*GetGroupMemberCacheResp)(nil),               // 67: openim.group.GetGroupMemberCacheResp
-	(*GroupCreateCountReq)(nil),                   // 68: openim.group.GroupCreateCountReq
-	(*GroupCreateCountResp)(nil),                  // 69: openim.group.GroupCreateCountResp
-	(*GetGroupUsersReqApplicationListReq)(nil),    // 70: openim.group.getGroupUsersReqApplicationListReq
-	(*GetGroupUsersReqApplicationListResp)(nil),   // 71: openim.group.getGroupUsersReqApplicationListResp
-	(*NotificationUserInfoUpdateReq)(nil),         // 72: openim.group.notificationUserInfoUpdateReq
-	(*NotificationUserInfoUpdateResp)(nil),        // 73: openim.group.notificationUserInfoUpdateResp
-	(*GetIncrementalGroupMemberReq)(nil),          // 74: openim.group.getIncrementalGroupMemberReq
-	(*GetIncrementalGroupMemberResp)(nil),         // 75: openim.group.getIncrementalGroupMemberResp
-	(*GetIncrementalJoinGroupReq)(nil),            // 76: openim.group.getIncrementalJoinGroupReq
-	(*GetIncrementalJoinGroupResp)(nil),           // 77: openim.group.getIncrementalJoinGroupResp
-	(*GetFullGroupMemberUserIDsReq)(nil),          // 78: openim.group.GetFullGroupMemberUserIDsReq
-	(*GetFullGroupMemberUserIDsResp)(nil),         // 79: openim.group.GetFullGroupMemberUserIDsResp
-	(*GetFullJoinGroupIDsReq)(nil),                // 80: openim.group.GetFullJoinGroupIDsReq
-	(*GetFullJoinGroupIDsResp)(nil),               // 81: openim.group.GetFullJoinGroupIDsResp
-	(*BatchGetIncrementalGroupMemberReq)(nil),     // 82: openim.group.BatchGetIncrementalGroupMemberReq
-	(*BatchGetIncrementalGroupMemberResp)(nil),    // 83: openim.group.BatchGetIncrementalGroupMemberResp
-	nil,                               // 84: openim.group.GroupCreateCountResp.CountEntry
-	nil,                               // 85: openim.group.BatchGetIncrementalGroupMemberResp.RespListEntry
-	(*sdkws.GroupInfo)(nil),           // 86: openim.sdkws.GroupInfo
-	(*sdkws.GroupInfoForSet)(nil),     // 87: openim.sdkws.GroupInfoForSet
-	(*wrapperspb.StringValue)(nil),    // 88: openim.protobuf.StringValue
-	(*wrapperspb.Int32Value)(nil),     // 89: openim.protobuf.Int32Value
-	(*sdkws.RequestPagination)(nil),   // 90: openim.sdkws.RequestPagination
-	(*sdkws.GroupRequest)(nil),        // 91: openim.sdkws.GroupRequest
-	(*sdkws.GroupMemberFullInfo)(nil), // 92: openim.sdkws.GroupMemberFullInfo
-	(*sdkws.UserInfo)(nil),            // 93: openim.sdkws.UserInfo
+	(*CreateGroupReq)(nil),                        // 0: server.group.CreateGroupReq
+	(*CreateGroupResp)(nil),                       // 1: server.group.CreateGroupResp
+	(*GetGroupsInfoReq)(nil),                      // 2: server.group.GetGroupsInfoReq
+	(*GetGroupsInfoResp)(nil),                     // 3: server.group.GetGroupsInfoResp
+	(*SetGroupInfoReq)(nil),                       // 4: server.group.SetGroupInfoReq
+	(*SetGroupInfoResp)(nil),                      // 5: server.group.SetGroupInfoResp
+	(*SetGroupInfoExReq)(nil),                     // 6: server.group.SetGroupInfoExReq
+	(*SetGroupInfoExResp)(nil),                    // 7: server.group.SetGroupInfoExResp
+	(*GetGroupApplicationListReq)(nil),            // 8: server.group.GetGroupApplicationListReq
+	(*GetGroupApplicationListResp)(nil),           // 9: server.group.GetGroupApplicationListResp
+	(*GetGroupApplicationUnhandledCountReq)(nil),  // 10: server.group.GetGroupApplicationUnhandledCountReq
+	(*GetGroupApplicationUnhandledCountResp)(nil), // 11: server.group.GetGroupApplicationUnhandledCountResp
+	(*GetUserReqApplicationListReq)(nil),          // 12: server.group.GetUserReqApplicationListReq
+	(*GetUserReqApplicationListResp)(nil),         // 13: server.group.GetUserReqApplicationListResp
+	(*GetSpecifiedUserGroupRequestInfoReq)(nil),   // 14: server.group.GetSpecifiedUserGroupRequestInfoReq
+	(*GetSpecifiedUserGroupRequestInfoResp)(nil),  // 15: server.group.GetSpecifiedUserGroupRequestInfoResp
+	(*TransferGroupOwnerReq)(nil),                 // 16: server.group.TransferGroupOwnerReq
+	(*TransferGroupOwnerResp)(nil),                // 17: server.group.TransferGroupOwnerResp
+	(*JoinGroupReq)(nil),                          // 18: server.group.JoinGroupReq
+	(*JoinGroupResp)(nil),                         // 19: server.group.JoinGroupResp
+	(*GroupApplicationResponseReq)(nil),           // 20: server.group.GroupApplicationResponseReq
+	(*GroupApplicationResponseResp)(nil),          // 21: server.group.GroupApplicationResponseResp
+	(*QuitGroupReq)(nil),                          // 22: server.group.QuitGroupReq
+	(*QuitGroupResp)(nil),                         // 23: server.group.QuitGroupResp
+	(*GetGroupMemberListReq)(nil),                 // 24: server.group.GetGroupMemberListReq
+	(*GetGroupMemberListResp)(nil),                // 25: server.group.GetGroupMemberListResp
+	(*GetGroupMembersInfoReq)(nil),                // 26: server.group.GetGroupMembersInfoReq
+	(*GetGroupMembersInfoResp)(nil),               // 27: server.group.GetGroupMembersInfoResp
+	(*KickGroupMemberReq)(nil),                    // 28: server.group.KickGroupMemberReq
+	(*KickGroupMemberResp)(nil),                   // 29: server.group.KickGroupMemberResp
+	(*GetJoinedGroupListReq)(nil),                 // 30: server.group.GetJoinedGroupListReq
+	(*GetJoinedGroupListResp)(nil),                // 31: server.group.GetJoinedGroupListResp
+	(*InviteUserToGroupReq)(nil),                  // 32: server.group.InviteUserToGroupReq
+	(*InviteUserToGroupResp)(nil),                 // 33: server.group.InviteUserToGroupResp
+	(*GetGroupAllMemberReq)(nil),                  // 34: server.group.GetGroupAllMemberReq
+	(*GetGroupAllMemberResp)(nil),                 // 35: server.group.GetGroupAllMemberResp
+	(*CMSGroup)(nil),                              // 36: server.group.CMSGroup
+	(*GetGroupsReq)(nil),                          // 37: server.group.GetGroupsReq
+	(*GetGroupsResp)(nil),                         // 38: server.group.GetGroupsResp
+	(*GetGroupMemberReq)(nil),                     // 39: server.group.GetGroupMemberReq
+	(*GetGroupMembersCMSReq)(nil),                 // 40: server.group.GetGroupMembersCMSReq
+	(*GetGroupMembersCMSResp)(nil),                // 41: server.group.GetGroupMembersCMSResp
+	(*DismissGroupReq)(nil),                       // 42: server.group.DismissGroupReq
+	(*DismissGroupResp)(nil),                      // 43: server.group.DismissGroupResp
+	(*MuteGroupMemberReq)(nil),                    // 44: server.group.MuteGroupMemberReq
+	(*MuteGroupMemberResp)(nil),                   // 45: server.group.MuteGroupMemberResp
+	(*CancelMuteGroupMemberReq)(nil),              // 46: server.group.CancelMuteGroupMemberReq
+	(*CancelMuteGroupMemberResp)(nil),             // 47: server.group.CancelMuteGroupMemberResp
+	(*MuteGroupReq)(nil),                          // 48: server.group.MuteGroupReq
+	(*MuteGroupResp)(nil),                         // 49: server.group.MuteGroupResp
+	(*CancelMuteGroupReq)(nil),                    // 50: server.group.CancelMuteGroupReq
+	(*CancelMuteGroupResp)(nil),                   // 51: server.group.CancelMuteGroupResp
+	(*SetGroupMemberInfo)(nil),                    // 52: server.group.SetGroupMemberInfo
+	(*SetGroupMemberInfoReq)(nil),                 // 53: server.group.SetGroupMemberInfoReq
+	(*SetGroupMemberInfoResp)(nil),                // 54: server.group.SetGroupMemberInfoResp
+	(*GetGroupAbstractInfoReq)(nil),               // 55: server.group.GetGroupAbstractInfoReq
+	(*GroupAbstractInfo)(nil),                     // 56: server.group.GroupAbstractInfo
+	(*GetGroupAbstractInfoResp)(nil),              // 57: server.group.GetGroupAbstractInfoResp
+	(*GetUserInGroupMembersReq)(nil),              // 58: server.group.GetUserInGroupMembersReq
+	(*GetUserInGroupMembersResp)(nil),             // 59: server.group.GetUserInGroupMembersResp
+	(*GetGroupMemberUserIDsReq)(nil),              // 60: server.group.GetGroupMemberUserIDsReq
+	(*GetGroupMemberUserIDsResp)(nil),             // 61: server.group.GetGroupMemberUserIDsResp
+	(*GetGroupMemberRoleLevelReq)(nil),            // 62: server.group.GetGroupMemberRoleLevelReq
+	(*GetGroupMemberRoleLevelResp)(nil),           // 63: server.group.GetGroupMemberRoleLevelResp
+	(*GetGroupInfoCacheReq)(nil),                  // 64: server.group.GetGroupInfoCacheReq
+	(*GetGroupInfoCacheResp)(nil),                 // 65: server.group.GetGroupInfoCacheResp
+	(*GetGroupMemberCacheReq)(nil),                // 66: server.group.GetGroupMemberCacheReq
+	(*GetGroupMemberCacheResp)(nil),               // 67: server.group.GetGroupMemberCacheResp
+	(*GroupCreateCountReq)(nil),                   // 68: server.group.GroupCreateCountReq
+	(*GroupCreateCountResp)(nil),                  // 69: server.group.GroupCreateCountResp
+	(*GetGroupUsersReqApplicationListReq)(nil),    // 70: server.group.getGroupUsersReqApplicationListReq
+	(*GetGroupUsersReqApplicationListResp)(nil),   // 71: server.group.getGroupUsersReqApplicationListResp
+	(*NotificationUserInfoUpdateReq)(nil),         // 72: server.group.notificationUserInfoUpdateReq
+	(*NotificationUserInfoUpdateResp)(nil),        // 73: server.group.notificationUserInfoUpdateResp
+	(*GetIncrementalGroupMemberReq)(nil),          // 74: server.group.getIncrementalGroupMemberReq
+	(*GetIncrementalGroupMemberResp)(nil),         // 75: server.group.getIncrementalGroupMemberResp
+	(*GetIncrementalJoinGroupReq)(nil),            // 76: server.group.getIncrementalJoinGroupReq
+	(*GetIncrementalJoinGroupResp)(nil),           // 77: server.group.getIncrementalJoinGroupResp
+	(*GetFullGroupMemberUserIDsReq)(nil),          // 78: server.group.GetFullGroupMemberUserIDsReq
+	(*GetFullGroupMemberUserIDsResp)(nil),         // 79: server.group.GetFullGroupMemberUserIDsResp
+	(*GetFullJoinGroupIDsReq)(nil),                // 80: server.group.GetFullJoinGroupIDsReq
+	(*GetFullJoinGroupIDsResp)(nil),               // 81: server.group.GetFullJoinGroupIDsResp
+	(*BatchGetIncrementalGroupMemberReq)(nil),     // 82: server.group.BatchGetIncrementalGroupMemberReq
+	(*BatchGetIncrementalGroupMemberResp)(nil),    // 83: server.group.BatchGetIncrementalGroupMemberResp
+	nil,                               // 84: server.group.GroupCreateCountResp.CountEntry
+	nil,                               // 85: server.group.BatchGetIncrementalGroupMemberResp.RespListEntry
+	(*sdkws.GroupInfo)(nil),           // 86: server.sdkws.GroupInfo
+	(*sdkws.GroupInfoForSet)(nil),     // 87: server.sdkws.GroupInfoForSet
+	(*wrapperspb.StringValue)(nil),    // 88: server.protobuf.StringValue
+	(*wrapperspb.Int32Value)(nil),     // 89: server.protobuf.Int32Value
+	(*sdkws.RequestPagination)(nil),   // 90: server.sdkws.RequestPagination
+	(*sdkws.GroupRequest)(nil),        // 91: server.sdkws.GroupRequest
+	(*sdkws.GroupMemberFullInfo)(nil), // 92: server.sdkws.GroupMemberFullInfo
+	(*sdkws.UserInfo)(nil),            // 93: server.sdkws.UserInfo
 }
 var file_group_group_proto_depIdxs = []int32{
-	86, // 0: openim.group.CreateGroupReq.groupInfo:type_name -> openim.sdkws.GroupInfo
-	86, // 1: openim.group.CreateGroupResp.groupInfo:type_name -> openim.sdkws.GroupInfo
-	86, // 2: openim.group.GetGroupsInfoResp.groupInfos:type_name -> openim.sdkws.GroupInfo
-	87, // 3: openim.group.SetGroupInfoReq.groupInfoForSet:type_name -> openim.sdkws.GroupInfoForSet
-	88, // 4: openim.group.SetGroupInfoExReq.groupName:type_name -> openim.protobuf.StringValue
-	88, // 5: openim.group.SetGroupInfoExReq.notification:type_name -> openim.protobuf.StringValue
-	88, // 6: openim.group.SetGroupInfoExReq.introduction:type_name -> openim.protobuf.StringValue
-	88, // 7: openim.group.SetGroupInfoExReq.faceURL:type_name -> openim.protobuf.StringValue
-	88, // 8: openim.group.SetGroupInfoExReq.ex:type_name -> openim.protobuf.StringValue
-	89, // 9: openim.group.SetGroupInfoExReq.needVerification:type_name -> openim.protobuf.Int32Value
-	89, // 10: openim.group.SetGroupInfoExReq.lookMemberInfo:type_name -> openim.protobuf.Int32Value
-	89, // 11: openim.group.SetGroupInfoExReq.applyMemberFriend:type_name -> openim.protobuf.Int32Value
-	90, // 12: openim.group.GetGroupApplicationListReq.pagination:type_name -> openim.sdkws.RequestPagination
-	91, // 13: openim.group.GetGroupApplicationListResp.groupRequests:type_name -> openim.sdkws.GroupRequest
-	90, // 14: openim.group.GetUserReqApplicationListReq.pagination:type_name -> openim.sdkws.RequestPagination
-	91, // 15: openim.group.GetUserReqApplicationListResp.groupRequests:type_name -> openim.sdkws.GroupRequest
-	91, // 16: openim.group.GetSpecifiedUserGroupRequestInfoResp.groupRequests:type_name -> openim.sdkws.GroupRequest
-	90, // 17: openim.group.GetGroupMemberListReq.pagination:type_name -> openim.sdkws.RequestPagination
-	92, // 18: openim.group.GetGroupMemberListResp.members:type_name -> openim.sdkws.GroupMemberFullInfo
-	92, // 19: openim.group.GetGroupMembersInfoResp.members:type_name -> openim.sdkws.GroupMemberFullInfo
-	90, // 20: openim.group.GetJoinedGroupListReq.pagination:type_name -> openim.sdkws.RequestPagination
-	86, // 21: openim.group.GetJoinedGroupListResp.groups:type_name -> openim.sdkws.GroupInfo
-	90, // 22: openim.group.GetGroupAllMemberReq.pagination:type_name -> openim.sdkws.RequestPagination
-	92, // 23: openim.group.GetGroupAllMemberResp.members:type_name -> openim.sdkws.GroupMemberFullInfo
-	86, // 24: openim.group.CMSGroup.groupInfo:type_name -> openim.sdkws.GroupInfo
-	90, // 25: openim.group.GetGroupsReq.pagination:type_name -> openim.sdkws.RequestPagination
-	36, // 26: openim.group.GetGroupsResp.groups:type_name -> openim.group.CMSGroup
-	90, // 27: openim.group.GetGroupMembersCMSReq.pagination:type_name -> openim.sdkws.RequestPagination
-	92, // 28: openim.group.GetGroupMembersCMSResp.members:type_name -> openim.sdkws.GroupMemberFullInfo
-	88, // 29: openim.group.SetGroupMemberInfo.nickname:type_name -> openim.protobuf.StringValue
-	88, // 30: openim.group.SetGroupMemberInfo.faceURL:type_name -> openim.protobuf.StringValue
-	89, // 31: openim.group.SetGroupMemberInfo.roleLevel:type_name -> openim.protobuf.Int32Value
-	88, // 32: openim.group.SetGroupMemberInfo.ex:type_name -> openim.protobuf.StringValue
-	52, // 33: openim.group.SetGroupMemberInfoReq.members:type_name -> openim.group.SetGroupMemberInfo
-	56, // 34: openim.group.GetGroupAbstractInfoResp.groupAbstractInfos:type_name -> openim.group.GroupAbstractInfo
-	92, // 35: openim.group.GetUserInGroupMembersResp.members:type_name -> openim.sdkws.GroupMemberFullInfo
-	92, // 36: openim.group.GetGroupMemberRoleLevelResp.members:type_name -> openim.sdkws.GroupMemberFullInfo
-	86, // 37: openim.group.GetGroupInfoCacheResp.groupInfo:type_name -> openim.sdkws.GroupInfo
-	92, // 38: openim.group.GetGroupMemberCacheResp.member:type_name -> openim.sdkws.GroupMemberFullInfo
-	84, // 39: openim.group.GroupCreateCountResp.count:type_name -> openim.group.GroupCreateCountResp.CountEntry
-	91, // 40: openim.group.getGroupUsersReqApplicationListResp.groupRequests:type_name -> openim.sdkws.GroupRequest
-	93, // 41: openim.group.notificationUserInfoUpdateReq.oldUserInfo:type_name -> openim.sdkws.UserInfo
-	93, // 42: openim.group.notificationUserInfoUpdateReq.newUserInfo:type_name -> openim.sdkws.UserInfo
-	92, // 43: openim.group.getIncrementalGroupMemberResp.insert:type_name -> openim.sdkws.GroupMemberFullInfo
-	92, // 44: openim.group.getIncrementalGroupMemberResp.update:type_name -> openim.sdkws.GroupMemberFullInfo
-	86, // 45: openim.group.getIncrementalGroupMemberResp.group:type_name -> openim.sdkws.GroupInfo
-	86, // 46: openim.group.getIncrementalJoinGroupResp.insert:type_name -> openim.sdkws.GroupInfo
-	86, // 47: openim.group.getIncrementalJoinGroupResp.update:type_name -> openim.sdkws.GroupInfo
-	74, // 48: openim.group.BatchGetIncrementalGroupMemberReq.reqList:type_name -> openim.group.getIncrementalGroupMemberReq
-	85, // 49: openim.group.BatchGetIncrementalGroupMemberResp.respList:type_name -> openim.group.BatchGetIncrementalGroupMemberResp.RespListEntry
-	75, // 50: openim.group.BatchGetIncrementalGroupMemberResp.RespListEntry.value:type_name -> openim.group.getIncrementalGroupMemberResp
-	0,  // 51: openim.group.group.createGroup:input_type -> openim.group.CreateGroupReq
-	18, // 52: openim.group.group.joinGroup:input_type -> openim.group.JoinGroupReq
-	22, // 53: openim.group.group.quitGroup:input_type -> openim.group.QuitGroupReq
-	2,  // 54: openim.group.group.getGroupsInfo:input_type -> openim.group.GetGroupsInfoReq
-	4,  // 55: openim.group.group.setGroupInfo:input_type -> openim.group.SetGroupInfoReq
-	6,  // 56: openim.group.group.setGroupInfoEx:input_type -> openim.group.SetGroupInfoExReq
-	8,  // 57: openim.group.group.getGroupApplicationList:input_type -> openim.group.GetGroupApplicationListReq
-	10, // 58: openim.group.group.getGroupApplicationUnhandledCount:input_type -> openim.group.GetGroupApplicationUnhandledCountReq
-	12, // 59: openim.group.group.getUserReqApplicationList:input_type -> openim.group.GetUserReqApplicationListReq
-	70, // 60: openim.group.group.getGroupUsersReqApplicationList:input_type -> openim.group.getGroupUsersReqApplicationListReq
-	14, // 61: openim.group.group.getSpecifiedUserGroupRequestInfo:input_type -> openim.group.GetSpecifiedUserGroupRequestInfoReq
-	16, // 62: openim.group.group.transferGroupOwner:input_type -> openim.group.TransferGroupOwnerReq
-	20, // 63: openim.group.group.groupApplicationResponse:input_type -> openim.group.GroupApplicationResponseReq
-	24, // 64: openim.group.group.getGroupMemberList:input_type -> openim.group.GetGroupMemberListReq
-	26, // 65: openim.group.group.getGroupMembersInfo:input_type -> openim.group.GetGroupMembersInfoReq
-	28, // 66: openim.group.group.kickGroupMember:input_type -> openim.group.KickGroupMemberReq
-	30, // 67: openim.group.group.getJoinedGroupList:input_type -> openim.group.GetJoinedGroupListReq
-	32, // 68: openim.group.group.inviteUserToGroup:input_type -> openim.group.InviteUserToGroupReq
-	37, // 69: openim.group.group.getGroups:input_type -> openim.group.GetGroupsReq
-	40, // 70: openim.group.group.getGroupMembersCMS:input_type -> openim.group.GetGroupMembersCMSReq
-	42, // 71: openim.group.group.dismissGroup:input_type -> openim.group.DismissGroupReq
-	44, // 72: openim.group.group.muteGroupMember:input_type -> openim.group.MuteGroupMemberReq
-	46, // 73: openim.group.group.cancelMuteGroupMember:input_type -> openim.group.CancelMuteGroupMemberReq
-	48, // 74: openim.group.group.muteGroup:input_type -> openim.group.MuteGroupReq
-	50, // 75: openim.group.group.cancelMuteGroup:input_type -> openim.group.CancelMuteGroupReq
-	53, // 76: openim.group.group.setGroupMemberInfo:input_type -> openim.group.SetGroupMemberInfoReq
-	55, // 77: openim.group.group.getGroupAbstractInfo:input_type -> openim.group.GetGroupAbstractInfoReq
-	58, // 78: openim.group.group.getUserInGroupMembers:input_type -> openim.group.GetUserInGroupMembersReq
-	60, // 79: openim.group.group.getGroupMemberUserIDs:input_type -> openim.group.GetGroupMemberUserIDsReq
-	62, // 80: openim.group.group.GetGroupMemberRoleLevel:input_type -> openim.group.GetGroupMemberRoleLevelReq
-	64, // 81: openim.group.group.GetGroupInfoCache:input_type -> openim.group.GetGroupInfoCacheReq
-	66, // 82: openim.group.group.GetGroupMemberCache:input_type -> openim.group.GetGroupMemberCacheReq
-	68, // 83: openim.group.group.GroupCreateCount:input_type -> openim.group.GroupCreateCountReq
-	72, // 84: openim.group.group.NotificationUserInfoUpdate:input_type -> openim.group.notificationUserInfoUpdateReq
-	74, // 85: openim.group.group.getIncrementalGroupMember:input_type -> openim.group.getIncrementalGroupMemberReq
-	82, // 86: openim.group.group.BatchGetIncrementalGroupMember:input_type -> openim.group.BatchGetIncrementalGroupMemberReq
-	76, // 87: openim.group.group.getIncrementalJoinGroup:input_type -> openim.group.getIncrementalJoinGroupReq
-	78, // 88: openim.group.group.GetFullGroupMemberUserIDs:input_type -> openim.group.GetFullGroupMemberUserIDsReq
-	80, // 89: openim.group.group.GetFullJoinGroupIDs:input_type -> openim.group.GetFullJoinGroupIDsReq
-	1,  // 90: openim.group.group.createGroup:output_type -> openim.group.CreateGroupResp
-	19, // 91: openim.group.group.joinGroup:output_type -> openim.group.JoinGroupResp
-	23, // 92: openim.group.group.quitGroup:output_type -> openim.group.QuitGroupResp
-	3,  // 93: openim.group.group.getGroupsInfo:output_type -> openim.group.GetGroupsInfoResp
-	5,  // 94: openim.group.group.setGroupInfo:output_type -> openim.group.SetGroupInfoResp
-	7,  // 95: openim.group.group.setGroupInfoEx:output_type -> openim.group.SetGroupInfoExResp
-	9,  // 96: openim.group.group.getGroupApplicationList:output_type -> openim.group.GetGroupApplicationListResp
-	11, // 97: openim.group.group.getGroupApplicationUnhandledCount:output_type -> openim.group.GetGroupApplicationUnhandledCountResp
-	13, // 98: openim.group.group.getUserReqApplicationList:output_type -> openim.group.GetUserReqApplicationListResp
-	71, // 99: openim.group.group.getGroupUsersReqApplicationList:output_type -> openim.group.getGroupUsersReqApplicationListResp
-	15, // 100: openim.group.group.getSpecifiedUserGroupRequestInfo:output_type -> openim.group.GetSpecifiedUserGroupRequestInfoResp
-	17, // 101: openim.group.group.transferGroupOwner:output_type -> openim.group.TransferGroupOwnerResp
-	21, // 102: openim.group.group.groupApplicationResponse:output_type -> openim.group.GroupApplicationResponseResp
-	25, // 103: openim.group.group.getGroupMemberList:output_type -> openim.group.GetGroupMemberListResp
-	27, // 104: openim.group.group.getGroupMembersInfo:output_type -> openim.group.GetGroupMembersInfoResp
-	29, // 105: openim.group.group.kickGroupMember:output_type -> openim.group.KickGroupMemberResp
-	31, // 106: openim.group.group.getJoinedGroupList:output_type -> openim.group.GetJoinedGroupListResp
-	33, // 107: openim.group.group.inviteUserToGroup:output_type -> openim.group.InviteUserToGroupResp
-	38, // 108: openim.group.group.getGroups:output_type -> openim.group.GetGroupsResp
-	41, // 109: openim.group.group.getGroupMembersCMS:output_type -> openim.group.GetGroupMembersCMSResp
-	43, // 110: openim.group.group.dismissGroup:output_type -> openim.group.DismissGroupResp
-	45, // 111: openim.group.group.muteGroupMember:output_type -> openim.group.MuteGroupMemberResp
-	47, // 112: openim.group.group.cancelMuteGroupMember:output_type -> openim.group.CancelMuteGroupMemberResp
-	49, // 113: openim.group.group.muteGroup:output_type -> openim.group.MuteGroupResp
-	51, // 114: openim.group.group.cancelMuteGroup:output_type -> openim.group.CancelMuteGroupResp
-	54, // 115: openim.group.group.setGroupMemberInfo:output_type -> openim.group.SetGroupMemberInfoResp
-	57, // 116: openim.group.group.getGroupAbstractInfo:output_type -> openim.group.GetGroupAbstractInfoResp
-	59, // 117: openim.group.group.getUserInGroupMembers:output_type -> openim.group.GetUserInGroupMembersResp
-	61, // 118: openim.group.group.getGroupMemberUserIDs:output_type -> openim.group.GetGroupMemberUserIDsResp
-	63, // 119: openim.group.group.GetGroupMemberRoleLevel:output_type -> openim.group.GetGroupMemberRoleLevelResp
-	65, // 120: openim.group.group.GetGroupInfoCache:output_type -> openim.group.GetGroupInfoCacheResp
-	67, // 121: openim.group.group.GetGroupMemberCache:output_type -> openim.group.GetGroupMemberCacheResp
-	69, // 122: openim.group.group.GroupCreateCount:output_type -> openim.group.GroupCreateCountResp
-	73, // 123: openim.group.group.NotificationUserInfoUpdate:output_type -> openim.group.notificationUserInfoUpdateResp
-	75, // 124: openim.group.group.getIncrementalGroupMember:output_type -> openim.group.getIncrementalGroupMemberResp
-	83, // 125: openim.group.group.BatchGetIncrementalGroupMember:output_type -> openim.group.BatchGetIncrementalGroupMemberResp
-	77, // 126: openim.group.group.getIncrementalJoinGroup:output_type -> openim.group.getIncrementalJoinGroupResp
-	79, // 127: openim.group.group.GetFullGroupMemberUserIDs:output_type -> openim.group.GetFullGroupMemberUserIDsResp
-	81, // 128: openim.group.group.GetFullJoinGroupIDs:output_type -> openim.group.GetFullJoinGroupIDsResp
+	86, // 0: server.group.CreateGroupReq.groupInfo:type_name -> server.sdkws.GroupInfo
+	86, // 1: server.group.CreateGroupResp.groupInfo:type_name -> server.sdkws.GroupInfo
+	86, // 2: server.group.GetGroupsInfoResp.groupInfos:type_name -> server.sdkws.GroupInfo
+	87, // 3: server.group.SetGroupInfoReq.groupInfoForSet:type_name -> server.sdkws.GroupInfoForSet
+	88, // 4: server.group.SetGroupInfoExReq.groupName:type_name -> server.protobuf.StringValue
+	88, // 5: server.group.SetGroupInfoExReq.notification:type_name -> server.protobuf.StringValue
+	88, // 6: server.group.SetGroupInfoExReq.introduction:type_name -> server.protobuf.StringValue
+	88, // 7: server.group.SetGroupInfoExReq.faceURL:type_name -> server.protobuf.StringValue
+	88, // 8: server.group.SetGroupInfoExReq.ex:type_name -> server.protobuf.StringValue
+	89, // 9: server.group.SetGroupInfoExReq.needVerification:type_name -> server.protobuf.Int32Value
+	89, // 10: server.group.SetGroupInfoExReq.lookMemberInfo:type_name -> server.protobuf.Int32Value
+	89, // 11: server.group.SetGroupInfoExReq.applyMemberFriend:type_name -> server.protobuf.Int32Value
+	90, // 12: server.group.GetGroupApplicationListReq.pagination:type_name -> server.sdkws.RequestPagination
+	91, // 13: server.group.GetGroupApplicationListResp.groupRequests:type_name -> server.sdkws.GroupRequest
+	90, // 14: server.group.GetUserReqApplicationListReq.pagination:type_name -> server.sdkws.RequestPagination
+	91, // 15: server.group.GetUserReqApplicationListResp.groupRequests:type_name -> server.sdkws.GroupRequest
+	91, // 16: server.group.GetSpecifiedUserGroupRequestInfoResp.groupRequests:type_name -> server.sdkws.GroupRequest
+	90, // 17: server.group.GetGroupMemberListReq.pagination:type_name -> server.sdkws.RequestPagination
+	92, // 18: server.group.GetGroupMemberListResp.members:type_name -> server.sdkws.GroupMemberFullInfo
+	92, // 19: server.group.GetGroupMembersInfoResp.members:type_name -> server.sdkws.GroupMemberFullInfo
+	90, // 20: server.group.GetJoinedGroupListReq.pagination:type_name -> server.sdkws.RequestPagination
+	86, // 21: server.group.GetJoinedGroupListResp.groups:type_name -> server.sdkws.GroupInfo
+	90, // 22: server.group.GetGroupAllMemberReq.pagination:type_name -> server.sdkws.RequestPagination
+	92, // 23: server.group.GetGroupAllMemberResp.members:type_name -> server.sdkws.GroupMemberFullInfo
+	86, // 24: server.group.CMSGroup.groupInfo:type_name -> server.sdkws.GroupInfo
+	90, // 25: server.group.GetGroupsReq.pagination:type_name -> server.sdkws.RequestPagination
+	36, // 26: server.group.GetGroupsResp.groups:type_name -> server.group.CMSGroup
+	90, // 27: server.group.GetGroupMembersCMSReq.pagination:type_name -> server.sdkws.RequestPagination
+	92, // 28: server.group.GetGroupMembersCMSResp.members:type_name -> server.sdkws.GroupMemberFullInfo
+	88, // 29: server.group.SetGroupMemberInfo.nickname:type_name -> server.protobuf.StringValue
+	88, // 30: server.group.SetGroupMemberInfo.faceURL:type_name -> server.protobuf.StringValue
+	89, // 31: server.group.SetGroupMemberInfo.roleLevel:type_name -> server.protobuf.Int32Value
+	88, // 32: server.group.SetGroupMemberInfo.ex:type_name -> server.protobuf.StringValue
+	52, // 33: server.group.SetGroupMemberInfoReq.members:type_name -> server.group.SetGroupMemberInfo
+	56, // 34: server.group.GetGroupAbstractInfoResp.groupAbstractInfos:type_name -> server.group.GroupAbstractInfo
+	92, // 35: server.group.GetUserInGroupMembersResp.members:type_name -> server.sdkws.GroupMemberFullInfo
+	92, // 36: server.group.GetGroupMemberRoleLevelResp.members:type_name -> server.sdkws.GroupMemberFullInfo
+	86, // 37: server.group.GetGroupInfoCacheResp.groupInfo:type_name -> server.sdkws.GroupInfo
+	92, // 38: server.group.GetGroupMemberCacheResp.member:type_name -> server.sdkws.GroupMemberFullInfo
+	84, // 39: server.group.GroupCreateCountResp.count:type_name -> server.group.GroupCreateCountResp.CountEntry
+	91, // 40: server.group.getGroupUsersReqApplicationListResp.groupRequests:type_name -> server.sdkws.GroupRequest
+	93, // 41: server.group.notificationUserInfoUpdateReq.oldUserInfo:type_name -> server.sdkws.UserInfo
+	93, // 42: server.group.notificationUserInfoUpdateReq.newUserInfo:type_name -> server.sdkws.UserInfo
+	92, // 43: server.group.getIncrementalGroupMemberResp.insert:type_name -> server.sdkws.GroupMemberFullInfo
+	92, // 44: server.group.getIncrementalGroupMemberResp.update:type_name -> server.sdkws.GroupMemberFullInfo
+	86, // 45: server.group.getIncrementalGroupMemberResp.group:type_name -> server.sdkws.GroupInfo
+	86, // 46: server.group.getIncrementalJoinGroupResp.insert:type_name -> server.sdkws.GroupInfo
+	86, // 47: server.group.getIncrementalJoinGroupResp.update:type_name -> server.sdkws.GroupInfo
+	74, // 48: server.group.BatchGetIncrementalGroupMemberReq.reqList:type_name -> server.group.getIncrementalGroupMemberReq
+	85, // 49: server.group.BatchGetIncrementalGroupMemberResp.respList:type_name -> server.group.BatchGetIncrementalGroupMemberResp.RespListEntry
+	75, // 50: server.group.BatchGetIncrementalGroupMemberResp.RespListEntry.value:type_name -> server.group.getIncrementalGroupMemberResp
+	0,  // 51: server.group.group.createGroup:input_type -> server.group.CreateGroupReq
+	18, // 52: server.group.group.joinGroup:input_type -> server.group.JoinGroupReq
+	22, // 53: server.group.group.quitGroup:input_type -> server.group.QuitGroupReq
+	2,  // 54: server.group.group.getGroupsInfo:input_type -> server.group.GetGroupsInfoReq
+	4,  // 55: server.group.group.setGroupInfo:input_type -> server.group.SetGroupInfoReq
+	6,  // 56: server.group.group.setGroupInfoEx:input_type -> server.group.SetGroupInfoExReq
+	8,  // 57: server.group.group.getGroupApplicationList:input_type -> server.group.GetGroupApplicationListReq
+	10, // 58: server.group.group.getGroupApplicationUnhandledCount:input_type -> server.group.GetGroupApplicationUnhandledCountReq
+	12, // 59: server.group.group.getUserReqApplicationList:input_type -> server.group.GetUserReqApplicationListReq
+	70, // 60: server.group.group.getGroupUsersReqApplicationList:input_type -> server.group.getGroupUsersReqApplicationListReq
+	14, // 61: server.group.group.getSpecifiedUserGroupRequestInfo:input_type -> server.group.GetSpecifiedUserGroupRequestInfoReq
+	16, // 62: server.group.group.transferGroupOwner:input_type -> server.group.TransferGroupOwnerReq
+	20, // 63: server.group.group.groupApplicationResponse:input_type -> server.group.GroupApplicationResponseReq
+	24, // 64: server.group.group.getGroupMemberList:input_type -> server.group.GetGroupMemberListReq
+	26, // 65: server.group.group.getGroupMembersInfo:input_type -> server.group.GetGroupMembersInfoReq
+	28, // 66: server.group.group.kickGroupMember:input_type -> server.group.KickGroupMemberReq
+	30, // 67: server.group.group.getJoinedGroupList:input_type -> server.group.GetJoinedGroupListReq
+	32, // 68: server.group.group.inviteUserToGroup:input_type -> server.group.InviteUserToGroupReq
+	37, // 69: server.group.group.getGroups:input_type -> server.group.GetGroupsReq
+	40, // 70: server.group.group.getGroupMembersCMS:input_type -> server.group.GetGroupMembersCMSReq
+	42, // 71: server.group.group.dismissGroup:input_type -> server.group.DismissGroupReq
+	44, // 72: server.group.group.muteGroupMember:input_type -> server.group.MuteGroupMemberReq
+	46, // 73: server.group.group.cancelMuteGroupMember:input_type -> server.group.CancelMuteGroupMemberReq
+	48, // 74: server.group.group.muteGroup:input_type -> server.group.MuteGroupReq
+	50, // 75: server.group.group.cancelMuteGroup:input_type -> server.group.CancelMuteGroupReq
+	53, // 76: server.group.group.setGroupMemberInfo:input_type -> server.group.SetGroupMemberInfoReq
+	55, // 77: server.group.group.getGroupAbstractInfo:input_type -> server.group.GetGroupAbstractInfoReq
+	58, // 78: server.group.group.getUserInGroupMembers:input_type -> server.group.GetUserInGroupMembersReq
+	60, // 79: server.group.group.getGroupMemberUserIDs:input_type -> server.group.GetGroupMemberUserIDsReq
+	62, // 80: server.group.group.GetGroupMemberRoleLevel:input_type -> server.group.GetGroupMemberRoleLevelReq
+	64, // 81: server.group.group.GetGroupInfoCache:input_type -> server.group.GetGroupInfoCacheReq
+	66, // 82: server.group.group.GetGroupMemberCache:input_type -> server.group.GetGroupMemberCacheReq
+	68, // 83: server.group.group.GroupCreateCount:input_type -> server.group.GroupCreateCountReq
+	72, // 84: server.group.group.NotificationUserInfoUpdate:input_type -> server.group.notificationUserInfoUpdateReq
+	74, // 85: server.group.group.getIncrementalGroupMember:input_type -> server.group.getIncrementalGroupMemberReq
+	82, // 86: server.group.group.BatchGetIncrementalGroupMember:input_type -> server.group.BatchGetIncrementalGroupMemberReq
+	76, // 87: server.group.group.getIncrementalJoinGroup:input_type -> server.group.getIncrementalJoinGroupReq
+	78, // 88: server.group.group.GetFullGroupMemberUserIDs:input_type -> server.group.GetFullGroupMemberUserIDsReq
+	80, // 89: server.group.group.GetFullJoinGroupIDs:input_type -> server.group.GetFullJoinGroupIDsReq
+	1,  // 90: server.group.group.createGroup:output_type -> server.group.CreateGroupResp
+	19, // 91: server.group.group.joinGroup:output_type -> server.group.JoinGroupResp
+	23, // 92: server.group.group.quitGroup:output_type -> server.group.QuitGroupResp
+	3,  // 93: server.group.group.getGroupsInfo:output_type -> server.group.GetGroupsInfoResp
+	5,  // 94: server.group.group.setGroupInfo:output_type -> server.group.SetGroupInfoResp
+	7,  // 95: server.group.group.setGroupInfoEx:output_type -> server.group.SetGroupInfoExResp
+	9,  // 96: server.group.group.getGroupApplicationList:output_type -> server.group.GetGroupApplicationListResp
+	11, // 97: server.group.group.getGroupApplicationUnhandledCount:output_type -> server.group.GetGroupApplicationUnhandledCountResp
+	13, // 98: server.group.group.getUserReqApplicationList:output_type -> server.group.GetUserReqApplicationListResp
+	71, // 99: server.group.group.getGroupUsersReqApplicationList:output_type -> server.group.getGroupUsersReqApplicationListResp
+	15, // 100: server.group.group.getSpecifiedUserGroupRequestInfo:output_type -> server.group.GetSpecifiedUserGroupRequestInfoResp
+	17, // 101: server.group.group.transferGroupOwner:output_type -> server.group.TransferGroupOwnerResp
+	21, // 102: server.group.group.groupApplicationResponse:output_type -> server.group.GroupApplicationResponseResp
+	25, // 103: server.group.group.getGroupMemberList:output_type -> server.group.GetGroupMemberListResp
+	27, // 104: server.group.group.getGroupMembersInfo:output_type -> server.group.GetGroupMembersInfoResp
+	29, // 105: server.group.group.kickGroupMember:output_type -> server.group.KickGroupMemberResp
+	31, // 106: server.group.group.getJoinedGroupList:output_type -> server.group.GetJoinedGroupListResp
+	33, // 107: server.group.group.inviteUserToGroup:output_type -> server.group.InviteUserToGroupResp
+	38, // 108: server.group.group.getGroups:output_type -> server.group.GetGroupsResp
+	41, // 109: server.group.group.getGroupMembersCMS:output_type -> server.group.GetGroupMembersCMSResp
+	43, // 110: server.group.group.dismissGroup:output_type -> server.group.DismissGroupResp
+	45, // 111: server.group.group.muteGroupMember:output_type -> server.group.MuteGroupMemberResp
+	47, // 112: server.group.group.cancelMuteGroupMember:output_type -> server.group.CancelMuteGroupMemberResp
+	49, // 113: server.group.group.muteGroup:output_type -> server.group.MuteGroupResp
+	51, // 114: server.group.group.cancelMuteGroup:output_type -> server.group.CancelMuteGroupResp
+	54, // 115: server.group.group.setGroupMemberInfo:output_type -> server.group.SetGroupMemberInfoResp
+	57, // 116: server.group.group.getGroupAbstractInfo:output_type -> server.group.GetGroupAbstractInfoResp
+	59, // 117: server.group.group.getUserInGroupMembers:output_type -> server.group.GetUserInGroupMembersResp
+	61, // 118: server.group.group.getGroupMemberUserIDs:output_type -> server.group.GetGroupMemberUserIDsResp
+	63, // 119: server.group.group.GetGroupMemberRoleLevel:output_type -> server.group.GetGroupMemberRoleLevelResp
+	65, // 120: server.group.group.GetGroupInfoCache:output_type -> server.group.GetGroupInfoCacheResp
+	67, // 121: server.group.group.GetGroupMemberCache:output_type -> server.group.GetGroupMemberCacheResp
+	69, // 122: server.group.group.GroupCreateCount:output_type -> server.group.GroupCreateCountResp
+	73, // 123: server.group.group.NotificationUserInfoUpdate:output_type -> server.group.notificationUserInfoUpdateResp
+	75, // 124: server.group.group.getIncrementalGroupMember:output_type -> server.group.getIncrementalGroupMemberResp
+	83, // 125: server.group.group.BatchGetIncrementalGroupMember:output_type -> server.group.BatchGetIncrementalGroupMemberResp
+	77, // 126: server.group.group.getIncrementalJoinGroup:output_type -> server.group.getIncrementalJoinGroupResp
+	79, // 127: server.group.group.GetFullGroupMemberUserIDs:output_type -> server.group.GetFullGroupMemberUserIDsResp
+	81, // 128: server.group.group.GetFullJoinGroupIDs:output_type -> server.group.GetFullJoinGroupIDsResp
 	90, // [90:129] is the sub-list for method output_type
 	51, // [51:90] is the sub-list for method input_type
 	51, // [51:51] is the sub-list for extension type_name

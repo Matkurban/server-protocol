@@ -1,5 +1,5 @@
 syntax = "proto3";
-package openim.jssdk;
+package server.jssdk;
 
 import "sdkws/sdkws.proto";
 import "relation/relation.proto";

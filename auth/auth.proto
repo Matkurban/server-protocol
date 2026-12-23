@@ -1,5 +1,5 @@
 syntax = "proto3";
-package openim.auth;
+package server.auth;
 
 option go_package = "github.com/Matkurban/server-protocol/auth";
 

@@ -19,12 +19,12 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	MsgGateway_OnlinePushMsg_FullMethodName                   = "/openim.msggateway.msgGateway/OnlinePushMsg"
-	MsgGateway_GetUsersOnlineStatus_FullMethodName            = "/openim.msggateway.msgGateway/GetUsersOnlineStatus"
-	MsgGateway_OnlineBatchPushOneMsg_FullMethodName           = "/openim.msggateway.msgGateway/OnlineBatchPushOneMsg"
-	MsgGateway_SuperGroupOnlineBatchPushOneMsg_FullMethodName = "/openim.msggateway.msgGateway/SuperGroupOnlineBatchPushOneMsg"
-	MsgGateway_KickUserOffline_FullMethodName                 = "/openim.msggateway.msgGateway/KickUserOffline"
-	MsgGateway_MultiTerminalLoginCheck_FullMethodName         = "/openim.msggateway.msgGateway/MultiTerminalLoginCheck"
+	MsgGateway_OnlinePushMsg_FullMethodName                   = "/server.msggateway.msgGateway/OnlinePushMsg"
+	MsgGateway_GetUsersOnlineStatus_FullMethodName            = "/server.msggateway.msgGateway/GetUsersOnlineStatus"
+	MsgGateway_OnlineBatchPushOneMsg_FullMethodName           = "/server.msggateway.msgGateway/OnlineBatchPushOneMsg"
+	MsgGateway_SuperGroupOnlineBatchPushOneMsg_FullMethodName = "/server.msggateway.msgGateway/SuperGroupOnlineBatchPushOneMsg"
+	MsgGateway_KickUserOffline_FullMethodName                 = "/server.msggateway.msgGateway/KickUserOffline"
+	MsgGateway_MultiTerminalLoginCheck_FullMethodName         = "/server.msggateway.msgGateway/MultiTerminalLoginCheck"
 )
 
 // MsgGatewayClient is the client API for MsgGateway service.
@@ -278,7 +278,7 @@ func _MsgGateway_MultiTerminalLoginCheck_Handler(srv interface{}, ctx context.Co
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var MsgGateway_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "openim.msggateway.msgGateway",
+	ServiceName: "server.msggateway.msgGateway",
 	HandlerType: (*MsgGatewayServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{

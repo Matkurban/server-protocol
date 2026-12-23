@@ -1,5 +1,5 @@
 syntax = "proto3";
-package openim.third;
+package server.third;
 
 import "sdkws/sdkws.proto";
 

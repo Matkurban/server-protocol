@@ -19,20 +19,20 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	Third_PartLimit_FullMethodName               = "/openim.third.third/PartLimit"
-	Third_PartSize_FullMethodName                = "/openim.third.third/PartSize"
-	Third_InitiateMultipartUpload_FullMethodName = "/openim.third.third/InitiateMultipartUpload"
-	Third_AuthSign_FullMethodName                = "/openim.third.third/AuthSign"
-	Third_CompleteMultipartUpload_FullMethodName = "/openim.third.third/CompleteMultipartUpload"
-	Third_AccessURL_FullMethodName               = "/openim.third.third/AccessURL"
-	Third_InitiateFormData_FullMethodName        = "/openim.third.third/InitiateFormData"
-	Third_CompleteFormData_FullMethodName        = "/openim.third.third/CompleteFormData"
-	Third_DeleteOutdatedData_FullMethodName      = "/openim.third.third/DeleteOutdatedData"
-	Third_FcmUpdateToken_FullMethodName          = "/openim.third.third/FcmUpdateToken"
-	Third_SetAppBadge_FullMethodName             = "/openim.third.third/SetAppBadge"
-	Third_UploadLogs_FullMethodName              = "/openim.third.third/UploadLogs"
-	Third_DeleteLogs_FullMethodName              = "/openim.third.third/DeleteLogs"
-	Third_SearchLogs_FullMethodName              = "/openim.third.third/SearchLogs"
+	Third_PartLimit_FullMethodName               = "/server.third.third/PartLimit"
+	Third_PartSize_FullMethodName                = "/server.third.third/PartSize"
+	Third_InitiateMultipartUpload_FullMethodName = "/server.third.third/InitiateMultipartUpload"
+	Third_AuthSign_FullMethodName                = "/server.third.third/AuthSign"
+	Third_CompleteMultipartUpload_FullMethodName = "/server.third.third/CompleteMultipartUpload"
+	Third_AccessURL_FullMethodName               = "/server.third.third/AccessURL"
+	Third_InitiateFormData_FullMethodName        = "/server.third.third/InitiateFormData"
+	Third_CompleteFormData_FullMethodName        = "/server.third.third/CompleteFormData"
+	Third_DeleteOutdatedData_FullMethodName      = "/server.third.third/DeleteOutdatedData"
+	Third_FcmUpdateToken_FullMethodName          = "/server.third.third/FcmUpdateToken"
+	Third_SetAppBadge_FullMethodName             = "/server.third.third/SetAppBadge"
+	Third_UploadLogs_FullMethodName              = "/server.third.third/UploadLogs"
+	Third_DeleteLogs_FullMethodName              = "/server.third.third/DeleteLogs"
+	Third_SearchLogs_FullMethodName              = "/server.third.third/SearchLogs"
 )
 
 // ThirdClient is the client API for Third service.
@@ -552,7 +552,7 @@ func _Third_SearchLogs_Handler(srv interface{}, ctx context.Context, dec func(in
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var Third_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "openim.third.third",
+	ServiceName: "server.third.third",
 	HandlerType: (*ThirdServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{

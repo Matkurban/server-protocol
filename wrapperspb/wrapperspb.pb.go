@@ -457,7 +457,7 @@ var File_wrapperspb_wrapperspb_proto protoreflect.FileDescriptor
 
 const file_wrapperspb_wrapperspb_proto_rawDesc = "" +
 	"\n" +
-	"\x1bwrapperspb/wrapperspb.proto\x12\x0fopenim.protobuf\"#\n" +
+	"\x1bwrapperspb/wrapperspb.proto\x12\x0fserver.protobuf\"#\n" +
 	"\vDoubleValue\x12\x14\n" +
 	"\x05value\x18\x01 \x01(\x01R\x05value\"\"\n" +
 	"\n" +
@@ -495,15 +495,15 @@ func file_wrapperspb_wrapperspb_proto_rawDescGZIP() []byte {
 
 var file_wrapperspb_wrapperspb_proto_msgTypes = make([]protoimpl.MessageInfo, 9)
 var file_wrapperspb_wrapperspb_proto_goTypes = []any{
-	(*DoubleValue)(nil), // 0: openim.protobuf.DoubleValue
-	(*FloatValue)(nil),  // 1: openim.protobuf.FloatValue
-	(*Int64Value)(nil),  // 2: openim.protobuf.Int64Value
-	(*UInt64Value)(nil), // 3: openim.protobuf.UInt64Value
-	(*Int32Value)(nil),  // 4: openim.protobuf.Int32Value
-	(*UInt32Value)(nil), // 5: openim.protobuf.UInt32Value
-	(*BoolValue)(nil),   // 6: openim.protobuf.BoolValue
-	(*StringValue)(nil), // 7: openim.protobuf.StringValue
-	(*BytesValue)(nil),  // 8: openim.protobuf.BytesValue
+	(*DoubleValue)(nil), // 0: server.protobuf.DoubleValue
+	(*FloatValue)(nil),  // 1: server.protobuf.FloatValue
+	(*Int64Value)(nil),  // 2: server.protobuf.Int64Value
+	(*UInt64Value)(nil), // 3: server.protobuf.UInt64Value
+	(*Int32Value)(nil),  // 4: server.protobuf.Int32Value
+	(*UInt32Value)(nil), // 5: server.protobuf.UInt32Value
+	(*BoolValue)(nil),   // 6: server.protobuf.BoolValue
+	(*StringValue)(nil), // 7: server.protobuf.StringValue
+	(*BytesValue)(nil),  // 8: server.protobuf.BytesValue
 }
 var file_wrapperspb_wrapperspb_proto_depIdxs = []int32{
 	0, // [0:0] is the sub-list for method output_type

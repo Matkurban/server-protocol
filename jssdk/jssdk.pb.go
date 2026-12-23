@@ -328,13 +328,13 @@ var File_jssdk_jssdk_proto protoreflect.FileDescriptor
 
 const file_jssdk_jssdk_proto_rawDesc = "" +
 	"\n" +
-	"\x11jssdk/jssdk.proto\x12\fopenim.jssdk\x1a\x11sdkws/sdkws.proto\x1a\x17relation/relation.proto\x1a\x1fconversation/conversation.proto\"\xcf\x02\n" +
+	"\x11jssdk/jssdk.proto\x12\fserver.jssdk\x1a\x11sdkws/sdkws.proto\x1a\x17relation/relation.proto\x1a\x1fconversation/conversation.proto\"\xcf\x02\n" +
 	"\x0fConversationMsg\x12E\n" +
-	"\fconversation\x18\x01 \x01(\v2!.openim.conversation.ConversationR\fconversation\x12/\n" +
-	"\alastMsg\x18\x02 \x01(\v2\x15.openim.sdkws.MsgDataR\alastMsg\x12*\n" +
-	"\x04user\x18\x03 \x01(\v2\x16.openim.sdkws.UserInfoR\x04user\x127\n" +
-	"\x06friend\x18\x04 \x01(\v2\x1f.openim.relation.FriendInfoOnlyR\x06friend\x12-\n" +
-	"\x05group\x18\x05 \x01(\v2\x17.openim.sdkws.GroupInfoR\x05group\x12\x16\n" +
+	"\fconversation\x18\x01 \x01(\v2!.server.conversation.ConversationR\fconversation\x12/\n" +
+	"\alastMsg\x18\x02 \x01(\v2\x15.server.sdkws.MsgDataR\alastMsg\x12*\n" +
+	"\x04user\x18\x03 \x01(\v2\x16.server.sdkws.UserInfoR\x04user\x127\n" +
+	"\x06friend\x18\x04 \x01(\v2\x1f.server.relation.FriendInfoOnlyR\x06friend\x12-\n" +
+	"\x05group\x18\x05 \x01(\v2\x17.server.sdkws.GroupInfoR\x05group\x12\x16\n" +
 	"\x06maxSeq\x18\x06 \x01(\x03R\x06maxSeq\x12\x18\n" +
 	"\areadSeq\x18\a \x01(\x03R\areadSeq\"S\n" +
 	"\x19GetActiveConversationsReq\x12 \n" +
@@ -342,13 +342,13 @@ const file_jssdk_jssdk_proto_rawDesc = "" +
 	"\x05count\x18\x02 \x01(\x03R\x05count\"\x83\x01\n" +
 	"\x1aGetActiveConversationsResp\x12 \n" +
 	"\vunreadCount\x18\x01 \x01(\x03R\vunreadCount\x12C\n" +
-	"\rconversations\x18\x02 \x03(\v2\x1d.openim.jssdk.ConversationMsgR\rconversations\"a\n" +
+	"\rconversations\x18\x02 \x03(\v2\x1d.server.jssdk.ConversationMsgR\rconversations\"a\n" +
 	"\x13GetConversationsReq\x12 \n" +
 	"\vownerUserID\x18\x01 \x01(\tR\vownerUserID\x12(\n" +
 	"\x0fconversationIDs\x18\x02 \x03(\tR\x0fconversationIDs\"}\n" +
 	"\x14GetConversationsResp\x12 \n" +
 	"\vunreadCount\x18\x01 \x01(\x03R\vunreadCount\x12C\n" +
-	"\rconversations\x18\x02 \x03(\v2\x1d.openim.jssdk.ConversationMsgR\rconversationsB,Z*github.com/Matkurban/server-protocol/jssdkb\x06proto3"
+	"\rconversations\x18\x02 \x03(\v2\x1d.server.jssdk.ConversationMsgR\rconversationsB,Z*github.com/Matkurban/server-protocol/jssdkb\x06proto3"
 
 var (
 	file_jssdk_jssdk_proto_rawDescOnce sync.Once
@@ -364,25 +364,25 @@ func file_jssdk_jssdk_proto_rawDescGZIP() []byte {
 
 var file_jssdk_jssdk_proto_msgTypes = make([]protoimpl.MessageInfo, 5)
 var file_jssdk_jssdk_proto_goTypes = []any{
-	(*ConversationMsg)(nil),            // 0: openim.jssdk.ConversationMsg
-	(*GetActiveConversationsReq)(nil),  // 1: openim.jssdk.GetActiveConversationsReq
-	(*GetActiveConversationsResp)(nil), // 2: openim.jssdk.GetActiveConversationsResp
-	(*GetConversationsReq)(nil),        // 3: openim.jssdk.GetConversationsReq
-	(*GetConversationsResp)(nil),       // 4: openim.jssdk.GetConversationsResp
-	(*conversation.Conversation)(nil),  // 5: openim.conversation.Conversation
-	(*sdkws.MsgData)(nil),              // 6: openim.sdkws.MsgData
-	(*sdkws.UserInfo)(nil),             // 7: openim.sdkws.UserInfo
-	(*relation.FriendInfoOnly)(nil),    // 8: openim.relation.FriendInfoOnly
-	(*sdkws.GroupInfo)(nil),            // 9: openim.sdkws.GroupInfo
+	(*ConversationMsg)(nil),            // 0: server.jssdk.ConversationMsg
+	(*GetActiveConversationsReq)(nil),  // 1: server.jssdk.GetActiveConversationsReq
+	(*GetActiveConversationsResp)(nil), // 2: server.jssdk.GetActiveConversationsResp
+	(*GetConversationsReq)(nil),        // 3: server.jssdk.GetConversationsReq
+	(*GetConversationsResp)(nil),       // 4: server.jssdk.GetConversationsResp
+	(*conversation.Conversation)(nil),  // 5: server.conversation.Conversation
+	(*sdkws.MsgData)(nil),              // 6: server.sdkws.MsgData
+	(*sdkws.UserInfo)(nil),             // 7: server.sdkws.UserInfo
+	(*relation.FriendInfoOnly)(nil),    // 8: server.relation.FriendInfoOnly
+	(*sdkws.GroupInfo)(nil),            // 9: server.sdkws.GroupInfo
 }
 var file_jssdk_jssdk_proto_depIdxs = []int32{
-	5, // 0: openim.jssdk.ConversationMsg.conversation:type_name -> openim.conversation.Conversation
-	6, // 1: openim.jssdk.ConversationMsg.lastMsg:type_name -> openim.sdkws.MsgData
-	7, // 2: openim.jssdk.ConversationMsg.user:type_name -> openim.sdkws.UserInfo
-	8, // 3: openim.jssdk.ConversationMsg.friend:type_name -> openim.relation.FriendInfoOnly
-	9, // 4: openim.jssdk.ConversationMsg.group:type_name -> openim.sdkws.GroupInfo
-	0, // 5: openim.jssdk.GetActiveConversationsResp.conversations:type_name -> openim.jssdk.ConversationMsg
-	0, // 6: openim.jssdk.GetConversationsResp.conversations:type_name -> openim.jssdk.ConversationMsg
+	5, // 0: server.jssdk.ConversationMsg.conversation:type_name -> server.conversation.Conversation
+	6, // 1: server.jssdk.ConversationMsg.lastMsg:type_name -> server.sdkws.MsgData
+	7, // 2: server.jssdk.ConversationMsg.user:type_name -> server.sdkws.UserInfo
+	8, // 3: server.jssdk.ConversationMsg.friend:type_name -> server.relation.FriendInfoOnly
+	9, // 4: server.jssdk.ConversationMsg.group:type_name -> server.sdkws.GroupInfo
+	0, // 5: server.jssdk.GetActiveConversationsResp.conversations:type_name -> server.jssdk.ConversationMsg
+	0, // 6: server.jssdk.GetConversationsResp.conversations:type_name -> server.jssdk.ConversationMsg
 	7, // [7:7] is the sub-list for method output_type
 	7, // [7:7] is the sub-list for method input_type
 	7, // [7:7] is the sub-list for extension type_name

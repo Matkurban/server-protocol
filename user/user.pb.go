@@ -4016,10 +4016,10 @@ var File_user_user_proto protoreflect.FileDescriptor
 
 const file_user_user_proto_rawDesc = "" +
 	"\n" +
-	"\x0fuser/user.proto\x12\vopenim.user\x1a\x1fconversation/conversation.proto\x1a\x11sdkws/sdkws.proto\x1a\x1bwrapperspb/wrapperspb.proto\"R\n" +
+	"\x0fuser/user.proto\x12\vserver.user\x1a\x1fconversation/conversation.proto\x1a\x11sdkws/sdkws.proto\x1a\x1bwrapperspb/wrapperspb.proto\"R\n" +
 	"\x0fgetAllUserIDReq\x12?\n" +
 	"\n" +
-	"pagination\x18\x01 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x01 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\"B\n" +
 	"\x10getAllUserIDResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\x05R\x05total\x12\x18\n" +
@@ -4027,26 +4027,26 @@ const file_user_user_proto_rawDesc = "" +
 	"\x0faccountCheckReq\x12\"\n" +
 	"\fcheckUserIDs\x18\x01 \x03(\tR\fcheckUserIDs\"\xae\x01\n" +
 	"\x10accountCheckResp\x12H\n" +
-	"\aresults\x18\x01 \x03(\v2..openim.user.accountCheckResp.singleUserStatusR\aresults\x1aP\n" +
+	"\aresults\x18\x01 \x03(\v2..server.user.accountCheckResp.singleUserStatusR\aresults\x1aP\n" +
 	"\x10singleUserStatus\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12$\n" +
 	"\raccountStatus\x18\x02 \x01(\x05R\raccountStatus\"0\n" +
 	"\x14getDesignateUsersReq\x12\x18\n" +
 	"\auserIDs\x18\x01 \x03(\tR\auserIDs\"M\n" +
 	"\x15getDesignateUsersResp\x124\n" +
-	"\tusersInfo\x18\x01 \x03(\v2\x16.openim.sdkws.UserInfoR\tusersInfo\"G\n" +
+	"\tusersInfo\x18\x01 \x03(\v2\x16.server.sdkws.UserInfoR\tusersInfo\"G\n" +
 	"\x11updateUserInfoReq\x122\n" +
-	"\buserInfo\x18\x01 \x01(\v2\x16.openim.sdkws.UserInfoR\buserInfo\"\x14\n" +
+	"\buserInfo\x18\x01 \x01(\v2\x16.server.sdkws.UserInfoR\buserInfo\"\x14\n" +
 	"\x12updateUserInfoResp\"O\n" +
 	"\x13updateUserInfoExReq\x128\n" +
-	"\buserInfo\x18\x01 \x01(\v2\x1c.openim.sdkws.UserInfoWithExR\buserInfo\"\x16\n" +
+	"\buserInfo\x18\x01 \x01(\v2\x1c.server.sdkws.UserInfoWithExR\buserInfo\"\x16\n" +
 	"\x14updateUserInfoExResp\"`\n" +
 	"\x1asetGlobalRecvMessageOptReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12*\n" +
 	"\x10globalRecvMsgOpt\x18\x03 \x01(\x05R\x10globalRecvMsgOpt\"\x1d\n" +
 	"\x1bsetGlobalRecvMessageOptResp\"\xa9\x01\n" +
 	"\x12setConversationReq\x12E\n" +
-	"\fconversation\x18\x01 \x01(\v2!.openim.conversation.ConversationR\fconversation\x12*\n" +
+	"\fconversation\x18\x01 \x01(\v2!.server.conversation.ConversationR\fconversation\x12*\n" +
 	"\x10notificationType\x18\x02 \x01(\x05R\x10notificationType\x12 \n" +
 	"\voperationID\x18\x03 \x01(\tR\voperationID\"\x15\n" +
 	"\x13setConversationResp\"\xca\x01\n" +
@@ -4064,20 +4064,20 @@ const file_user_user_proto_rawDesc = "" +
 	"\vownerUserID\x18\x02 \x01(\tR\vownerUserID\x12 \n" +
 	"\voperationID\x18\x03 \x01(\tR\voperationID\"\\\n" +
 	"\x13getConversationResp\x12E\n" +
-	"\fconversation\x18\x02 \x01(\v2!.openim.conversation.ConversationR\fconversation\"\x83\x01\n" +
+	"\fconversation\x18\x02 \x01(\v2!.server.conversation.ConversationR\fconversation\"\x83\x01\n" +
 	"\x13getConversationsReq\x12 \n" +
 	"\vownerUserID\x18\x01 \x01(\tR\vownerUserID\x12(\n" +
 	"\x0fconversationIDs\x18\x02 \x03(\tR\x0fconversationIDs\x12 \n" +
 	"\voperationID\x18\x03 \x01(\tR\voperationID\"_\n" +
 	"\x14getConversationsResp\x12G\n" +
-	"\rconversations\x18\x02 \x03(\v2!.openim.conversation.ConversationR\rconversations\"\\\n" +
+	"\rconversations\x18\x02 \x03(\v2!.server.conversation.ConversationR\rconversations\"\\\n" +
 	"\x16getAllConversationsReq\x12 \n" +
 	"\vownerUserID\x18\x01 \x01(\tR\vownerUserID\x12 \n" +
 	"\voperationID\x18\x02 \x01(\tR\voperationID\"b\n" +
 	"\x17getAllConversationsResp\x12G\n" +
-	"\rconversations\x18\x02 \x03(\v2!.openim.conversation.ConversationR\rconversations\"\xd3\x01\n" +
+	"\rconversations\x18\x02 \x03(\v2!.server.conversation.ConversationR\rconversations\"\xd3\x01\n" +
 	"\x18batchSetConversationsReq\x12G\n" +
-	"\rconversations\x18\x01 \x03(\v2!.openim.conversation.ConversationR\rconversations\x12 \n" +
+	"\rconversations\x18\x01 \x03(\v2!.server.conversation.ConversationR\rconversations\x12 \n" +
 	"\vOwnerUserID\x18\x02 \x01(\tR\vOwnerUserID\x12*\n" +
 	"\x10notificationType\x18\x03 \x01(\x05R\x10notificationType\x12 \n" +
 	"\vOperationID\x18\x04 \x01(\tR\vOperationID\"M\n" +
@@ -4086,15 +4086,15 @@ const file_user_user_proto_rawDesc = "" +
 	"\x06Failed\x18\x03 \x03(\tR\x06Failed\"\x8c\x01\n" +
 	"\x15getPaginationUsersReq\x12?\n" +
 	"\n" +
-	"pagination\x18\x02 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x02 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\x12\x16\n" +
 	"\x06userID\x18\x03 \x01(\tR\x06userID\x12\x1a\n" +
 	"\bnickName\x18\x04 \x01(\tR\bnickName\"\\\n" +
 	"\x16getPaginationUsersResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\x05R\x05total\x12,\n" +
-	"\x05users\x18\x02 \x03(\v2\x16.openim.sdkws.UserInfoR\x05users\"?\n" +
+	"\x05users\x18\x02 \x03(\v2\x16.server.sdkws.UserInfoR\x05users\"?\n" +
 	"\x0fuserRegisterReq\x12,\n" +
-	"\x05users\x18\x01 \x03(\v2\x16.openim.sdkws.UserInfoR\x05users\"\x12\n" +
+	"\x05users\x18\x01 \x03(\v2\x16.server.sdkws.UserInfoR\x05users\"\x12\n" +
 	"\x10userRegisterResp\"4\n" +
 	"\x1agetGlobalRecvMessageOptReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\"I\n" +
@@ -4106,7 +4106,7 @@ const file_user_user_proto_rawDesc = "" +
 	"\x15userRegisterCountResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\x03R\x05total\x12\x16\n" +
 	"\x06before\x18\x02 \x01(\x03R\x06before\x12C\n" +
-	"\x05count\x18\x03 \x03(\v2-.openim.user.userRegisterCountResp.CountEntryR\x05count\x1a8\n" +
+	"\x05count\x18\x03 \x03(\v2-.server.user.userRegisterCountResp.CountEntryR\x05count\x1a8\n" +
 	"\n" +
 	"CountEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
@@ -4117,13 +4117,13 @@ const file_user_user_proto_rawDesc = "" +
 	"\x05genre\x18\x03 \x01(\x05R\x05genre\"]\n" +
 	" subscribeOrCancelUsersStatusResp\x129\n" +
 	"\n" +
-	"statusList\x18\x01 \x03(\v2\x19.openim.user.onlineStatusR\n" +
+	"statusList\x18\x01 \x03(\v2\x19.server.user.onlineStatusR\n" +
 	"statusList\"4\n" +
 	"\x1agetSubscribeUsersStatusReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\"X\n" +
 	"\x1bgetSubscribeUsersStatusResp\x129\n" +
 	"\n" +
-	"statusList\x18\x01 \x03(\v2\x19.openim.user.onlineStatusR\n" +
+	"statusList\x18\x01 \x03(\v2\x19.server.user.onlineStatusR\n" +
 	"statusList\"`\n" +
 	"\fonlineStatus\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x16\n" +
@@ -4134,7 +4134,7 @@ const file_user_user_proto_rawDesc = "" +
 	"\auserIDs\x18\x02 \x03(\tR\auserIDs\"N\n" +
 	"\x11getUserStatusResp\x129\n" +
 	"\n" +
-	"statusList\x18\x01 \x03(\v2\x19.openim.user.onlineStatusR\n" +
+	"statusList\x18\x01 \x03(\v2\x19.server.user.onlineStatusR\n" +
 	"statusList\"\x9e\x01\n" +
 	"\x10setUserStatusReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x16\n" +
@@ -4151,14 +4151,14 @@ const file_user_user_proto_rawDesc = "" +
 	"\x06online\x18\x03 \x03(\x05R\x06online\x12\x18\n" +
 	"\aoffline\x18\x04 \x03(\x05R\aoffline\"O\n" +
 	"\x16setUserOnlineStatusReq\x125\n" +
-	"\x06status\x18\x01 \x03(\v2\x1d.openim.user.userOnlineStatusR\x06status\"\x19\n" +
+	"\x06status\x18\x01 \x03(\v2\x1d.server.user.userOnlineStatusR\x06status\"\x19\n" +
 	"\x17setUserOnlineStatusResp\"\xbc\x01\n" +
 	"\x18processUserCommandAddReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x12\n" +
 	"\x04type\x18\x02 \x01(\x05R\x04type\x12\x12\n" +
 	"\x04uuid\x18\x03 \x01(\tR\x04uuid\x122\n" +
-	"\x05value\x18\x04 \x01(\v2\x1c.openim.protobuf.StringValueR\x05value\x12,\n" +
-	"\x02ex\x18\x05 \x01(\v2\x1c.openim.protobuf.StringValueR\x02ex\"\x1b\n" +
+	"\x05value\x18\x04 \x01(\v2\x1c.server.protobuf.StringValueR\x05value\x12,\n" +
+	"\x02ex\x18\x05 \x01(\v2\x1c.server.protobuf.StringValueR\x02ex\"\x1b\n" +
 	"\x19processUserCommandAddResp\"]\n" +
 	"\x1bprocessUserCommandDeleteReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x12\n" +
@@ -4169,8 +4169,8 @@ const file_user_user_proto_rawDesc = "" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x12\n" +
 	"\x04type\x18\x02 \x01(\x05R\x04type\x12\x12\n" +
 	"\x04uuid\x18\x03 \x01(\tR\x04uuid\x122\n" +
-	"\x05value\x18\x04 \x01(\v2\x1c.openim.protobuf.StringValueR\x05value\x12,\n" +
-	"\x02ex\x18\x05 \x01(\v2\x1c.openim.protobuf.StringValueR\x02ex\"\x1e\n" +
+	"\x05value\x18\x04 \x01(\v2\x1c.server.protobuf.StringValueR\x05value\x12,\n" +
+	"\x02ex\x18\x05 \x01(\v2\x1c.server.protobuf.StringValueR\x02ex\"\x1e\n" +
 	"\x1cprocessUserCommandUpdateResp\"F\n" +
 	"\x18processUserCommandGetReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x12\n" +
@@ -4184,7 +4184,7 @@ const file_user_user_proto_rawDesc = "" +
 	"\x05value\x18\x04 \x01(\tR\x05value\x12\x0e\n" +
 	"\x02ex\x18\x05 \x01(\tR\x02ex\"[\n" +
 	"\x19processUserCommandGetResp\x12>\n" +
-	"\vCommandResp\x18\x01 \x03(\v2\x1c.openim.user.CommandInfoRespR\vCommandResp\"5\n" +
+	"\vCommandResp\x18\x01 \x03(\v2\x1c.server.user.CommandInfoRespR\vCommandResp\"5\n" +
 	"\x1bprocessUserCommandGetAllReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\"\x82\x01\n" +
 	"\x12AllCommandInfoResp\x12\x12\n" +
@@ -4196,7 +4196,7 @@ const file_user_user_proto_rawDesc = "" +
 	"\x05value\x18\x04 \x01(\tR\x05value\x12\x0e\n" +
 	"\x02ex\x18\x05 \x01(\tR\x02ex\"a\n" +
 	"\x1cprocessUserCommandGetAllResp\x12A\n" +
-	"\vCommandResp\x18\x01 \x03(\v2\x1f.openim.user.AllCommandInfoRespR\vCommandResp\"\x91\x01\n" +
+	"\vCommandResp\x18\x01 \x03(\v2\x1f.server.user.AllCommandInfoRespR\vCommandResp\"\x91\x01\n" +
 	"\x19addNotificationAccountReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x1a\n" +
 	"\bnickName\x18\x02 \x01(\tR\bnickName\x12\x18\n" +
@@ -4216,7 +4216,7 @@ const file_user_user_proto_rawDesc = "" +
 	"\akeyword\x18\x01 \x01(\tR\akeyword\x12-\n" +
 	"\x0fappManagerLevel\x18\x02 \x01(\x05H\x00R\x0fappManagerLevel\x88\x01\x01\x12?\n" +
 	"\n" +
-	"pagination\x18\x03 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x03 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"paginationB\x12\n" +
 	"\x10_appManagerLevel\"\x8f\x01\n" +
 	"\x17notificationAccountInfo\x12\x16\n" +
@@ -4226,26 +4226,26 @@ const file_user_user_proto_rawDesc = "" +
 	"\x0eappMangerLevel\x18\x04 \x01(\x05R\x0eappMangerLevel\"\x8f\x01\n" +
 	"\x1dsearchNotificationAccountResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\x03R\x05total\x12X\n" +
-	"\x14notificationAccounts\x18\x02 \x03(\v2$.openim.user.notificationAccountInfoR\x14notificationAccounts\"3\n" +
+	"\x14notificationAccounts\x18\x02 \x03(\v2$.server.user.notificationAccountInfoR\x14notificationAccounts\"3\n" +
 	"\x19getNotificationAccountReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\"\\\n" +
 	"\x1agetNotificationAccountResp\x12>\n" +
-	"\aaccount\x18\x01 \x01(\v2$.openim.user.notificationAccountInfoR\aaccount\"\xaa\x01\n" +
+	"\aaccount\x18\x01 \x01(\v2$.server.user.notificationAccountInfoR\aaccount\"\xaa\x01\n" +
 	"\fsortQueryReq\x12\x10\n" +
 	"\x03asc\x18\x01 \x01(\bR\x03asc\x12I\n" +
 	"\n" +
-	"userIDName\x18\x02 \x03(\v2).openim.user.sortQueryReq.UserIDNameEntryR\n" +
+	"userIDName\x18\x02 \x03(\v2).server.user.sortQueryReq.UserIDNameEntryR\n" +
 	"userIDName\x1a=\n" +
 	"\x0fUserIDNameEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
 	"\x05value\x18\x02 \x01(\tR\x05value:\x028\x01\"=\n" +
 	"\rsortQueryResp\x12,\n" +
-	"\x05users\x18\x02 \x03(\v2\x16.openim.sdkws.UserInfoR\x05users\".\n" +
+	"\x05users\x18\x02 \x03(\v2\x16.server.sdkws.UserInfoR\x05users\".\n" +
 	"\x14getAllOnlineUsersReq\x12\x16\n" +
 	"\x06cursor\x18\x01 \x01(\x04R\x06cursor\"r\n" +
 	"\x15getAllOnlineUsersResp\x129\n" +
 	"\n" +
-	"StatusList\x18\x01 \x03(\v2\x19.openim.user.onlineStatusR\n" +
+	"StatusList\x18\x01 \x03(\v2\x19.server.user.onlineStatusR\n" +
 	"StatusList\x12\x1e\n" +
 	"\n" +
 	"nextCursor\x18\x02 \x01(\x04R\n" +
@@ -4253,13 +4253,13 @@ const file_user_user_proto_rawDesc = "" +
 	"\x16getUserClientConfigReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\"\xa2\x01\n" +
 	"\x17getUserClientConfigResp\x12K\n" +
-	"\aconfigs\x18\x02 \x03(\v21.openim.user.getUserClientConfigResp.ConfigsEntryR\aconfigs\x1a:\n" +
+	"\aconfigs\x18\x02 \x03(\v21.server.user.getUserClientConfigResp.ConfigsEntryR\aconfigs\x1a:\n" +
 	"\fConfigsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
 	"\x05value\x18\x02 \x01(\tR\x05value:\x028\x01\"\xb8\x01\n" +
 	"\x16setUserClientConfigReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12J\n" +
-	"\aconfigs\x18\x02 \x03(\v20.openim.user.setUserClientConfigReq.ConfigsEntryR\aconfigs\x1a:\n" +
+	"\aconfigs\x18\x02 \x03(\v20.server.user.setUserClientConfigReq.ConfigsEntryR\aconfigs\x1a:\n" +
 	"\fConfigsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
 	"\x05value\x18\x02 \x01(\tR\x05value:\x028\x01\"\x19\n" +
@@ -4272,46 +4272,46 @@ const file_user_user_proto_rawDesc = "" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x10\n" +
 	"\x03key\x18\x02 \x01(\tR\x03key\x12?\n" +
 	"\n" +
-	"pagination\x18\x03 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x03 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\"e\n" +
 	"\x18pageUserClientConfigResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\x03R\x05total\x123\n" +
-	"\aconfigs\x18\x02 \x03(\v2\x19.openim.user.clientConfigR\aconfigs\"N\n" +
+	"\aconfigs\x18\x02 \x03(\v2\x19.server.user.clientConfigR\aconfigs\"N\n" +
 	"\fclientConfig\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x16\n" +
 	"\x06userID\x18\x02 \x01(\tR\x06userID\x12\x14\n" +
 	"\x05value\x18\x03 \x01(\tR\x05value2\x91\x17\n" +
 	"\x04user\x12Z\n" +
-	"\x11getDesignateUsers\x12!.openim.user.getDesignateUsersReq\x1a\".openim.user.getDesignateUsersResp\x12Q\n" +
-	"\x0eupdateUserInfo\x12\x1e.openim.user.updateUserInfoReq\x1a\x1f.openim.user.updateUserInfoResp\x12W\n" +
-	"\x10updateUserInfoEx\x12 .openim.user.updateUserInfoExReq\x1a!.openim.user.updateUserInfoExResp\x12l\n" +
-	"\x17setGlobalRecvMessageOpt\x12'.openim.user.setGlobalRecvMessageOptReq\x1a(.openim.user.setGlobalRecvMessageOptResp\x12l\n" +
-	"\x17getGlobalRecvMessageOpt\x12'.openim.user.getGlobalRecvMessageOptReq\x1a(.openim.user.getGlobalRecvMessageOptResp\x12K\n" +
-	"\faccountCheck\x12\x1c.openim.user.accountCheckReq\x1a\x1d.openim.user.accountCheckResp\x12]\n" +
-	"\x12getPaginationUsers\x12\".openim.user.getPaginationUsersReq\x1a#.openim.user.getPaginationUsersResp\x12K\n" +
-	"\fuserRegister\x12\x1c.openim.user.userRegisterReq\x1a\x1d.openim.user.userRegisterResp\x12K\n" +
-	"\fgetAllUserID\x12\x1c.openim.user.getAllUserIDReq\x1a\x1d.openim.user.getAllUserIDResp\x12Z\n" +
-	"\x11userRegisterCount\x12!.openim.user.userRegisterCountReq\x1a\".openim.user.userRegisterCountResp\x12{\n" +
-	"\x1csubscribeOrCancelUsersStatus\x12,.openim.user.subscribeOrCancelUsersStatusReq\x1a-.openim.user.subscribeOrCancelUsersStatusResp\x12l\n" +
-	"\x17getSubscribeUsersStatus\x12'.openim.user.getSubscribeUsersStatusReq\x1a(.openim.user.getSubscribeUsersStatusResp\x12N\n" +
-	"\rgetUserStatus\x12\x1d.openim.user.getUserStatusReq\x1a\x1e.openim.user.getUserStatusResp\x12N\n" +
-	"\rsetUserStatus\x12\x1d.openim.user.setUserStatusReq\x1a\x1e.openim.user.setUserStatusResp\x12f\n" +
-	"\x15processUserCommandAdd\x12%.openim.user.processUserCommandAddReq\x1a&.openim.user.processUserCommandAddResp\x12o\n" +
-	"\x18processUserCommandUpdate\x12(.openim.user.processUserCommandUpdateReq\x1a).openim.user.processUserCommandUpdateResp\x12o\n" +
-	"\x18processUserCommandDelete\x12(.openim.user.processUserCommandDeleteReq\x1a).openim.user.processUserCommandDeleteResp\x12f\n" +
-	"\x15processUserCommandGet\x12%.openim.user.processUserCommandGetReq\x1a&.openim.user.processUserCommandGetResp\x12o\n" +
-	"\x18processUserCommandGetAll\x12(.openim.user.processUserCommandGetAllReq\x1a).openim.user.processUserCommandGetAllResp\x12i\n" +
-	"\x16addNotificationAccount\x12&.openim.user.addNotificationAccountReq\x1a'.openim.user.addNotificationAccountResp\x12~\n" +
-	"\x1dupdateNotificationAccountInfo\x12-.openim.user.updateNotificationAccountInfoReq\x1a..openim.user.updateNotificationAccountInfoResp\x12r\n" +
-	"\x19searchNotificationAccount\x12).openim.user.searchNotificationAccountReq\x1a*.openim.user.searchNotificationAccountResp\x12i\n" +
-	"\x16getNotificationAccount\x12&.openim.user.getNotificationAccountReq\x1a'.openim.user.getNotificationAccountResp\x12B\n" +
-	"\tsortQuery\x12\x19.openim.user.sortQueryReq\x1a\x1a.openim.user.sortQueryResp\x12`\n" +
-	"\x13setUserOnlineStatus\x12#.openim.user.setUserOnlineStatusReq\x1a$.openim.user.setUserOnlineStatusResp\x12Z\n" +
-	"\x11getAllOnlineUsers\x12!.openim.user.getAllOnlineUsersReq\x1a\".openim.user.getAllOnlineUsersResp\x12`\n" +
-	"\x13getUserClientConfig\x12#.openim.user.getUserClientConfigReq\x1a$.openim.user.getUserClientConfigResp\x12`\n" +
-	"\x13setUserClientConfig\x12#.openim.user.setUserClientConfigReq\x1a$.openim.user.setUserClientConfigResp\x12`\n" +
-	"\x13delUserClientConfig\x12#.openim.user.delUserClientConfigReq\x1a$.openim.user.delUserClientConfigResp\x12c\n" +
-	"\x14pageUserClientConfig\x12$.openim.user.pageUserClientConfigReq\x1a%.openim.user.pageUserClientConfigRespB+Z)github.com/Matkurban/server-protocol/userb\x06proto3"
+	"\x11getDesignateUsers\x12!.server.user.getDesignateUsersReq\x1a\".server.user.getDesignateUsersResp\x12Q\n" +
+	"\x0eupdateUserInfo\x12\x1e.server.user.updateUserInfoReq\x1a\x1f.server.user.updateUserInfoResp\x12W\n" +
+	"\x10updateUserInfoEx\x12 .server.user.updateUserInfoExReq\x1a!.server.user.updateUserInfoExResp\x12l\n" +
+	"\x17setGlobalRecvMessageOpt\x12'.server.user.setGlobalRecvMessageOptReq\x1a(.server.user.setGlobalRecvMessageOptResp\x12l\n" +
+	"\x17getGlobalRecvMessageOpt\x12'.server.user.getGlobalRecvMessageOptReq\x1a(.server.user.getGlobalRecvMessageOptResp\x12K\n" +
+	"\faccountCheck\x12\x1c.server.user.accountCheckReq\x1a\x1d.server.user.accountCheckResp\x12]\n" +
+	"\x12getPaginationUsers\x12\".server.user.getPaginationUsersReq\x1a#.server.user.getPaginationUsersResp\x12K\n" +
+	"\fuserRegister\x12\x1c.server.user.userRegisterReq\x1a\x1d.server.user.userRegisterResp\x12K\n" +
+	"\fgetAllUserID\x12\x1c.server.user.getAllUserIDReq\x1a\x1d.server.user.getAllUserIDResp\x12Z\n" +
+	"\x11userRegisterCount\x12!.server.user.userRegisterCountReq\x1a\".server.user.userRegisterCountResp\x12{\n" +
+	"\x1csubscribeOrCancelUsersStatus\x12,.server.user.subscribeOrCancelUsersStatusReq\x1a-.server.user.subscribeOrCancelUsersStatusResp\x12l\n" +
+	"\x17getSubscribeUsersStatus\x12'.server.user.getSubscribeUsersStatusReq\x1a(.server.user.getSubscribeUsersStatusResp\x12N\n" +
+	"\rgetUserStatus\x12\x1d.server.user.getUserStatusReq\x1a\x1e.server.user.getUserStatusResp\x12N\n" +
+	"\rsetUserStatus\x12\x1d.server.user.setUserStatusReq\x1a\x1e.server.user.setUserStatusResp\x12f\n" +
+	"\x15processUserCommandAdd\x12%.server.user.processUserCommandAddReq\x1a&.server.user.processUserCommandAddResp\x12o\n" +
+	"\x18processUserCommandUpdate\x12(.server.user.processUserCommandUpdateReq\x1a).server.user.processUserCommandUpdateResp\x12o\n" +
+	"\x18processUserCommandDelete\x12(.server.user.processUserCommandDeleteReq\x1a).server.user.processUserCommandDeleteResp\x12f\n" +
+	"\x15processUserCommandGet\x12%.server.user.processUserCommandGetReq\x1a&.server.user.processUserCommandGetResp\x12o\n" +
+	"\x18processUserCommandGetAll\x12(.server.user.processUserCommandGetAllReq\x1a).server.user.processUserCommandGetAllResp\x12i\n" +
+	"\x16addNotificationAccount\x12&.server.user.addNotificationAccountReq\x1a'.server.user.addNotificationAccountResp\x12~\n" +
+	"\x1dupdateNotificationAccountInfo\x12-.server.user.updateNotificationAccountInfoReq\x1a..server.user.updateNotificationAccountInfoResp\x12r\n" +
+	"\x19searchNotificationAccount\x12).server.user.searchNotificationAccountReq\x1a*.server.user.searchNotificationAccountResp\x12i\n" +
+	"\x16getNotificationAccount\x12&.server.user.getNotificationAccountReq\x1a'.server.user.getNotificationAccountResp\x12B\n" +
+	"\tsortQuery\x12\x19.server.user.sortQueryReq\x1a\x1a.server.user.sortQueryResp\x12`\n" +
+	"\x13setUserOnlineStatus\x12#.server.user.setUserOnlineStatusReq\x1a$.server.user.setUserOnlineStatusResp\x12Z\n" +
+	"\x11getAllOnlineUsers\x12!.server.user.getAllOnlineUsersReq\x1a\".server.user.getAllOnlineUsersResp\x12`\n" +
+	"\x13getUserClientConfig\x12#.server.user.getUserClientConfigReq\x1a$.server.user.getUserClientConfigResp\x12`\n" +
+	"\x13setUserClientConfig\x12#.server.user.setUserClientConfigReq\x1a$.server.user.setUserClientConfigResp\x12`\n" +
+	"\x13delUserClientConfig\x12#.server.user.delUserClientConfigReq\x1a$.server.user.delUserClientConfigResp\x12c\n" +
+	"\x14pageUserClientConfig\x12$.server.user.pageUserClientConfigReq\x1a%.server.user.pageUserClientConfigRespB+Z)github.com/Matkurban/server-protocol/userb\x06proto3"
 
 var (
 	file_user_user_proto_rawDescOnce sync.Once
@@ -4327,190 +4327,190 @@ func file_user_user_proto_rawDescGZIP() []byte {
 
 var file_user_user_proto_msgTypes = make([]protoimpl.MessageInfo, 83)
 var file_user_user_proto_goTypes = []any{
-	(*GetAllUserIDReq)(nil),                   // 0: openim.user.getAllUserIDReq
-	(*GetAllUserIDResp)(nil),                  // 1: openim.user.getAllUserIDResp
-	(*AccountCheckReq)(nil),                   // 2: openim.user.accountCheckReq
-	(*AccountCheckResp)(nil),                  // 3: openim.user.accountCheckResp
-	(*GetDesignateUsersReq)(nil),              // 4: openim.user.getDesignateUsersReq
-	(*GetDesignateUsersResp)(nil),             // 5: openim.user.getDesignateUsersResp
-	(*UpdateUserInfoReq)(nil),                 // 6: openim.user.updateUserInfoReq
-	(*UpdateUserInfoResp)(nil),                // 7: openim.user.updateUserInfoResp
-	(*UpdateUserInfoExReq)(nil),               // 8: openim.user.updateUserInfoExReq
-	(*UpdateUserInfoExResp)(nil),              // 9: openim.user.updateUserInfoExResp
-	(*SetGlobalRecvMessageOptReq)(nil),        // 10: openim.user.setGlobalRecvMessageOptReq
-	(*SetGlobalRecvMessageOptResp)(nil),       // 11: openim.user.setGlobalRecvMessageOptResp
-	(*SetConversationReq)(nil),                // 12: openim.user.setConversationReq
-	(*SetConversationResp)(nil),               // 13: openim.user.setConversationResp
-	(*SetRecvMsgOptReq)(nil),                  // 14: openim.user.setRecvMsgOptReq
-	(*SetRecvMsgOptResp)(nil),                 // 15: openim.user.setRecvMsgOptResp
-	(*GetConversationReq)(nil),                // 16: openim.user.getConversationReq
-	(*GetConversationResp)(nil),               // 17: openim.user.getConversationResp
-	(*GetConversationsReq)(nil),               // 18: openim.user.getConversationsReq
-	(*GetConversationsResp)(nil),              // 19: openim.user.getConversationsResp
-	(*GetAllConversationsReq)(nil),            // 20: openim.user.getAllConversationsReq
-	(*GetAllConversationsResp)(nil),           // 21: openim.user.getAllConversationsResp
-	(*BatchSetConversationsReq)(nil),          // 22: openim.user.batchSetConversationsReq
-	(*BatchSetConversationsResp)(nil),         // 23: openim.user.batchSetConversationsResp
-	(*GetPaginationUsersReq)(nil),             // 24: openim.user.getPaginationUsersReq
-	(*GetPaginationUsersResp)(nil),            // 25: openim.user.getPaginationUsersResp
-	(*UserRegisterReq)(nil),                   // 26: openim.user.userRegisterReq
-	(*UserRegisterResp)(nil),                  // 27: openim.user.userRegisterResp
-	(*GetGlobalRecvMessageOptReq)(nil),        // 28: openim.user.getGlobalRecvMessageOptReq
-	(*GetGlobalRecvMessageOptResp)(nil),       // 29: openim.user.getGlobalRecvMessageOptResp
-	(*UserRegisterCountReq)(nil),              // 30: openim.user.userRegisterCountReq
-	(*UserRegisterCountResp)(nil),             // 31: openim.user.userRegisterCountResp
-	(*SubscribeOrCancelUsersStatusReq)(nil),   // 32: openim.user.subscribeOrCancelUsersStatusReq
-	(*SubscribeOrCancelUsersStatusResp)(nil),  // 33: openim.user.subscribeOrCancelUsersStatusResp
-	(*GetSubscribeUsersStatusReq)(nil),        // 34: openim.user.getSubscribeUsersStatusReq
-	(*GetSubscribeUsersStatusResp)(nil),       // 35: openim.user.getSubscribeUsersStatusResp
-	(*OnlineStatus)(nil),                      // 36: openim.user.onlineStatus
-	(*GetUserStatusReq)(nil),                  // 37: openim.user.getUserStatusReq
-	(*GetUserStatusResp)(nil),                 // 38: openim.user.getUserStatusResp
-	(*SetUserStatusReq)(nil),                  // 39: openim.user.setUserStatusReq
-	(*SetUserStatusResp)(nil),                 // 40: openim.user.setUserStatusResp
-	(*UserOnlineStatus)(nil),                  // 41: openim.user.userOnlineStatus
-	(*SetUserOnlineStatusReq)(nil),            // 42: openim.user.setUserOnlineStatusReq
-	(*SetUserOnlineStatusResp)(nil),           // 43: openim.user.setUserOnlineStatusResp
-	(*ProcessUserCommandAddReq)(nil),          // 44: openim.user.processUserCommandAddReq
-	(*ProcessUserCommandAddResp)(nil),         // 45: openim.user.processUserCommandAddResp
-	(*ProcessUserCommandDeleteReq)(nil),       // 46: openim.user.processUserCommandDeleteReq
-	(*ProcessUserCommandDeleteResp)(nil),      // 47: openim.user.processUserCommandDeleteResp
-	(*ProcessUserCommandUpdateReq)(nil),       // 48: openim.user.processUserCommandUpdateReq
-	(*ProcessUserCommandUpdateResp)(nil),      // 49: openim.user.processUserCommandUpdateResp
-	(*ProcessUserCommandGetReq)(nil),          // 50: openim.user.processUserCommandGetReq
-	(*CommandInfoResp)(nil),                   // 51: openim.user.CommandInfoResp
-	(*ProcessUserCommandGetResp)(nil),         // 52: openim.user.processUserCommandGetResp
-	(*ProcessUserCommandGetAllReq)(nil),       // 53: openim.user.processUserCommandGetAllReq
-	(*AllCommandInfoResp)(nil),                // 54: openim.user.AllCommandInfoResp
-	(*ProcessUserCommandGetAllResp)(nil),      // 55: openim.user.processUserCommandGetAllResp
-	(*AddNotificationAccountReq)(nil),         // 56: openim.user.addNotificationAccountReq
-	(*AddNotificationAccountResp)(nil),        // 57: openim.user.addNotificationAccountResp
-	(*UpdateNotificationAccountInfoReq)(nil),  // 58: openim.user.updateNotificationAccountInfoReq
-	(*UpdateNotificationAccountInfoResp)(nil), // 59: openim.user.updateNotificationAccountInfoResp
-	(*SearchNotificationAccountReq)(nil),      // 60: openim.user.searchNotificationAccountReq
-	(*NotificationAccountInfo)(nil),           // 61: openim.user.notificationAccountInfo
-	(*SearchNotificationAccountResp)(nil),     // 62: openim.user.searchNotificationAccountResp
-	(*GetNotificationAccountReq)(nil),         // 63: openim.user.getNotificationAccountReq
-	(*GetNotificationAccountResp)(nil),        // 64: openim.user.getNotificationAccountResp
-	(*SortQueryReq)(nil),                      // 65: openim.user.sortQueryReq
-	(*SortQueryResp)(nil),                     // 66: openim.user.sortQueryResp
-	(*GetAllOnlineUsersReq)(nil),              // 67: openim.user.getAllOnlineUsersReq
-	(*GetAllOnlineUsersResp)(nil),             // 68: openim.user.getAllOnlineUsersResp
-	(*GetUserClientConfigReq)(nil),            // 69: openim.user.getUserClientConfigReq
-	(*GetUserClientConfigResp)(nil),           // 70: openim.user.getUserClientConfigResp
-	(*SetUserClientConfigReq)(nil),            // 71: openim.user.setUserClientConfigReq
-	(*SetUserClientConfigResp)(nil),           // 72: openim.user.setUserClientConfigResp
-	(*DelUserClientConfigReq)(nil),            // 73: openim.user.delUserClientConfigReq
-	(*DelUserClientConfigResp)(nil),           // 74: openim.user.delUserClientConfigResp
-	(*PageUserClientConfigReq)(nil),           // 75: openim.user.pageUserClientConfigReq
-	(*PageUserClientConfigResp)(nil),          // 76: openim.user.pageUserClientConfigResp
-	(*ClientConfig)(nil),                      // 77: openim.user.clientConfig
-	(*AccountCheckRespSingleUserStatus)(nil),  // 78: openim.user.accountCheckResp.singleUserStatus
-	nil,                                       // 79: openim.user.userRegisterCountResp.CountEntry
-	nil,                                       // 80: openim.user.sortQueryReq.UserIDNameEntry
-	nil,                                       // 81: openim.user.getUserClientConfigResp.ConfigsEntry
-	nil,                                       // 82: openim.user.setUserClientConfigReq.ConfigsEntry
-	(*sdkws.RequestPagination)(nil),           // 83: openim.sdkws.RequestPagination
-	(*sdkws.UserInfo)(nil),                    // 84: openim.sdkws.UserInfo
-	(*sdkws.UserInfoWithEx)(nil),              // 85: openim.sdkws.UserInfoWithEx
-	(*conversation.Conversation)(nil),         // 86: openim.conversation.Conversation
-	(*wrapperspb.StringValue)(nil),            // 87: openim.protobuf.StringValue
+	(*GetAllUserIDReq)(nil),                   // 0: server.user.getAllUserIDReq
+	(*GetAllUserIDResp)(nil),                  // 1: server.user.getAllUserIDResp
+	(*AccountCheckReq)(nil),                   // 2: server.user.accountCheckReq
+	(*AccountCheckResp)(nil),                  // 3: server.user.accountCheckResp
+	(*GetDesignateUsersReq)(nil),              // 4: server.user.getDesignateUsersReq
+	(*GetDesignateUsersResp)(nil),             // 5: server.user.getDesignateUsersResp
+	(*UpdateUserInfoReq)(nil),                 // 6: server.user.updateUserInfoReq
+	(*UpdateUserInfoResp)(nil),                // 7: server.user.updateUserInfoResp
+	(*UpdateUserInfoExReq)(nil),               // 8: server.user.updateUserInfoExReq
+	(*UpdateUserInfoExResp)(nil),              // 9: server.user.updateUserInfoExResp
+	(*SetGlobalRecvMessageOptReq)(nil),        // 10: server.user.setGlobalRecvMessageOptReq
+	(*SetGlobalRecvMessageOptResp)(nil),       // 11: server.user.setGlobalRecvMessageOptResp
+	(*SetConversationReq)(nil),                // 12: server.user.setConversationReq
+	(*SetConversationResp)(nil),               // 13: server.user.setConversationResp
+	(*SetRecvMsgOptReq)(nil),                  // 14: server.user.setRecvMsgOptReq
+	(*SetRecvMsgOptResp)(nil),                 // 15: server.user.setRecvMsgOptResp
+	(*GetConversationReq)(nil),                // 16: server.user.getConversationReq
+	(*GetConversationResp)(nil),               // 17: server.user.getConversationResp
+	(*GetConversationsReq)(nil),               // 18: server.user.getConversationsReq
+	(*GetConversationsResp)(nil),              // 19: server.user.getConversationsResp
+	(*GetAllConversationsReq)(nil),            // 20: server.user.getAllConversationsReq
+	(*GetAllConversationsResp)(nil),           // 21: server.user.getAllConversationsResp
+	(*BatchSetConversationsReq)(nil),          // 22: server.user.batchSetConversationsReq
+	(*BatchSetConversationsResp)(nil),         // 23: server.user.batchSetConversationsResp
+	(*GetPaginationUsersReq)(nil),             // 24: server.user.getPaginationUsersReq
+	(*GetPaginationUsersResp)(nil),            // 25: server.user.getPaginationUsersResp
+	(*UserRegisterReq)(nil),                   // 26: server.user.userRegisterReq
+	(*UserRegisterResp)(nil),                  // 27: server.user.userRegisterResp
+	(*GetGlobalRecvMessageOptReq)(nil),        // 28: server.user.getGlobalRecvMessageOptReq
+	(*GetGlobalRecvMessageOptResp)(nil),       // 29: server.user.getGlobalRecvMessageOptResp
+	(*UserRegisterCountReq)(nil),              // 30: server.user.userRegisterCountReq
+	(*UserRegisterCountResp)(nil),             // 31: server.user.userRegisterCountResp
+	(*SubscribeOrCancelUsersStatusReq)(nil),   // 32: server.user.subscribeOrCancelUsersStatusReq
+	(*SubscribeOrCancelUsersStatusResp)(nil),  // 33: server.user.subscribeOrCancelUsersStatusResp
+	(*GetSubscribeUsersStatusReq)(nil),        // 34: server.user.getSubscribeUsersStatusReq
+	(*GetSubscribeUsersStatusResp)(nil),       // 35: server.user.getSubscribeUsersStatusResp
+	(*OnlineStatus)(nil),                      // 36: server.user.onlineStatus
+	(*GetUserStatusReq)(nil),                  // 37: server.user.getUserStatusReq
+	(*GetUserStatusResp)(nil),                 // 38: server.user.getUserStatusResp
+	(*SetUserStatusReq)(nil),                  // 39: server.user.setUserStatusReq
+	(*SetUserStatusResp)(nil),                 // 40: server.user.setUserStatusResp
+	(*UserOnlineStatus)(nil),                  // 41: server.user.userOnlineStatus
+	(*SetUserOnlineStatusReq)(nil),            // 42: server.user.setUserOnlineStatusReq
+	(*SetUserOnlineStatusResp)(nil),           // 43: server.user.setUserOnlineStatusResp
+	(*ProcessUserCommandAddReq)(nil),          // 44: server.user.processUserCommandAddReq
+	(*ProcessUserCommandAddResp)(nil),         // 45: server.user.processUserCommandAddResp
+	(*ProcessUserCommandDeleteReq)(nil),       // 46: server.user.processUserCommandDeleteReq
+	(*ProcessUserCommandDeleteResp)(nil),      // 47: server.user.processUserCommandDeleteResp
+	(*ProcessUserCommandUpdateReq)(nil),       // 48: server.user.processUserCommandUpdateReq
+	(*ProcessUserCommandUpdateResp)(nil),      // 49: server.user.processUserCommandUpdateResp
+	(*ProcessUserCommandGetReq)(nil),          // 50: server.user.processUserCommandGetReq
+	(*CommandInfoResp)(nil),                   // 51: server.user.CommandInfoResp
+	(*ProcessUserCommandGetResp)(nil),         // 52: server.user.processUserCommandGetResp
+	(*ProcessUserCommandGetAllReq)(nil),       // 53: server.user.processUserCommandGetAllReq
+	(*AllCommandInfoResp)(nil),                // 54: server.user.AllCommandInfoResp
+	(*ProcessUserCommandGetAllResp)(nil),      // 55: server.user.processUserCommandGetAllResp
+	(*AddNotificationAccountReq)(nil),         // 56: server.user.addNotificationAccountReq
+	(*AddNotificationAccountResp)(nil),        // 57: server.user.addNotificationAccountResp
+	(*UpdateNotificationAccountInfoReq)(nil),  // 58: server.user.updateNotificationAccountInfoReq
+	(*UpdateNotificationAccountInfoResp)(nil), // 59: server.user.updateNotificationAccountInfoResp
+	(*SearchNotificationAccountReq)(nil),      // 60: server.user.searchNotificationAccountReq
+	(*NotificationAccountInfo)(nil),           // 61: server.user.notificationAccountInfo
+	(*SearchNotificationAccountResp)(nil),     // 62: server.user.searchNotificationAccountResp
+	(*GetNotificationAccountReq)(nil),         // 63: server.user.getNotificationAccountReq
+	(*GetNotificationAccountResp)(nil),        // 64: server.user.getNotificationAccountResp
+	(*SortQueryReq)(nil),                      // 65: server.user.sortQueryReq
+	(*SortQueryResp)(nil),                     // 66: server.user.sortQueryResp
+	(*GetAllOnlineUsersReq)(nil),              // 67: server.user.getAllOnlineUsersReq
+	(*GetAllOnlineUsersResp)(nil),             // 68: server.user.getAllOnlineUsersResp
+	(*GetUserClientConfigReq)(nil),            // 69: server.user.getUserClientConfigReq
+	(*GetUserClientConfigResp)(nil),           // 70: server.user.getUserClientConfigResp
+	(*SetUserClientConfigReq)(nil),            // 71: server.user.setUserClientConfigReq
+	(*SetUserClientConfigResp)(nil),           // 72: server.user.setUserClientConfigResp
+	(*DelUserClientConfigReq)(nil),            // 73: server.user.delUserClientConfigReq
+	(*DelUserClientConfigResp)(nil),           // 74: server.user.delUserClientConfigResp
+	(*PageUserClientConfigReq)(nil),           // 75: server.user.pageUserClientConfigReq
+	(*PageUserClientConfigResp)(nil),          // 76: server.user.pageUserClientConfigResp
+	(*ClientConfig)(nil),                      // 77: server.user.clientConfig
+	(*AccountCheckRespSingleUserStatus)(nil),  // 78: server.user.accountCheckResp.singleUserStatus
+	nil,                                       // 79: server.user.userRegisterCountResp.CountEntry
+	nil,                                       // 80: server.user.sortQueryReq.UserIDNameEntry
+	nil,                                       // 81: server.user.getUserClientConfigResp.ConfigsEntry
+	nil,                                       // 82: server.user.setUserClientConfigReq.ConfigsEntry
+	(*sdkws.RequestPagination)(nil),           // 83: server.sdkws.RequestPagination
+	(*sdkws.UserInfo)(nil),                    // 84: server.sdkws.UserInfo
+	(*sdkws.UserInfoWithEx)(nil),              // 85: server.sdkws.UserInfoWithEx
+	(*conversation.Conversation)(nil),         // 86: server.conversation.Conversation
+	(*wrapperspb.StringValue)(nil),            // 87: server.protobuf.StringValue
 }
 var file_user_user_proto_depIdxs = []int32{
-	83, // 0: openim.user.getAllUserIDReq.pagination:type_name -> openim.sdkws.RequestPagination
-	78, // 1: openim.user.accountCheckResp.results:type_name -> openim.user.accountCheckResp.singleUserStatus
-	84, // 2: openim.user.getDesignateUsersResp.usersInfo:type_name -> openim.sdkws.UserInfo
-	84, // 3: openim.user.updateUserInfoReq.userInfo:type_name -> openim.sdkws.UserInfo
-	85, // 4: openim.user.updateUserInfoExReq.userInfo:type_name -> openim.sdkws.UserInfoWithEx
-	86, // 5: openim.user.setConversationReq.conversation:type_name -> openim.conversation.Conversation
-	86, // 6: openim.user.getConversationResp.conversation:type_name -> openim.conversation.Conversation
-	86, // 7: openim.user.getConversationsResp.conversations:type_name -> openim.conversation.Conversation
-	86, // 8: openim.user.getAllConversationsResp.conversations:type_name -> openim.conversation.Conversation
-	86, // 9: openim.user.batchSetConversationsReq.conversations:type_name -> openim.conversation.Conversation
-	83, // 10: openim.user.getPaginationUsersReq.pagination:type_name -> openim.sdkws.RequestPagination
-	84, // 11: openim.user.getPaginationUsersResp.users:type_name -> openim.sdkws.UserInfo
-	84, // 12: openim.user.userRegisterReq.users:type_name -> openim.sdkws.UserInfo
-	79, // 13: openim.user.userRegisterCountResp.count:type_name -> openim.user.userRegisterCountResp.CountEntry
-	36, // 14: openim.user.subscribeOrCancelUsersStatusResp.statusList:type_name -> openim.user.onlineStatus
-	36, // 15: openim.user.getSubscribeUsersStatusResp.statusList:type_name -> openim.user.onlineStatus
-	36, // 16: openim.user.getUserStatusResp.statusList:type_name -> openim.user.onlineStatus
-	41, // 17: openim.user.setUserOnlineStatusReq.status:type_name -> openim.user.userOnlineStatus
-	87, // 18: openim.user.processUserCommandAddReq.value:type_name -> openim.protobuf.StringValue
-	87, // 19: openim.user.processUserCommandAddReq.ex:type_name -> openim.protobuf.StringValue
-	87, // 20: openim.user.processUserCommandUpdateReq.value:type_name -> openim.protobuf.StringValue
-	87, // 21: openim.user.processUserCommandUpdateReq.ex:type_name -> openim.protobuf.StringValue
-	51, // 22: openim.user.processUserCommandGetResp.CommandResp:type_name -> openim.user.CommandInfoResp
-	54, // 23: openim.user.processUserCommandGetAllResp.CommandResp:type_name -> openim.user.AllCommandInfoResp
-	83, // 24: openim.user.searchNotificationAccountReq.pagination:type_name -> openim.sdkws.RequestPagination
-	61, // 25: openim.user.searchNotificationAccountResp.notificationAccounts:type_name -> openim.user.notificationAccountInfo
-	61, // 26: openim.user.getNotificationAccountResp.account:type_name -> openim.user.notificationAccountInfo
-	80, // 27: openim.user.sortQueryReq.userIDName:type_name -> openim.user.sortQueryReq.UserIDNameEntry
-	84, // 28: openim.user.sortQueryResp.users:type_name -> openim.sdkws.UserInfo
-	36, // 29: openim.user.getAllOnlineUsersResp.StatusList:type_name -> openim.user.onlineStatus
-	81, // 30: openim.user.getUserClientConfigResp.configs:type_name -> openim.user.getUserClientConfigResp.ConfigsEntry
-	82, // 31: openim.user.setUserClientConfigReq.configs:type_name -> openim.user.setUserClientConfigReq.ConfigsEntry
-	83, // 32: openim.user.pageUserClientConfigReq.pagination:type_name -> openim.sdkws.RequestPagination
-	77, // 33: openim.user.pageUserClientConfigResp.configs:type_name -> openim.user.clientConfig
-	4,  // 34: openim.user.user.getDesignateUsers:input_type -> openim.user.getDesignateUsersReq
-	6,  // 35: openim.user.user.updateUserInfo:input_type -> openim.user.updateUserInfoReq
-	8,  // 36: openim.user.user.updateUserInfoEx:input_type -> openim.user.updateUserInfoExReq
-	10, // 37: openim.user.user.setGlobalRecvMessageOpt:input_type -> openim.user.setGlobalRecvMessageOptReq
-	28, // 38: openim.user.user.getGlobalRecvMessageOpt:input_type -> openim.user.getGlobalRecvMessageOptReq
-	2,  // 39: openim.user.user.accountCheck:input_type -> openim.user.accountCheckReq
-	24, // 40: openim.user.user.getPaginationUsers:input_type -> openim.user.getPaginationUsersReq
-	26, // 41: openim.user.user.userRegister:input_type -> openim.user.userRegisterReq
-	0,  // 42: openim.user.user.getAllUserID:input_type -> openim.user.getAllUserIDReq
-	30, // 43: openim.user.user.userRegisterCount:input_type -> openim.user.userRegisterCountReq
-	32, // 44: openim.user.user.subscribeOrCancelUsersStatus:input_type -> openim.user.subscribeOrCancelUsersStatusReq
-	34, // 45: openim.user.user.getSubscribeUsersStatus:input_type -> openim.user.getSubscribeUsersStatusReq
-	37, // 46: openim.user.user.getUserStatus:input_type -> openim.user.getUserStatusReq
-	39, // 47: openim.user.user.setUserStatus:input_type -> openim.user.setUserStatusReq
-	44, // 48: openim.user.user.processUserCommandAdd:input_type -> openim.user.processUserCommandAddReq
-	48, // 49: openim.user.user.processUserCommandUpdate:input_type -> openim.user.processUserCommandUpdateReq
-	46, // 50: openim.user.user.processUserCommandDelete:input_type -> openim.user.processUserCommandDeleteReq
-	50, // 51: openim.user.user.processUserCommandGet:input_type -> openim.user.processUserCommandGetReq
-	53, // 52: openim.user.user.processUserCommandGetAll:input_type -> openim.user.processUserCommandGetAllReq
-	56, // 53: openim.user.user.addNotificationAccount:input_type -> openim.user.addNotificationAccountReq
-	58, // 54: openim.user.user.updateNotificationAccountInfo:input_type -> openim.user.updateNotificationAccountInfoReq
-	60, // 55: openim.user.user.searchNotificationAccount:input_type -> openim.user.searchNotificationAccountReq
-	63, // 56: openim.user.user.getNotificationAccount:input_type -> openim.user.getNotificationAccountReq
-	65, // 57: openim.user.user.sortQuery:input_type -> openim.user.sortQueryReq
-	42, // 58: openim.user.user.setUserOnlineStatus:input_type -> openim.user.setUserOnlineStatusReq
-	67, // 59: openim.user.user.getAllOnlineUsers:input_type -> openim.user.getAllOnlineUsersReq
-	69, // 60: openim.user.user.getUserClientConfig:input_type -> openim.user.getUserClientConfigReq
-	71, // 61: openim.user.user.setUserClientConfig:input_type -> openim.user.setUserClientConfigReq
-	73, // 62: openim.user.user.delUserClientConfig:input_type -> openim.user.delUserClientConfigReq
-	75, // 63: openim.user.user.pageUserClientConfig:input_type -> openim.user.pageUserClientConfigReq
-	5,  // 64: openim.user.user.getDesignateUsers:output_type -> openim.user.getDesignateUsersResp
-	7,  // 65: openim.user.user.updateUserInfo:output_type -> openim.user.updateUserInfoResp
-	9,  // 66: openim.user.user.updateUserInfoEx:output_type -> openim.user.updateUserInfoExResp
-	11, // 67: openim.user.user.setGlobalRecvMessageOpt:output_type -> openim.user.setGlobalRecvMessageOptResp
-	29, // 68: openim.user.user.getGlobalRecvMessageOpt:output_type -> openim.user.getGlobalRecvMessageOptResp
-	3,  // 69: openim.user.user.accountCheck:output_type -> openim.user.accountCheckResp
-	25, // 70: openim.user.user.getPaginationUsers:output_type -> openim.user.getPaginationUsersResp
-	27, // 71: openim.user.user.userRegister:output_type -> openim.user.userRegisterResp
-	1,  // 72: openim.user.user.getAllUserID:output_type -> openim.user.getAllUserIDResp
-	31, // 73: openim.user.user.userRegisterCount:output_type -> openim.user.userRegisterCountResp
-	33, // 74: openim.user.user.subscribeOrCancelUsersStatus:output_type -> openim.user.subscribeOrCancelUsersStatusResp
-	35, // 75: openim.user.user.getSubscribeUsersStatus:output_type -> openim.user.getSubscribeUsersStatusResp
-	38, // 76: openim.user.user.getUserStatus:output_type -> openim.user.getUserStatusResp
-	40, // 77: openim.user.user.setUserStatus:output_type -> openim.user.setUserStatusResp
-	45, // 78: openim.user.user.processUserCommandAdd:output_type -> openim.user.processUserCommandAddResp
-	49, // 79: openim.user.user.processUserCommandUpdate:output_type -> openim.user.processUserCommandUpdateResp
-	47, // 80: openim.user.user.processUserCommandDelete:output_type -> openim.user.processUserCommandDeleteResp
-	52, // 81: openim.user.user.processUserCommandGet:output_type -> openim.user.processUserCommandGetResp
-	55, // 82: openim.user.user.processUserCommandGetAll:output_type -> openim.user.processUserCommandGetAllResp
-	57, // 83: openim.user.user.addNotificationAccount:output_type -> openim.user.addNotificationAccountResp
-	59, // 84: openim.user.user.updateNotificationAccountInfo:output_type -> openim.user.updateNotificationAccountInfoResp
-	62, // 85: openim.user.user.searchNotificationAccount:output_type -> openim.user.searchNotificationAccountResp
-	64, // 86: openim.user.user.getNotificationAccount:output_type -> openim.user.getNotificationAccountResp
-	66, // 87: openim.user.user.sortQuery:output_type -> openim.user.sortQueryResp
-	43, // 88: openim.user.user.setUserOnlineStatus:output_type -> openim.user.setUserOnlineStatusResp
-	68, // 89: openim.user.user.getAllOnlineUsers:output_type -> openim.user.getAllOnlineUsersResp
-	70, // 90: openim.user.user.getUserClientConfig:output_type -> openim.user.getUserClientConfigResp
-	72, // 91: openim.user.user.setUserClientConfig:output_type -> openim.user.setUserClientConfigResp
-	74, // 92: openim.user.user.delUserClientConfig:output_type -> openim.user.delUserClientConfigResp
-	76, // 93: openim.user.user.pageUserClientConfig:output_type -> openim.user.pageUserClientConfigResp
+	83, // 0: server.user.getAllUserIDReq.pagination:type_name -> server.sdkws.RequestPagination
+	78, // 1: server.user.accountCheckResp.results:type_name -> server.user.accountCheckResp.singleUserStatus
+	84, // 2: server.user.getDesignateUsersResp.usersInfo:type_name -> server.sdkws.UserInfo
+	84, // 3: server.user.updateUserInfoReq.userInfo:type_name -> server.sdkws.UserInfo
+	85, // 4: server.user.updateUserInfoExReq.userInfo:type_name -> server.sdkws.UserInfoWithEx
+	86, // 5: server.user.setConversationReq.conversation:type_name -> server.conversation.Conversation
+	86, // 6: server.user.getConversationResp.conversation:type_name -> server.conversation.Conversation
+	86, // 7: server.user.getConversationsResp.conversations:type_name -> server.conversation.Conversation
+	86, // 8: server.user.getAllConversationsResp.conversations:type_name -> server.conversation.Conversation
+	86, // 9: server.user.batchSetConversationsReq.conversations:type_name -> server.conversation.Conversation
+	83, // 10: server.user.getPaginationUsersReq.pagination:type_name -> server.sdkws.RequestPagination
+	84, // 11: server.user.getPaginationUsersResp.users:type_name -> server.sdkws.UserInfo
+	84, // 12: server.user.userRegisterReq.users:type_name -> server.sdkws.UserInfo
+	79, // 13: server.user.userRegisterCountResp.count:type_name -> server.user.userRegisterCountResp.CountEntry
+	36, // 14: server.user.subscribeOrCancelUsersStatusResp.statusList:type_name -> server.user.onlineStatus
+	36, // 15: server.user.getSubscribeUsersStatusResp.statusList:type_name -> server.user.onlineStatus
+	36, // 16: server.user.getUserStatusResp.statusList:type_name -> server.user.onlineStatus
+	41, // 17: server.user.setUserOnlineStatusReq.status:type_name -> server.user.userOnlineStatus
+	87, // 18: server.user.processUserCommandAddReq.value:type_name -> server.protobuf.StringValue
+	87, // 19: server.user.processUserCommandAddReq.ex:type_name -> server.protobuf.StringValue
+	87, // 20: server.user.processUserCommandUpdateReq.value:type_name -> server.protobuf.StringValue
+	87, // 21: server.user.processUserCommandUpdateReq.ex:type_name -> server.protobuf.StringValue
+	51, // 22: server.user.processUserCommandGetResp.CommandResp:type_name -> server.user.CommandInfoResp
+	54, // 23: server.user.processUserCommandGetAllResp.CommandResp:type_name -> server.user.AllCommandInfoResp
+	83, // 24: server.user.searchNotificationAccountReq.pagination:type_name -> server.sdkws.RequestPagination
+	61, // 25: server.user.searchNotificationAccountResp.notificationAccounts:type_name -> server.user.notificationAccountInfo
+	61, // 26: server.user.getNotificationAccountResp.account:type_name -> server.user.notificationAccountInfo
+	80, // 27: server.user.sortQueryReq.userIDName:type_name -> server.user.sortQueryReq.UserIDNameEntry
+	84, // 28: server.user.sortQueryResp.users:type_name -> server.sdkws.UserInfo
+	36, // 29: server.user.getAllOnlineUsersResp.StatusList:type_name -> server.user.onlineStatus
+	81, // 30: server.user.getUserClientConfigResp.configs:type_name -> server.user.getUserClientConfigResp.ConfigsEntry
+	82, // 31: server.user.setUserClientConfigReq.configs:type_name -> server.user.setUserClientConfigReq.ConfigsEntry
+	83, // 32: server.user.pageUserClientConfigReq.pagination:type_name -> server.sdkws.RequestPagination
+	77, // 33: server.user.pageUserClientConfigResp.configs:type_name -> server.user.clientConfig
+	4,  // 34: server.user.user.getDesignateUsers:input_type -> server.user.getDesignateUsersReq
+	6,  // 35: server.user.user.updateUserInfo:input_type -> server.user.updateUserInfoReq
+	8,  // 36: server.user.user.updateUserInfoEx:input_type -> server.user.updateUserInfoExReq
+	10, // 37: server.user.user.setGlobalRecvMessageOpt:input_type -> server.user.setGlobalRecvMessageOptReq
+	28, // 38: server.user.user.getGlobalRecvMessageOpt:input_type -> server.user.getGlobalRecvMessageOptReq
+	2,  // 39: server.user.user.accountCheck:input_type -> server.user.accountCheckReq
+	24, // 40: server.user.user.getPaginationUsers:input_type -> server.user.getPaginationUsersReq
+	26, // 41: server.user.user.userRegister:input_type -> server.user.userRegisterReq
+	0,  // 42: server.user.user.getAllUserID:input_type -> server.user.getAllUserIDReq
+	30, // 43: server.user.user.userRegisterCount:input_type -> server.user.userRegisterCountReq
+	32, // 44: server.user.user.subscribeOrCancelUsersStatus:input_type -> server.user.subscribeOrCancelUsersStatusReq
+	34, // 45: server.user.user.getSubscribeUsersStatus:input_type -> server.user.getSubscribeUsersStatusReq
+	37, // 46: server.user.user.getUserStatus:input_type -> server.user.getUserStatusReq
+	39, // 47: server.user.user.setUserStatus:input_type -> server.user.setUserStatusReq
+	44, // 48: server.user.user.processUserCommandAdd:input_type -> server.user.processUserCommandAddReq
+	48, // 49: server.user.user.processUserCommandUpdate:input_type -> server.user.processUserCommandUpdateReq
+	46, // 50: server.user.user.processUserCommandDelete:input_type -> server.user.processUserCommandDeleteReq
+	50, // 51: server.user.user.processUserCommandGet:input_type -> server.user.processUserCommandGetReq
+	53, // 52: server.user.user.processUserCommandGetAll:input_type -> server.user.processUserCommandGetAllReq
+	56, // 53: server.user.user.addNotificationAccount:input_type -> server.user.addNotificationAccountReq
+	58, // 54: server.user.user.updateNotificationAccountInfo:input_type -> server.user.updateNotificationAccountInfoReq
+	60, // 55: server.user.user.searchNotificationAccount:input_type -> server.user.searchNotificationAccountReq
+	63, // 56: server.user.user.getNotificationAccount:input_type -> server.user.getNotificationAccountReq
+	65, // 57: server.user.user.sortQuery:input_type -> server.user.sortQueryReq
+	42, // 58: server.user.user.setUserOnlineStatus:input_type -> server.user.setUserOnlineStatusReq
+	67, // 59: server.user.user.getAllOnlineUsers:input_type -> server.user.getAllOnlineUsersReq
+	69, // 60: server.user.user.getUserClientConfig:input_type -> server.user.getUserClientConfigReq
+	71, // 61: server.user.user.setUserClientConfig:input_type -> server.user.setUserClientConfigReq
+	73, // 62: server.user.user.delUserClientConfig:input_type -> server.user.delUserClientConfigReq
+	75, // 63: server.user.user.pageUserClientConfig:input_type -> server.user.pageUserClientConfigReq
+	5,  // 64: server.user.user.getDesignateUsers:output_type -> server.user.getDesignateUsersResp
+	7,  // 65: server.user.user.updateUserInfo:output_type -> server.user.updateUserInfoResp
+	9,  // 66: server.user.user.updateUserInfoEx:output_type -> server.user.updateUserInfoExResp
+	11, // 67: server.user.user.setGlobalRecvMessageOpt:output_type -> server.user.setGlobalRecvMessageOptResp
+	29, // 68: server.user.user.getGlobalRecvMessageOpt:output_type -> server.user.getGlobalRecvMessageOptResp
+	3,  // 69: server.user.user.accountCheck:output_type -> server.user.accountCheckResp
+	25, // 70: server.user.user.getPaginationUsers:output_type -> server.user.getPaginationUsersResp
+	27, // 71: server.user.user.userRegister:output_type -> server.user.userRegisterResp
+	1,  // 72: server.user.user.getAllUserID:output_type -> server.user.getAllUserIDResp
+	31, // 73: server.user.user.userRegisterCount:output_type -> server.user.userRegisterCountResp
+	33, // 74: server.user.user.subscribeOrCancelUsersStatus:output_type -> server.user.subscribeOrCancelUsersStatusResp
+	35, // 75: server.user.user.getSubscribeUsersStatus:output_type -> server.user.getSubscribeUsersStatusResp
+	38, // 76: server.user.user.getUserStatus:output_type -> server.user.getUserStatusResp
+	40, // 77: server.user.user.setUserStatus:output_type -> server.user.setUserStatusResp
+	45, // 78: server.user.user.processUserCommandAdd:output_type -> server.user.processUserCommandAddResp
+	49, // 79: server.user.user.processUserCommandUpdate:output_type -> server.user.processUserCommandUpdateResp
+	47, // 80: server.user.user.processUserCommandDelete:output_type -> server.user.processUserCommandDeleteResp
+	52, // 81: server.user.user.processUserCommandGet:output_type -> server.user.processUserCommandGetResp
+	55, // 82: server.user.user.processUserCommandGetAll:output_type -> server.user.processUserCommandGetAllResp
+	57, // 83: server.user.user.addNotificationAccount:output_type -> server.user.addNotificationAccountResp
+	59, // 84: server.user.user.updateNotificationAccountInfo:output_type -> server.user.updateNotificationAccountInfoResp
+	62, // 85: server.user.user.searchNotificationAccount:output_type -> server.user.searchNotificationAccountResp
+	64, // 86: server.user.user.getNotificationAccount:output_type -> server.user.getNotificationAccountResp
+	66, // 87: server.user.user.sortQuery:output_type -> server.user.sortQueryResp
+	43, // 88: server.user.user.setUserOnlineStatus:output_type -> server.user.setUserOnlineStatusResp
+	68, // 89: server.user.user.getAllOnlineUsers:output_type -> server.user.getAllOnlineUsersResp
+	70, // 90: server.user.user.getUserClientConfig:output_type -> server.user.getUserClientConfigResp
+	72, // 91: server.user.user.setUserClientConfig:output_type -> server.user.setUserClientConfigResp
+	74, // 92: server.user.user.delUserClientConfig:output_type -> server.user.delUserClientConfigResp
+	76, // 93: server.user.user.pageUserClientConfig:output_type -> server.user.pageUserClientConfigResp
 	64, // [64:94] is the sub-list for method output_type
 	34, // [34:64] is the sub-list for method input_type
 	34, // [34:34] is the sub-list for extension type_name

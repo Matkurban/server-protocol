@@ -2703,26 +2703,26 @@ var File_rtc_rtc_proto protoreflect.FileDescriptor
 const file_rtc_rtc_proto_rawDesc = "" +
 	"\n" +
 	"\rrtc/rtc.proto\x12\n" +
-	"openim.rtc\x1a\x11sdkws/sdkws.proto\"\xd3\x01\n" +
+	"server.rtc\x1a\x11sdkws/sdkws.proto\"\xd3\x01\n" +
 	"\x13ParticipantMetaData\x125\n" +
-	"\tgroupInfo\x18\x01 \x01(\v2\x17.openim.sdkws.GroupInfoR\tgroupInfo\x12K\n" +
-	"\x0fgroupMemberInfo\x18\x02 \x01(\v2!.openim.sdkws.GroupMemberFullInfoR\x0fgroupMemberInfo\x128\n" +
-	"\buserInfo\x18\x03 \x01(\v2\x1c.openim.sdkws.PublicUserInfoR\buserInfo\"~\n" +
+	"\tgroupInfo\x18\x01 \x01(\v2\x17.server.sdkws.GroupInfoR\tgroupInfo\x12K\n" +
+	"\x0fgroupMemberInfo\x18\x02 \x01(\v2!.server.sdkws.GroupMemberFullInfoR\x0fgroupMemberInfo\x128\n" +
+	"\buserInfo\x18\x03 \x01(\v2\x1c.server.sdkws.PublicUserInfoR\buserInfo\"~\n" +
 	"\x0fGetJoinTokenReq\x12\x12\n" +
 	"\x04room\x18\x01 \x01(\tR\x04room\x12\x1a\n" +
 	"\bidentity\x18\x02 \x01(\tR\bidentity\x12;\n" +
-	"\bmetaData\x18\x03 \x01(\v2\x1f.openim.rtc.ParticipantMetaDataR\bmetaData\">\n" +
+	"\bmetaData\x18\x03 \x01(\v2\x1f.server.rtc.ParticipantMetaDataR\bmetaData\">\n" +
 	"\x10GetJoinTokenResp\x12\x10\n" +
 	"\x03jwt\x18\x01 \x01(\tR\x03jwt\x12\x18\n" +
 	"\aliveURL\x18\x02 \x01(\tR\aliveURL\"\xca\x03\n" +
 	"\tSignalReq\x125\n" +
-	"\x06invite\x18\x01 \x01(\v2\x1b.openim.rtc.SignalInviteReqH\x00R\x06invite\x12J\n" +
-	"\rinviteInGroup\x18\x02 \x01(\v2\".openim.rtc.SignalInviteInGroupReqH\x00R\rinviteInGroup\x125\n" +
-	"\x06cancel\x18\x03 \x01(\v2\x1b.openim.rtc.SignalCancelReqH\x00R\x06cancel\x125\n" +
-	"\x06accept\x18\x04 \x01(\v2\x1b.openim.rtc.SignalAcceptReqH\x00R\x06accept\x125\n" +
-	"\x06hungUp\x18\x05 \x01(\v2\x1b.openim.rtc.SignalHungUpReqH\x00R\x06hungUp\x125\n" +
-	"\x06reject\x18\x06 \x01(\v2\x1b.openim.rtc.SignalRejectReqH\x00R\x06reject\x12S\n" +
-	"\x10getTokenByRoomID\x18\a \x01(\v2%.openim.rtc.SignalGetTokenByRoomIDReqH\x00R\x10getTokenByRoomIDB\t\n" +
+	"\x06invite\x18\x01 \x01(\v2\x1b.server.rtc.SignalInviteReqH\x00R\x06invite\x12J\n" +
+	"\rinviteInGroup\x18\x02 \x01(\v2\".server.rtc.SignalInviteInGroupReqH\x00R\rinviteInGroup\x125\n" +
+	"\x06cancel\x18\x03 \x01(\v2\x1b.server.rtc.SignalCancelReqH\x00R\x06cancel\x125\n" +
+	"\x06accept\x18\x04 \x01(\v2\x1b.server.rtc.SignalAcceptReqH\x00R\x06accept\x125\n" +
+	"\x06hungUp\x18\x05 \x01(\v2\x1b.server.rtc.SignalHungUpReqH\x00R\x06hungUp\x125\n" +
+	"\x06reject\x18\x06 \x01(\v2\x1b.server.rtc.SignalRejectReqH\x00R\x06reject\x12S\n" +
+	"\x10getTokenByRoomID\x18\a \x01(\v2%.server.rtc.SignalGetTokenByRoomIDReqH\x00R\x10getTokenByRoomIDB\t\n" +
 	"\apayload\"S\n" +
 	"\x19SignalSendCustomSignalReq\x12\x16\n" +
 	"\x06roomID\x18\x01 \x01(\tR\x06roomID\x12\x1e\n" +
@@ -2738,13 +2738,13 @@ const file_rtc_rtc_proto_rawDesc = "" +
 	"\x04mute\x18\x03 \x01(\bR\x04mute\"\xd2\x03\n" +
 	"\n" +
 	"SignalResp\x126\n" +
-	"\x06invite\x18\x01 \x01(\v2\x1c.openim.rtc.SignalInviteRespH\x00R\x06invite\x12K\n" +
-	"\rinviteInGroup\x18\x02 \x01(\v2#.openim.rtc.SignalInviteInGroupRespH\x00R\rinviteInGroup\x126\n" +
-	"\x06cancel\x18\x03 \x01(\v2\x1c.openim.rtc.SignalCancelRespH\x00R\x06cancel\x126\n" +
-	"\x06accept\x18\x04 \x01(\v2\x1c.openim.rtc.SignalAcceptRespH\x00R\x06accept\x126\n" +
-	"\x06hungUp\x18\x05 \x01(\v2\x1c.openim.rtc.SignalHungUpRespH\x00R\x06hungUp\x126\n" +
-	"\x06reject\x18\x06 \x01(\v2\x1c.openim.rtc.SignalRejectRespH\x00R\x06reject\x12T\n" +
-	"\x10getTokenByRoomID\x18\a \x01(\v2&.openim.rtc.SignalGetTokenByRoomIDRespH\x00R\x10getTokenByRoomIDB\t\n" +
+	"\x06invite\x18\x01 \x01(\v2\x1c.server.rtc.SignalInviteRespH\x00R\x06invite\x12K\n" +
+	"\rinviteInGroup\x18\x02 \x01(\v2#.server.rtc.SignalInviteInGroupRespH\x00R\rinviteInGroup\x126\n" +
+	"\x06cancel\x18\x03 \x01(\v2\x1c.server.rtc.SignalCancelRespH\x00R\x06cancel\x126\n" +
+	"\x06accept\x18\x04 \x01(\v2\x1c.server.rtc.SignalAcceptRespH\x00R\x06accept\x126\n" +
+	"\x06hungUp\x18\x05 \x01(\v2\x1c.server.rtc.SignalHungUpRespH\x00R\x06hungUp\x126\n" +
+	"\x06reject\x18\x06 \x01(\v2\x1c.server.rtc.SignalRejectRespH\x00R\x06reject\x12T\n" +
+	"\x10getTokenByRoomID\x18\a \x01(\v2&.server.rtc.SignalGetTokenByRoomIDRespH\x00R\x10getTokenByRoomIDB\t\n" +
 	"\apayload\"\x84\x03\n" +
 	"\x0eInvitationInfo\x12$\n" +
 	"\rinviterUserID\x18\x01 \x01(\tR\rinviterUserID\x12,\n" +
@@ -2765,10 +2765,10 @@ const file_rtc_rtc_proto_rawDesc = "" +
 	"\x12busyLineUserIDList\x18\v \x03(\tR\x12busyLineUserIDList\"\xf1\x01\n" +
 	"\x0fSignalInviteReq\x12:\n" +
 	"\n" +
-	"invitation\x18\x01 \x01(\v2\x1a.openim.rtc.InvitationInfoR\n" +
+	"invitation\x18\x01 \x01(\v2\x1a.server.rtc.InvitationInfoR\n" +
 	"invitation\x12G\n" +
-	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.openim.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12A\n" +
-	"\vparticipant\x18\x03 \x01(\v2\x1f.openim.rtc.ParticipantMetaDataR\vparticipant\x12\x16\n" +
+	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.server.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12A\n" +
+	"\vparticipant\x18\x03 \x01(\v2\x1f.server.rtc.ParticipantMetaDataR\vparticipant\x12\x16\n" +
 	"\x06userID\x18\x04 \x01(\tR\x06userID\"\x8a\x01\n" +
 	"\x10SignalInviteResp\x12\x14\n" +
 	"\x05token\x18\x01 \x01(\tR\x05token\x12\x16\n" +
@@ -2777,10 +2777,10 @@ const file_rtc_rtc_proto_rawDesc = "" +
 	"\x12busyLineUserIDList\x18\x04 \x03(\tR\x12busyLineUserIDList\"\xf8\x01\n" +
 	"\x16SignalInviteInGroupReq\x12:\n" +
 	"\n" +
-	"invitation\x18\x01 \x01(\v2\x1a.openim.rtc.InvitationInfoR\n" +
+	"invitation\x18\x01 \x01(\v2\x1a.server.rtc.InvitationInfoR\n" +
 	"invitation\x12G\n" +
-	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.openim.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12A\n" +
-	"\vparticipant\x18\x03 \x01(\v2\x1f.openim.rtc.ParticipantMetaDataR\vparticipant\x12\x16\n" +
+	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.server.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12A\n" +
+	"\vparticipant\x18\x03 \x01(\v2\x1f.server.rtc.ParticipantMetaDataR\vparticipant\x12\x16\n" +
 	"\x06userID\x18\x04 \x01(\tR\x06userID\"\x91\x01\n" +
 	"\x17SignalInviteInGroupResp\x12\x14\n" +
 	"\x05token\x18\x01 \x01(\tR\x05token\x12\x16\n" +
@@ -2789,18 +2789,18 @@ const file_rtc_rtc_proto_rawDesc = "" +
 	"\x12busyLineUserIDList\x18\x04 \x03(\tR\x12busyLineUserIDList\"\xf1\x01\n" +
 	"\x0fSignalCancelReq\x12:\n" +
 	"\n" +
-	"invitation\x18\x01 \x01(\v2\x1a.openim.rtc.InvitationInfoR\n" +
+	"invitation\x18\x01 \x01(\v2\x1a.server.rtc.InvitationInfoR\n" +
 	"invitation\x12G\n" +
-	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.openim.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12A\n" +
-	"\vparticipant\x18\x03 \x01(\v2\x1f.openim.rtc.ParticipantMetaDataR\vparticipant\x12\x16\n" +
+	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.server.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12A\n" +
+	"\vparticipant\x18\x03 \x01(\v2\x1f.server.rtc.ParticipantMetaDataR\vparticipant\x12\x16\n" +
 	"\x06userID\x18\x04 \x01(\tR\x06userID\"\x12\n" +
 	"\x10SignalCancelResp\"\x9d\x02\n" +
 	"\x0fSignalAcceptReq\x12:\n" +
 	"\n" +
-	"invitation\x18\x01 \x01(\v2\x1a.openim.rtc.InvitationInfoR\n" +
+	"invitation\x18\x01 \x01(\v2\x1a.server.rtc.InvitationInfoR\n" +
 	"invitation\x12G\n" +
-	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.openim.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12A\n" +
-	"\vparticipant\x18\x03 \x01(\v2\x1f.openim.rtc.ParticipantMetaDataR\vparticipant\x12*\n" +
+	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.server.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12A\n" +
+	"\vparticipant\x18\x03 \x01(\v2\x1f.server.rtc.ParticipantMetaDataR\vparticipant\x12*\n" +
 	"\x10opUserPlatformID\x18\x04 \x01(\x05R\x10opUserPlatformID\x12\x16\n" +
 	"\x06userID\x18\x05 \x01(\tR\x06userID\"Z\n" +
 	"\x10SignalAcceptResp\x12\x14\n" +
@@ -2809,17 +2809,17 @@ const file_rtc_rtc_proto_rawDesc = "" +
 	"\aliveURL\x18\x03 \x01(\tR\aliveURL\"\xae\x01\n" +
 	"\x0fSignalHungUpReq\x12:\n" +
 	"\n" +
-	"invitation\x18\x01 \x01(\v2\x1a.openim.rtc.InvitationInfoR\n" +
+	"invitation\x18\x01 \x01(\v2\x1a.server.rtc.InvitationInfoR\n" +
 	"invitation\x12G\n" +
-	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.openim.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12\x16\n" +
+	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.server.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12\x16\n" +
 	"\x06userID\x18\x03 \x01(\tR\x06userID\"\x12\n" +
 	"\x10SignalHungUpResp\"\x9d\x02\n" +
 	"\x0fSignalRejectReq\x12:\n" +
 	"\n" +
-	"invitation\x18\x01 \x01(\v2\x1a.openim.rtc.InvitationInfoR\n" +
+	"invitation\x18\x01 \x01(\v2\x1a.server.rtc.InvitationInfoR\n" +
 	"invitation\x12G\n" +
-	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.openim.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12A\n" +
-	"\vparticipant\x18\x03 \x01(\v2\x1f.openim.rtc.ParticipantMetaDataR\vparticipant\x12*\n" +
+	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.server.sdkws.OfflinePushInfoR\x0fofflinePushInfo\x12A\n" +
+	"\vparticipant\x18\x03 \x01(\v2\x1f.server.rtc.ParticipantMetaDataR\vparticipant\x12*\n" +
 	"\x10opUserPlatformID\x18\x04 \x01(\x05R\x10opUserPlatformID\x12\x16\n" +
 	"\x06userID\x18\x05 \x01(\tR\x06userID\"\x12\n" +
 	"\x10SignalRejectResp\"5\n" +
@@ -2827,51 +2827,51 @@ const file_rtc_rtc_proto_rawDesc = "" +
 	"\agroupID\x18\x01 \x01(\tR\agroupID\"\xb3\x01\n" +
 	"\x1aSignalGetRoomByGroupIDResp\x12:\n" +
 	"\n" +
-	"invitation\x18\x01 \x01(\v2\x1a.openim.rtc.InvitationInfoR\n" +
+	"invitation\x18\x01 \x01(\v2\x1a.server.rtc.InvitationInfoR\n" +
 	"invitation\x12A\n" +
-	"\vparticipant\x18\x02 \x03(\v2\x1f.openim.rtc.ParticipantMetaDataR\vparticipant\x12\x16\n" +
+	"\vparticipant\x18\x02 \x03(\v2\x1f.server.rtc.ParticipantMetaDataR\vparticipant\x12\x16\n" +
 	"\x06roomID\x18\x03 \x01(\tR\x06roomID\"\xbe\x01\n" +
 	"#SignalOnRoomParticipantConnectedReq\x12:\n" +
 	"\n" +
-	"invitation\x18\x01 \x01(\v2\x1a.openim.rtc.InvitationInfoR\n" +
+	"invitation\x18\x01 \x01(\v2\x1a.server.rtc.InvitationInfoR\n" +
 	"invitation\x12A\n" +
-	"\vparticipant\x18\x02 \x03(\v2\x1f.openim.rtc.ParticipantMetaDataR\vparticipant\x12\x18\n" +
+	"\vparticipant\x18\x02 \x03(\v2\x1f.server.rtc.ParticipantMetaDataR\vparticipant\x12\x18\n" +
 	"\agroupID\x18\x03 \x01(\tR\agroupID\"\xc1\x01\n" +
 	"&SignalOnRoomParticipantDisconnectedReq\x12:\n" +
 	"\n" +
-	"invitation\x18\x01 \x01(\v2\x1a.openim.rtc.InvitationInfoR\n" +
+	"invitation\x18\x01 \x01(\v2\x1a.server.rtc.InvitationInfoR\n" +
 	"invitation\x12A\n" +
-	"\vparticipant\x18\x02 \x03(\v2\x1f.openim.rtc.ParticipantMetaDataR\vparticipant\x12\x18\n" +
+	"\vparticipant\x18\x02 \x03(\v2\x1f.server.rtc.ParticipantMetaDataR\vparticipant\x12\x18\n" +
 	"\agroupID\x18\x03 \x01(\tR\agroupID\"\x8e\x01\n" +
 	"\x19SignalGetTokenByRoomIDReq\x12\x16\n" +
 	"\x06roomID\x18\x01 \x01(\tR\x06roomID\x12A\n" +
-	"\vparticipant\x18\x02 \x01(\v2\x1f.openim.rtc.ParticipantMetaDataR\vparticipant\x12\x16\n" +
+	"\vparticipant\x18\x02 \x01(\v2\x1f.server.rtc.ParticipantMetaDataR\vparticipant\x12\x16\n" +
 	"\x06userID\x18\x03 \x01(\tR\x06userID\"L\n" +
 	"\x1aSignalGetTokenByRoomIDResp\x12\x14\n" +
 	"\x05token\x18\x01 \x01(\tR\x05token\x12\x18\n" +
 	"\aliveURL\x18\x02 \x01(\tR\aliveURL\"O\n" +
 	"\x18SignalMessageAssembleReq\x123\n" +
-	"\tsignalReq\x18\x01 \x01(\v2\x15.openim.rtc.SignalReqR\tsignalReq\"S\n" +
+	"\tsignalReq\x18\x01 \x01(\v2\x15.server.rtc.SignalReqR\tsignalReq\"S\n" +
 	"\x19SignalMessageAssembleResp\x126\n" +
 	"\n" +
-	"signalResp\x18\x01 \x01(\v2\x16.openim.rtc.SignalRespR\n" +
+	"signalResp\x18\x01 \x01(\v2\x16.server.rtc.SignalRespR\n" +
 	"signalResp\"-\n" +
 	"\x11SignalGetRoomsReq\x12\x18\n" +
 	"\aroomIDs\x18\x01 \x03(\tR\aroomIDs\"X\n" +
 	"\x12SignalGetRoomsResp\x12B\n" +
-	"\broomList\x18\x01 \x03(\v2&.openim.rtc.SignalGetRoomByGroupIDRespR\broomList\"4\n" +
+	"\broomList\x18\x01 \x03(\v2&.server.rtc.SignalGetRoomByGroupIDRespR\broomList\"4\n" +
 	"\x1aGetSignalInvitationInfoReq\x12\x16\n" +
 	"\x06roomID\x18\x01 \x01(\tR\x06roomID\"\xaa\x01\n" +
 	"\x1bGetSignalInvitationInfoResp\x12B\n" +
-	"\x0einvitationInfo\x18\x01 \x01(\v2\x1a.openim.rtc.InvitationInfoR\x0einvitationInfo\x12G\n" +
-	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.openim.sdkws.OfflinePushInfoR\x0fofflinePushInfo\"<\n" +
+	"\x0einvitationInfo\x18\x01 \x01(\v2\x1a.server.rtc.InvitationInfoR\x0einvitationInfo\x12G\n" +
+	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.server.sdkws.OfflinePushInfoR\x0fofflinePushInfo\"<\n" +
 	"\"GetSignalInvitationInfoStartAppReq\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\"\xaa\x01\n" +
 	"#GetSignalInvitationInfoStartAppResp\x12:\n" +
 	"\n" +
-	"invitation\x18\x01 \x01(\v2\x1a.openim.rtc.InvitationInfoR\n" +
+	"invitation\x18\x01 \x01(\v2\x1a.server.rtc.InvitationInfoR\n" +
 	"invitation\x12G\n" +
-	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.openim.sdkws.OfflinePushInfoR\x0fofflinePushInfo\"X\n" +
+	"\x0fofflinePushInfo\x18\x02 \x01(\v2\x1d.server.sdkws.OfflinePushInfoR\x0fofflinePushInfo\"X\n" +
 	"\n" +
 	"SignalUser\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x1a\n" +
@@ -2888,7 +2888,7 @@ const file_rtc_rtc_proto_rawDesc = "" +
 	"\agroupID\x18\b \x01(\tR\agroupID\x12\x1c\n" +
 	"\tgroupName\x18\t \x01(\tR\tgroupName\x12:\n" +
 	"\finviterUsers\x18\n" +
-	" \x03(\v2\x16.openim.rtc.SignalUserR\finviterUsers\x12\x1e\n" +
+	" \x03(\v2\x16.server.rtc.SignalUserR\finviterUsers\x12\x1e\n" +
 	"\n" +
 	"createTime\x18\v \x01(\x03R\n" +
 	"createTime\x12\x18\n" +
@@ -2901,31 +2901,31 @@ const file_rtc_rtc_proto_rawDesc = "" +
 	"\afileURL\x18\x02 \x01(\tR\afileURL\"\xa4\x02\n" +
 	"\x1dGetSignalInvitationRecordsReq\x12?\n" +
 	"\n" +
-	"pagination\x18\x01 \x01(\v2\x1f.openim.sdkws.RequestPaginationR\n" +
+	"pagination\x18\x01 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
 	"pagination\x12 \n" +
 	"\vsessionType\x18\x02 \x01(\x05R\vsessionType\x12\x16\n" +
 	"\x06sendID\x18\x03 \x01(\tR\x06sendID\x12\x16\n" +
 	"\x06recvID\x18\x04 \x01(\tR\x06recvID\x12\x1c\n" +
 	"\tstartTime\x18\x05 \x01(\x03R\tstartTime\x12\x18\n" +
 	"\aendTime\x18\x06 \x01(\x03R\aendTime\x128\n" +
-	"\vJoinedUsers\x18\a \x03(\v2\x16.openim.sdkws.UserInfoR\vJoinedUsers\"v\n" +
+	"\vJoinedUsers\x18\a \x03(\v2\x16.server.sdkws.UserInfoR\vJoinedUsers\"v\n" +
 	"\x1eGetSignalInvitationRecordsResp\x12\x14\n" +
 	"\x05total\x18\x01 \x01(\x05R\x05total\x12>\n" +
-	"\rsignalRecords\x18\x02 \x03(\v2\x18.openim.rtc.SignalRecordR\rsignalRecords\",\n" +
+	"\rsignalRecords\x18\x02 \x03(\v2\x18.server.rtc.SignalRecordR\rsignalRecords\",\n" +
 	"\x16DeleteSignalRecordsReq\x12\x12\n" +
 	"\x04sIDs\x18\x01 \x03(\tR\x04sIDs\"\x19\n" +
 	"\x17DeleteSignalRecordsResp2\xc4\a\n" +
 	"\n" +
 	"RtcService\x12d\n" +
-	"\x15SignalMessageAssemble\x12$.openim.rtc.SignalMessageAssembleReq\x1a%.openim.rtc.SignalMessageAssembleResp\x12g\n" +
-	"\x16SignalGetRoomByGroupID\x12%.openim.rtc.SignalGetRoomByGroupIDReq\x1a&.openim.rtc.SignalGetRoomByGroupIDResp\x12g\n" +
-	"\x16SignalGetTokenByRoomID\x12%.openim.rtc.SignalGetTokenByRoomIDReq\x1a&.openim.rtc.SignalGetTokenByRoomIDResp\x12O\n" +
-	"\x0eSignalGetRooms\x12\x1d.openim.rtc.SignalGetRoomsReq\x1a\x1e.openim.rtc.SignalGetRoomsResp\x12j\n" +
-	"\x17GetSignalInvitationInfo\x12&.openim.rtc.GetSignalInvitationInfoReq\x1a'.openim.rtc.GetSignalInvitationInfoResp\x12\x82\x01\n" +
-	"\x1fGetSignalInvitationInfoStartApp\x12..openim.rtc.GetSignalInvitationInfoStartAppReq\x1a/.openim.rtc.GetSignalInvitationInfoStartAppResp\x12g\n" +
-	"\x16SignalSendCustomSignal\x12%.openim.rtc.SignalSendCustomSignalReq\x1a&.openim.rtc.SignalSendCustomSignalResp\x12s\n" +
-	"\x1aGetSignalInvitationRecords\x12).openim.rtc.GetSignalInvitationRecordsReq\x1a*.openim.rtc.GetSignalInvitationRecordsResp\x12^\n" +
-	"\x13DeleteSignalRecords\x12\".openim.rtc.DeleteSignalRecordsReq\x1a#.openim.rtc.DeleteSignalRecordsRespB*Z(github.com/Matkurban/server-protocol/rtcb\x06proto3"
+	"\x15SignalMessageAssemble\x12$.server.rtc.SignalMessageAssembleReq\x1a%.server.rtc.SignalMessageAssembleResp\x12g\n" +
+	"\x16SignalGetRoomByGroupID\x12%.server.rtc.SignalGetRoomByGroupIDReq\x1a&.server.rtc.SignalGetRoomByGroupIDResp\x12g\n" +
+	"\x16SignalGetTokenByRoomID\x12%.server.rtc.SignalGetTokenByRoomIDReq\x1a&.server.rtc.SignalGetTokenByRoomIDResp\x12O\n" +
+	"\x0eSignalGetRooms\x12\x1d.server.rtc.SignalGetRoomsReq\x1a\x1e.server.rtc.SignalGetRoomsResp\x12j\n" +
+	"\x17GetSignalInvitationInfo\x12&.server.rtc.GetSignalInvitationInfoReq\x1a'.server.rtc.GetSignalInvitationInfoResp\x12\x82\x01\n" +
+	"\x1fGetSignalInvitationInfoStartApp\x12..server.rtc.GetSignalInvitationInfoStartAppReq\x1a/.server.rtc.GetSignalInvitationInfoStartAppResp\x12g\n" +
+	"\x16SignalSendCustomSignal\x12%.server.rtc.SignalSendCustomSignalReq\x1a&.server.rtc.SignalSendCustomSignalResp\x12s\n" +
+	"\x1aGetSignalInvitationRecords\x12).server.rtc.GetSignalInvitationRecordsReq\x1a*.server.rtc.GetSignalInvitationRecordsResp\x12^\n" +
+	"\x13DeleteSignalRecords\x12\".server.rtc.DeleteSignalRecordsReq\x1a#.server.rtc.DeleteSignalRecordsRespB*Z(github.com/Matkurban/server-protocol/rtcb\x06proto3"
 
 var (
 	file_rtc_rtc_proto_rawDescOnce sync.Once
@@ -2941,127 +2941,127 @@ func file_rtc_rtc_proto_rawDescGZIP() []byte {
 
 var file_rtc_rtc_proto_msgTypes = make([]protoimpl.MessageInfo, 42)
 var file_rtc_rtc_proto_goTypes = []any{
-	(*ParticipantMetaData)(nil),                    // 0: openim.rtc.ParticipantMetaData
-	(*GetJoinTokenReq)(nil),                        // 1: openim.rtc.GetJoinTokenReq
-	(*GetJoinTokenResp)(nil),                       // 2: openim.rtc.GetJoinTokenResp
-	(*SignalReq)(nil),                              // 3: openim.rtc.SignalReq
-	(*SignalSendCustomSignalReq)(nil),              // 4: openim.rtc.SignalSendCustomSignalReq
-	(*SignalSendCustomSignalResp)(nil),             // 5: openim.rtc.SignalSendCustomSignalResp
-	(*SignalOnStreamChangeReq)(nil),                // 6: openim.rtc.SignalOnStreamChangeReq
-	(*SignalResp)(nil),                             // 7: openim.rtc.SignalResp
-	(*InvitationInfo)(nil),                         // 8: openim.rtc.InvitationInfo
-	(*SignalInviteReq)(nil),                        // 9: openim.rtc.SignalInviteReq
-	(*SignalInviteResp)(nil),                       // 10: openim.rtc.SignalInviteResp
-	(*SignalInviteInGroupReq)(nil),                 // 11: openim.rtc.SignalInviteInGroupReq
-	(*SignalInviteInGroupResp)(nil),                // 12: openim.rtc.SignalInviteInGroupResp
-	(*SignalCancelReq)(nil),                        // 13: openim.rtc.SignalCancelReq
-	(*SignalCancelResp)(nil),                       // 14: openim.rtc.SignalCancelResp
-	(*SignalAcceptReq)(nil),                        // 15: openim.rtc.SignalAcceptReq
-	(*SignalAcceptResp)(nil),                       // 16: openim.rtc.SignalAcceptResp
-	(*SignalHungUpReq)(nil),                        // 17: openim.rtc.SignalHungUpReq
-	(*SignalHungUpResp)(nil),                       // 18: openim.rtc.SignalHungUpResp
-	(*SignalRejectReq)(nil),                        // 19: openim.rtc.SignalRejectReq
-	(*SignalRejectResp)(nil),                       // 20: openim.rtc.SignalRejectResp
-	(*SignalGetRoomByGroupIDReq)(nil),              // 21: openim.rtc.SignalGetRoomByGroupIDReq
-	(*SignalGetRoomByGroupIDResp)(nil),             // 22: openim.rtc.SignalGetRoomByGroupIDResp
-	(*SignalOnRoomParticipantConnectedReq)(nil),    // 23: openim.rtc.SignalOnRoomParticipantConnectedReq
-	(*SignalOnRoomParticipantDisconnectedReq)(nil), // 24: openim.rtc.SignalOnRoomParticipantDisconnectedReq
-	(*SignalGetTokenByRoomIDReq)(nil),              // 25: openim.rtc.SignalGetTokenByRoomIDReq
-	(*SignalGetTokenByRoomIDResp)(nil),             // 26: openim.rtc.SignalGetTokenByRoomIDResp
-	(*SignalMessageAssembleReq)(nil),               // 27: openim.rtc.SignalMessageAssembleReq
-	(*SignalMessageAssembleResp)(nil),              // 28: openim.rtc.SignalMessageAssembleResp
-	(*SignalGetRoomsReq)(nil),                      // 29: openim.rtc.SignalGetRoomsReq
-	(*SignalGetRoomsResp)(nil),                     // 30: openim.rtc.SignalGetRoomsResp
-	(*GetSignalInvitationInfoReq)(nil),             // 31: openim.rtc.GetSignalInvitationInfoReq
-	(*GetSignalInvitationInfoResp)(nil),            // 32: openim.rtc.GetSignalInvitationInfoResp
-	(*GetSignalInvitationInfoStartAppReq)(nil),     // 33: openim.rtc.GetSignalInvitationInfoStartAppReq
-	(*GetSignalInvitationInfoStartAppResp)(nil),    // 34: openim.rtc.GetSignalInvitationInfoStartAppResp
-	(*SignalUser)(nil),                             // 35: openim.rtc.SignalUser
-	(*SignalRecord)(nil),                           // 36: openim.rtc.SignalRecord
-	(*FileRecord)(nil),                             // 37: openim.rtc.FileRecord
-	(*GetSignalInvitationRecordsReq)(nil),          // 38: openim.rtc.GetSignalInvitationRecordsReq
-	(*GetSignalInvitationRecordsResp)(nil),         // 39: openim.rtc.GetSignalInvitationRecordsResp
-	(*DeleteSignalRecordsReq)(nil),                 // 40: openim.rtc.DeleteSignalRecordsReq
-	(*DeleteSignalRecordsResp)(nil),                // 41: openim.rtc.DeleteSignalRecordsResp
-	(*sdkws.GroupInfo)(nil),                        // 42: openim.sdkws.GroupInfo
-	(*sdkws.GroupMemberFullInfo)(nil),              // 43: openim.sdkws.GroupMemberFullInfo
-	(*sdkws.PublicUserInfo)(nil),                   // 44: openim.sdkws.PublicUserInfo
-	(*sdkws.OfflinePushInfo)(nil),                  // 45: openim.sdkws.OfflinePushInfo
-	(*sdkws.RequestPagination)(nil),                // 46: openim.sdkws.RequestPagination
-	(*sdkws.UserInfo)(nil),                         // 47: openim.sdkws.UserInfo
+	(*ParticipantMetaData)(nil),                    // 0: server.rtc.ParticipantMetaData
+	(*GetJoinTokenReq)(nil),                        // 1: server.rtc.GetJoinTokenReq
+	(*GetJoinTokenResp)(nil),                       // 2: server.rtc.GetJoinTokenResp
+	(*SignalReq)(nil),                              // 3: server.rtc.SignalReq
+	(*SignalSendCustomSignalReq)(nil),              // 4: server.rtc.SignalSendCustomSignalReq
+	(*SignalSendCustomSignalResp)(nil),             // 5: server.rtc.SignalSendCustomSignalResp
+	(*SignalOnStreamChangeReq)(nil),                // 6: server.rtc.SignalOnStreamChangeReq
+	(*SignalResp)(nil),                             // 7: server.rtc.SignalResp
+	(*InvitationInfo)(nil),                         // 8: server.rtc.InvitationInfo
+	(*SignalInviteReq)(nil),                        // 9: server.rtc.SignalInviteReq
+	(*SignalInviteResp)(nil),                       // 10: server.rtc.SignalInviteResp
+	(*SignalInviteInGroupReq)(nil),                 // 11: server.rtc.SignalInviteInGroupReq
+	(*SignalInviteInGroupResp)(nil),                // 12: server.rtc.SignalInviteInGroupResp
+	(*SignalCancelReq)(nil),                        // 13: server.rtc.SignalCancelReq
+	(*SignalCancelResp)(nil),                       // 14: server.rtc.SignalCancelResp
+	(*SignalAcceptReq)(nil),                        // 15: server.rtc.SignalAcceptReq
+	(*SignalAcceptResp)(nil),                       // 16: server.rtc.SignalAcceptResp
+	(*SignalHungUpReq)(nil),                        // 17: server.rtc.SignalHungUpReq
+	(*SignalHungUpResp)(nil),                       // 18: server.rtc.SignalHungUpResp
+	(*SignalRejectReq)(nil),                        // 19: server.rtc.SignalRejectReq
+	(*SignalRejectResp)(nil),                       // 20: server.rtc.SignalRejectResp
+	(*SignalGetRoomByGroupIDReq)(nil),              // 21: server.rtc.SignalGetRoomByGroupIDReq
+	(*SignalGetRoomByGroupIDResp)(nil),             // 22: server.rtc.SignalGetRoomByGroupIDResp
+	(*SignalOnRoomParticipantConnectedReq)(nil),    // 23: server.rtc.SignalOnRoomParticipantConnectedReq
+	(*SignalOnRoomParticipantDisconnectedReq)(nil), // 24: server.rtc.SignalOnRoomParticipantDisconnectedReq
+	(*SignalGetTokenByRoomIDReq)(nil),              // 25: server.rtc.SignalGetTokenByRoomIDReq
+	(*SignalGetTokenByRoomIDResp)(nil),             // 26: server.rtc.SignalGetTokenByRoomIDResp
+	(*SignalMessageAssembleReq)(nil),               // 27: server.rtc.SignalMessageAssembleReq
+	(*SignalMessageAssembleResp)(nil),              // 28: server.rtc.SignalMessageAssembleResp
+	(*SignalGetRoomsReq)(nil),                      // 29: server.rtc.SignalGetRoomsReq
+	(*SignalGetRoomsResp)(nil),                     // 30: server.rtc.SignalGetRoomsResp
+	(*GetSignalInvitationInfoReq)(nil),             // 31: server.rtc.GetSignalInvitationInfoReq
+	(*GetSignalInvitationInfoResp)(nil),            // 32: server.rtc.GetSignalInvitationInfoResp
+	(*GetSignalInvitationInfoStartAppReq)(nil),     // 33: server.rtc.GetSignalInvitationInfoStartAppReq
+	(*GetSignalInvitationInfoStartAppResp)(nil),    // 34: server.rtc.GetSignalInvitationInfoStartAppResp
+	(*SignalUser)(nil),                             // 35: server.rtc.SignalUser
+	(*SignalRecord)(nil),                           // 36: server.rtc.SignalRecord
+	(*FileRecord)(nil),                             // 37: server.rtc.FileRecord
+	(*GetSignalInvitationRecordsReq)(nil),          // 38: server.rtc.GetSignalInvitationRecordsReq
+	(*GetSignalInvitationRecordsResp)(nil),         // 39: server.rtc.GetSignalInvitationRecordsResp
+	(*DeleteSignalRecordsReq)(nil),                 // 40: server.rtc.DeleteSignalRecordsReq
+	(*DeleteSignalRecordsResp)(nil),                // 41: server.rtc.DeleteSignalRecordsResp
+	(*sdkws.GroupInfo)(nil),                        // 42: server.sdkws.GroupInfo
+	(*sdkws.GroupMemberFullInfo)(nil),              // 43: server.sdkws.GroupMemberFullInfo
+	(*sdkws.PublicUserInfo)(nil),                   // 44: server.sdkws.PublicUserInfo
+	(*sdkws.OfflinePushInfo)(nil),                  // 45: server.sdkws.OfflinePushInfo
+	(*sdkws.RequestPagination)(nil),                // 46: server.sdkws.RequestPagination
+	(*sdkws.UserInfo)(nil),                         // 47: server.sdkws.UserInfo
 }
 var file_rtc_rtc_proto_depIdxs = []int32{
-	42, // 0: openim.rtc.ParticipantMetaData.groupInfo:type_name -> openim.sdkws.GroupInfo
-	43, // 1: openim.rtc.ParticipantMetaData.groupMemberInfo:type_name -> openim.sdkws.GroupMemberFullInfo
-	44, // 2: openim.rtc.ParticipantMetaData.userInfo:type_name -> openim.sdkws.PublicUserInfo
-	0,  // 3: openim.rtc.GetJoinTokenReq.metaData:type_name -> openim.rtc.ParticipantMetaData
-	9,  // 4: openim.rtc.SignalReq.invite:type_name -> openim.rtc.SignalInviteReq
-	11, // 5: openim.rtc.SignalReq.inviteInGroup:type_name -> openim.rtc.SignalInviteInGroupReq
-	13, // 6: openim.rtc.SignalReq.cancel:type_name -> openim.rtc.SignalCancelReq
-	15, // 7: openim.rtc.SignalReq.accept:type_name -> openim.rtc.SignalAcceptReq
-	17, // 8: openim.rtc.SignalReq.hungUp:type_name -> openim.rtc.SignalHungUpReq
-	19, // 9: openim.rtc.SignalReq.reject:type_name -> openim.rtc.SignalRejectReq
-	25, // 10: openim.rtc.SignalReq.getTokenByRoomID:type_name -> openim.rtc.SignalGetTokenByRoomIDReq
-	10, // 11: openim.rtc.SignalResp.invite:type_name -> openim.rtc.SignalInviteResp
-	12, // 12: openim.rtc.SignalResp.inviteInGroup:type_name -> openim.rtc.SignalInviteInGroupResp
-	14, // 13: openim.rtc.SignalResp.cancel:type_name -> openim.rtc.SignalCancelResp
-	16, // 14: openim.rtc.SignalResp.accept:type_name -> openim.rtc.SignalAcceptResp
-	18, // 15: openim.rtc.SignalResp.hungUp:type_name -> openim.rtc.SignalHungUpResp
-	20, // 16: openim.rtc.SignalResp.reject:type_name -> openim.rtc.SignalRejectResp
-	26, // 17: openim.rtc.SignalResp.getTokenByRoomID:type_name -> openim.rtc.SignalGetTokenByRoomIDResp
-	8,  // 18: openim.rtc.SignalInviteReq.invitation:type_name -> openim.rtc.InvitationInfo
-	45, // 19: openim.rtc.SignalInviteReq.offlinePushInfo:type_name -> openim.sdkws.OfflinePushInfo
-	0,  // 20: openim.rtc.SignalInviteReq.participant:type_name -> openim.rtc.ParticipantMetaData
-	8,  // 21: openim.rtc.SignalInviteInGroupReq.invitation:type_name -> openim.rtc.InvitationInfo
-	45, // 22: openim.rtc.SignalInviteInGroupReq.offlinePushInfo:type_name -> openim.sdkws.OfflinePushInfo
-	0,  // 23: openim.rtc.SignalInviteInGroupReq.participant:type_name -> openim.rtc.ParticipantMetaData
-	8,  // 24: openim.rtc.SignalCancelReq.invitation:type_name -> openim.rtc.InvitationInfo
-	45, // 25: openim.rtc.SignalCancelReq.offlinePushInfo:type_name -> openim.sdkws.OfflinePushInfo
-	0,  // 26: openim.rtc.SignalCancelReq.participant:type_name -> openim.rtc.ParticipantMetaData
-	8,  // 27: openim.rtc.SignalAcceptReq.invitation:type_name -> openim.rtc.InvitationInfo
-	45, // 28: openim.rtc.SignalAcceptReq.offlinePushInfo:type_name -> openim.sdkws.OfflinePushInfo
-	0,  // 29: openim.rtc.SignalAcceptReq.participant:type_name -> openim.rtc.ParticipantMetaData
-	8,  // 30: openim.rtc.SignalHungUpReq.invitation:type_name -> openim.rtc.InvitationInfo
-	45, // 31: openim.rtc.SignalHungUpReq.offlinePushInfo:type_name -> openim.sdkws.OfflinePushInfo
-	8,  // 32: openim.rtc.SignalRejectReq.invitation:type_name -> openim.rtc.InvitationInfo
-	45, // 33: openim.rtc.SignalRejectReq.offlinePushInfo:type_name -> openim.sdkws.OfflinePushInfo
-	0,  // 34: openim.rtc.SignalRejectReq.participant:type_name -> openim.rtc.ParticipantMetaData
-	8,  // 35: openim.rtc.SignalGetRoomByGroupIDResp.invitation:type_name -> openim.rtc.InvitationInfo
-	0,  // 36: openim.rtc.SignalGetRoomByGroupIDResp.participant:type_name -> openim.rtc.ParticipantMetaData
-	8,  // 37: openim.rtc.SignalOnRoomParticipantConnectedReq.invitation:type_name -> openim.rtc.InvitationInfo
-	0,  // 38: openim.rtc.SignalOnRoomParticipantConnectedReq.participant:type_name -> openim.rtc.ParticipantMetaData
-	8,  // 39: openim.rtc.SignalOnRoomParticipantDisconnectedReq.invitation:type_name -> openim.rtc.InvitationInfo
-	0,  // 40: openim.rtc.SignalOnRoomParticipantDisconnectedReq.participant:type_name -> openim.rtc.ParticipantMetaData
-	0,  // 41: openim.rtc.SignalGetTokenByRoomIDReq.participant:type_name -> openim.rtc.ParticipantMetaData
-	3,  // 42: openim.rtc.SignalMessageAssembleReq.signalReq:type_name -> openim.rtc.SignalReq
-	7,  // 43: openim.rtc.SignalMessageAssembleResp.signalResp:type_name -> openim.rtc.SignalResp
-	22, // 44: openim.rtc.SignalGetRoomsResp.roomList:type_name -> openim.rtc.SignalGetRoomByGroupIDResp
-	8,  // 45: openim.rtc.GetSignalInvitationInfoResp.invitationInfo:type_name -> openim.rtc.InvitationInfo
-	45, // 46: openim.rtc.GetSignalInvitationInfoResp.offlinePushInfo:type_name -> openim.sdkws.OfflinePushInfo
-	8,  // 47: openim.rtc.GetSignalInvitationInfoStartAppResp.invitation:type_name -> openim.rtc.InvitationInfo
-	45, // 48: openim.rtc.GetSignalInvitationInfoStartAppResp.offlinePushInfo:type_name -> openim.sdkws.OfflinePushInfo
-	35, // 49: openim.rtc.SignalRecord.inviterUsers:type_name -> openim.rtc.SignalUser
-	46, // 50: openim.rtc.GetSignalInvitationRecordsReq.pagination:type_name -> openim.sdkws.RequestPagination
-	47, // 51: openim.rtc.GetSignalInvitationRecordsReq.JoinedUsers:type_name -> openim.sdkws.UserInfo
-	36, // 52: openim.rtc.GetSignalInvitationRecordsResp.signalRecords:type_name -> openim.rtc.SignalRecord
-	27, // 53: openim.rtc.RtcService.SignalMessageAssemble:input_type -> openim.rtc.SignalMessageAssembleReq
-	21, // 54: openim.rtc.RtcService.SignalGetRoomByGroupID:input_type -> openim.rtc.SignalGetRoomByGroupIDReq
-	25, // 55: openim.rtc.RtcService.SignalGetTokenByRoomID:input_type -> openim.rtc.SignalGetTokenByRoomIDReq
-	29, // 56: openim.rtc.RtcService.SignalGetRooms:input_type -> openim.rtc.SignalGetRoomsReq
-	31, // 57: openim.rtc.RtcService.GetSignalInvitationInfo:input_type -> openim.rtc.GetSignalInvitationInfoReq
-	33, // 58: openim.rtc.RtcService.GetSignalInvitationInfoStartApp:input_type -> openim.rtc.GetSignalInvitationInfoStartAppReq
-	4,  // 59: openim.rtc.RtcService.SignalSendCustomSignal:input_type -> openim.rtc.SignalSendCustomSignalReq
-	38, // 60: openim.rtc.RtcService.GetSignalInvitationRecords:input_type -> openim.rtc.GetSignalInvitationRecordsReq
-	40, // 61: openim.rtc.RtcService.DeleteSignalRecords:input_type -> openim.rtc.DeleteSignalRecordsReq
-	28, // 62: openim.rtc.RtcService.SignalMessageAssemble:output_type -> openim.rtc.SignalMessageAssembleResp
-	22, // 63: openim.rtc.RtcService.SignalGetRoomByGroupID:output_type -> openim.rtc.SignalGetRoomByGroupIDResp
-	26, // 64: openim.rtc.RtcService.SignalGetTokenByRoomID:output_type -> openim.rtc.SignalGetTokenByRoomIDResp
-	30, // 65: openim.rtc.RtcService.SignalGetRooms:output_type -> openim.rtc.SignalGetRoomsResp
-	32, // 66: openim.rtc.RtcService.GetSignalInvitationInfo:output_type -> openim.rtc.GetSignalInvitationInfoResp
-	34, // 67: openim.rtc.RtcService.GetSignalInvitationInfoStartApp:output_type -> openim.rtc.GetSignalInvitationInfoStartAppResp
-	5,  // 68: openim.rtc.RtcService.SignalSendCustomSignal:output_type -> openim.rtc.SignalSendCustomSignalResp
-	39, // 69: openim.rtc.RtcService.GetSignalInvitationRecords:output_type -> openim.rtc.GetSignalInvitationRecordsResp
-	41, // 70: openim.rtc.RtcService.DeleteSignalRecords:output_type -> openim.rtc.DeleteSignalRecordsResp
+	42, // 0: server.rtc.ParticipantMetaData.groupInfo:type_name -> server.sdkws.GroupInfo
+	43, // 1: server.rtc.ParticipantMetaData.groupMemberInfo:type_name -> server.sdkws.GroupMemberFullInfo
+	44, // 2: server.rtc.ParticipantMetaData.userInfo:type_name -> server.sdkws.PublicUserInfo
+	0,  // 3: server.rtc.GetJoinTokenReq.metaData:type_name -> server.rtc.ParticipantMetaData
+	9,  // 4: server.rtc.SignalReq.invite:type_name -> server.rtc.SignalInviteReq
+	11, // 5: server.rtc.SignalReq.inviteInGroup:type_name -> server.rtc.SignalInviteInGroupReq
+	13, // 6: server.rtc.SignalReq.cancel:type_name -> server.rtc.SignalCancelReq
+	15, // 7: server.rtc.SignalReq.accept:type_name -> server.rtc.SignalAcceptReq
+	17, // 8: server.rtc.SignalReq.hungUp:type_name -> server.rtc.SignalHungUpReq
+	19, // 9: server.rtc.SignalReq.reject:type_name -> server.rtc.SignalRejectReq
+	25, // 10: server.rtc.SignalReq.getTokenByRoomID:type_name -> server.rtc.SignalGetTokenByRoomIDReq
+	10, // 11: server.rtc.SignalResp.invite:type_name -> server.rtc.SignalInviteResp
+	12, // 12: server.rtc.SignalResp.inviteInGroup:type_name -> server.rtc.SignalInviteInGroupResp
+	14, // 13: server.rtc.SignalResp.cancel:type_name -> server.rtc.SignalCancelResp
+	16, // 14: server.rtc.SignalResp.accept:type_name -> server.rtc.SignalAcceptResp
+	18, // 15: server.rtc.SignalResp.hungUp:type_name -> server.rtc.SignalHungUpResp
+	20, // 16: server.rtc.SignalResp.reject:type_name -> server.rtc.SignalRejectResp
+	26, // 17: server.rtc.SignalResp.getTokenByRoomID:type_name -> server.rtc.SignalGetTokenByRoomIDResp
+	8,  // 18: server.rtc.SignalInviteReq.invitation:type_name -> server.rtc.InvitationInfo
+	45, // 19: server.rtc.SignalInviteReq.offlinePushInfo:type_name -> server.sdkws.OfflinePushInfo
+	0,  // 20: server.rtc.SignalInviteReq.participant:type_name -> server.rtc.ParticipantMetaData
+	8,  // 21: server.rtc.SignalInviteInGroupReq.invitation:type_name -> server.rtc.InvitationInfo
+	45, // 22: server.rtc.SignalInviteInGroupReq.offlinePushInfo:type_name -> server.sdkws.OfflinePushInfo
+	0,  // 23: server.rtc.SignalInviteInGroupReq.participant:type_name -> server.rtc.ParticipantMetaData
+	8,  // 24: server.rtc.SignalCancelReq.invitation:type_name -> server.rtc.InvitationInfo
+	45, // 25: server.rtc.SignalCancelReq.offlinePushInfo:type_name -> server.sdkws.OfflinePushInfo
+	0,  // 26: server.rtc.SignalCancelReq.participant:type_name -> server.rtc.ParticipantMetaData
+	8,  // 27: server.rtc.SignalAcceptReq.invitation:type_name -> server.rtc.InvitationInfo
+	45, // 28: server.rtc.SignalAcceptReq.offlinePushInfo:type_name -> server.sdkws.OfflinePushInfo
+	0,  // 29: server.rtc.SignalAcceptReq.participant:type_name -> server.rtc.ParticipantMetaData
+	8,  // 30: server.rtc.SignalHungUpReq.invitation:type_name -> server.rtc.InvitationInfo
+	45, // 31: server.rtc.SignalHungUpReq.offlinePushInfo:type_name -> server.sdkws.OfflinePushInfo
+	8,  // 32: server.rtc.SignalRejectReq.invitation:type_name -> server.rtc.InvitationInfo
+	45, // 33: server.rtc.SignalRejectReq.offlinePushInfo:type_name -> server.sdkws.OfflinePushInfo
+	0,  // 34: server.rtc.SignalRejectReq.participant:type_name -> server.rtc.ParticipantMetaData
+	8,  // 35: server.rtc.SignalGetRoomByGroupIDResp.invitation:type_name -> server.rtc.InvitationInfo
+	0,  // 36: server.rtc.SignalGetRoomByGroupIDResp.participant:type_name -> server.rtc.ParticipantMetaData
+	8,  // 37: server.rtc.SignalOnRoomParticipantConnectedReq.invitation:type_name -> server.rtc.InvitationInfo
+	0,  // 38: server.rtc.SignalOnRoomParticipantConnectedReq.participant:type_name -> server.rtc.ParticipantMetaData
+	8,  // 39: server.rtc.SignalOnRoomParticipantDisconnectedReq.invitation:type_name -> server.rtc.InvitationInfo
+	0,  // 40: server.rtc.SignalOnRoomParticipantDisconnectedReq.participant:type_name -> server.rtc.ParticipantMetaData
+	0,  // 41: server.rtc.SignalGetTokenByRoomIDReq.participant:type_name -> server.rtc.ParticipantMetaData
+	3,  // 42: server.rtc.SignalMessageAssembleReq.signalReq:type_name -> server.rtc.SignalReq
+	7,  // 43: server.rtc.SignalMessageAssembleResp.signalResp:type_name -> server.rtc.SignalResp
+	22, // 44: server.rtc.SignalGetRoomsResp.roomList:type_name -> server.rtc.SignalGetRoomByGroupIDResp
+	8,  // 45: server.rtc.GetSignalInvitationInfoResp.invitationInfo:type_name -> server.rtc.InvitationInfo
+	45, // 46: server.rtc.GetSignalInvitationInfoResp.offlinePushInfo:type_name -> server.sdkws.OfflinePushInfo
+	8,  // 47: server.rtc.GetSignalInvitationInfoStartAppResp.invitation:type_name -> server.rtc.InvitationInfo
+	45, // 48: server.rtc.GetSignalInvitationInfoStartAppResp.offlinePushInfo:type_name -> server.sdkws.OfflinePushInfo
+	35, // 49: server.rtc.SignalRecord.inviterUsers:type_name -> server.rtc.SignalUser
+	46, // 50: server.rtc.GetSignalInvitationRecordsReq.pagination:type_name -> server.sdkws.RequestPagination
+	47, // 51: server.rtc.GetSignalInvitationRecordsReq.JoinedUsers:type_name -> server.sdkws.UserInfo
+	36, // 52: server.rtc.GetSignalInvitationRecordsResp.signalRecords:type_name -> server.rtc.SignalRecord
+	27, // 53: server.rtc.RtcService.SignalMessageAssemble:input_type -> server.rtc.SignalMessageAssembleReq
+	21, // 54: server.rtc.RtcService.SignalGetRoomByGroupID:input_type -> server.rtc.SignalGetRoomByGroupIDReq
+	25, // 55: server.rtc.RtcService.SignalGetTokenByRoomID:input_type -> server.rtc.SignalGetTokenByRoomIDReq
+	29, // 56: server.rtc.RtcService.SignalGetRooms:input_type -> server.rtc.SignalGetRoomsReq
+	31, // 57: server.rtc.RtcService.GetSignalInvitationInfo:input_type -> server.rtc.GetSignalInvitationInfoReq
+	33, // 58: server.rtc.RtcService.GetSignalInvitationInfoStartApp:input_type -> server.rtc.GetSignalInvitationInfoStartAppReq
+	4,  // 59: server.rtc.RtcService.SignalSendCustomSignal:input_type -> server.rtc.SignalSendCustomSignalReq
+	38, // 60: server.rtc.RtcService.GetSignalInvitationRecords:input_type -> server.rtc.GetSignalInvitationRecordsReq
+	40, // 61: server.rtc.RtcService.DeleteSignalRecords:input_type -> server.rtc.DeleteSignalRecordsReq
+	28, // 62: server.rtc.RtcService.SignalMessageAssemble:output_type -> server.rtc.SignalMessageAssembleResp
+	22, // 63: server.rtc.RtcService.SignalGetRoomByGroupID:output_type -> server.rtc.SignalGetRoomByGroupIDResp
+	26, // 64: server.rtc.RtcService.SignalGetTokenByRoomID:output_type -> server.rtc.SignalGetTokenByRoomIDResp
+	30, // 65: server.rtc.RtcService.SignalGetRooms:output_type -> server.rtc.SignalGetRoomsResp
+	32, // 66: server.rtc.RtcService.GetSignalInvitationInfo:output_type -> server.rtc.GetSignalInvitationInfoResp
+	34, // 67: server.rtc.RtcService.GetSignalInvitationInfoStartApp:output_type -> server.rtc.GetSignalInvitationInfoStartAppResp
+	5,  // 68: server.rtc.RtcService.SignalSendCustomSignal:output_type -> server.rtc.SignalSendCustomSignalResp
+	39, // 69: server.rtc.RtcService.GetSignalInvitationRecords:output_type -> server.rtc.GetSignalInvitationRecordsResp
+	41, // 70: server.rtc.RtcService.DeleteSignalRecords:output_type -> server.rtc.DeleteSignalRecordsResp
 	62, // [62:71] is the sub-list for method output_type
 	53, // [53:62] is the sub-list for method input_type
 	53, // [53:53] is the sub-list for extension type_name

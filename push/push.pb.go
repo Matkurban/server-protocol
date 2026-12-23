@@ -210,10 +210,10 @@ var File_push_push_proto protoreflect.FileDescriptor
 
 const file_push_push_proto_rawDesc = "" +
 	"\n" +
-	"\x0fpush/push.proto\x12\vopenim.push\x1a\x11sdkws/sdkws.proto\"\x7f\n" +
+	"\x0fpush/push.proto\x12\vserver.push\x1a\x11sdkws/sdkws.proto\"\x7f\n" +
 	"\n" +
 	"PushMsgReq\x12/\n" +
-	"\amsgData\x18\x01 \x01(\v2\x15.openim.sdkws.MsgDataR\amsgData\x12&\n" +
+	"\amsgData\x18\x01 \x01(\v2\x15.server.sdkws.MsgDataR\amsgData\x12&\n" +
 	"\x0econversationID\x18\x02 \x01(\tR\x0econversationID\x12\x18\n" +
 	"\auserIDs\x18\x03 \x03(\tR\auserIDs\"\r\n" +
 	"\vPushMsgResp\"M\n" +
@@ -224,8 +224,8 @@ const file_push_push_proto_rawDesc = "" +
 	"platformID\"\x16\n" +
 	"\x14DelUserPushTokenResp2\xa7\x01\n" +
 	"\x0ePushMsgService\x12<\n" +
-	"\aPushMsg\x12\x17.openim.push.PushMsgReq\x1a\x18.openim.push.PushMsgResp\x12W\n" +
-	"\x10DelUserPushToken\x12 .openim.push.DelUserPushTokenReq\x1a!.openim.push.DelUserPushTokenRespB+Z)github.com/Matkurban/server-protocol/pushb\x06proto3"
+	"\aPushMsg\x12\x17.server.push.PushMsgReq\x1a\x18.server.push.PushMsgResp\x12W\n" +
+	"\x10DelUserPushToken\x12 .server.push.DelUserPushTokenReq\x1a!.server.push.DelUserPushTokenRespB+Z)github.com/Matkurban/server-protocol/pushb\x06proto3"
 
 var (
 	file_push_push_proto_rawDescOnce sync.Once
@@ -241,18 +241,18 @@ func file_push_push_proto_rawDescGZIP() []byte {
 
 var file_push_push_proto_msgTypes = make([]protoimpl.MessageInfo, 4)
 var file_push_push_proto_goTypes = []any{
-	(*PushMsgReq)(nil),           // 0: openim.push.PushMsgReq
-	(*PushMsgResp)(nil),          // 1: openim.push.PushMsgResp
-	(*DelUserPushTokenReq)(nil),  // 2: openim.push.DelUserPushTokenReq
-	(*DelUserPushTokenResp)(nil), // 3: openim.push.DelUserPushTokenResp
-	(*sdkws.MsgData)(nil),        // 4: openim.sdkws.MsgData
+	(*PushMsgReq)(nil),           // 0: server.push.PushMsgReq
+	(*PushMsgResp)(nil),          // 1: server.push.PushMsgResp
+	(*DelUserPushTokenReq)(nil),  // 2: server.push.DelUserPushTokenReq
+	(*DelUserPushTokenResp)(nil), // 3: server.push.DelUserPushTokenResp
+	(*sdkws.MsgData)(nil),        // 4: server.sdkws.MsgData
 }
 var file_push_push_proto_depIdxs = []int32{
-	4, // 0: openim.push.PushMsgReq.msgData:type_name -> openim.sdkws.MsgData
-	0, // 1: openim.push.PushMsgService.PushMsg:input_type -> openim.push.PushMsgReq
-	2, // 2: openim.push.PushMsgService.DelUserPushToken:input_type -> openim.push.DelUserPushTokenReq
-	1, // 3: openim.push.PushMsgService.PushMsg:output_type -> openim.push.PushMsgResp
-	3, // 4: openim.push.PushMsgService.DelUserPushToken:output_type -> openim.push.DelUserPushTokenResp
+	4, // 0: server.push.PushMsgReq.msgData:type_name -> server.sdkws.MsgData
+	0, // 1: server.push.PushMsgService.PushMsg:input_type -> server.push.PushMsgReq
+	2, // 2: server.push.PushMsgService.DelUserPushToken:input_type -> server.push.DelUserPushTokenReq
+	1, // 3: server.push.PushMsgService.PushMsg:output_type -> server.push.PushMsgResp
+	3, // 4: server.push.PushMsgService.DelUserPushToken:output_type -> server.push.DelUserPushTokenResp
 	3, // [3:5] is the sub-list for method output_type
 	1, // [1:3] is the sub-list for method input_type
 	1, // [1:1] is the sub-list for extension type_name
