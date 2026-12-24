@@ -4604,6 +4604,166 @@ func (x *ModifyMessageResp) GetModifiedCount() int64 {
 	return 0
 }
 
+type SendBusinessNotificationReq struct {
+	state            protoimpl.MessageState `protogen:"open.v1"`
+	Key              string                 `protobuf:"bytes,1,opt,name=key,proto3" json:"key"`
+	Data             string                 `protobuf:"bytes,2,opt,name=data,proto3" json:"data"`
+	SendUserID       string                 `protobuf:"bytes,3,opt,name=sendUserID,proto3" json:"sendUserID"`
+	RecvUserID       string                 `protobuf:"bytes,4,opt,name=recvUserID,proto3" json:"recvUserID"`
+	RecvGroupID      string                 `protobuf:"bytes,5,opt,name=recvGroupID,proto3" json:"recvGroupID"`
+	SendMsg          bool                   `protobuf:"varint,6,opt,name=sendMsg,proto3" json:"sendMsg"`
+	ReliabilityLevel *int32                 `protobuf:"varint,7,opt,name=reliabilityLevel,proto3,oneof" json:"reliabilityLevel"`
+	RecvUserIDs      []string               `protobuf:"bytes,8,rep,name=recvUserIDs,proto3" json:"recvUserIDs"`
+	unknownFields    protoimpl.UnknownFields
+	sizeCache        protoimpl.SizeCache
+}
+
+func (x *SendBusinessNotificationReq) Reset() {
+	*x = SendBusinessNotificationReq{}
+	mi := &file_msg_msg_proto_msgTypes[87]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *SendBusinessNotificationReq) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*SendBusinessNotificationReq) ProtoMessage() {}
+
+func (x *SendBusinessNotificationReq) ProtoReflect() protoreflect.Message {
+	mi := &file_msg_msg_proto_msgTypes[87]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use SendBusinessNotificationReq.ProtoReflect.Descriptor instead.
+func (*SendBusinessNotificationReq) Descriptor() ([]byte, []int) {
+	return file_msg_msg_proto_rawDescGZIP(), []int{87}
+}
+
+func (x *SendBusinessNotificationReq) GetKey() string {
+	if x != nil {
+		return x.Key
+	}
+	return ""
+}
+
+func (x *SendBusinessNotificationReq) GetData() string {
+	if x != nil {
+		return x.Data
+	}
+	return ""
+}
+
+func (x *SendBusinessNotificationReq) GetSendUserID() string {
+	if x != nil {
+		return x.SendUserID
+	}
+	return ""
+}
+
+func (x *SendBusinessNotificationReq) GetRecvUserID() string {
+	if x != nil {
+		return x.RecvUserID
+	}
+	return ""
+}
+
+func (x *SendBusinessNotificationReq) GetRecvGroupID() string {
+	if x != nil {
+		return x.RecvGroupID
+	}
+	return ""
+}
+
+func (x *SendBusinessNotificationReq) GetSendMsg() bool {
+	if x != nil {
+		return x.SendMsg
+	}
+	return false
+}
+
+func (x *SendBusinessNotificationReq) GetReliabilityLevel() int32 {
+	if x != nil && x.ReliabilityLevel != nil {
+		return *x.ReliabilityLevel
+	}
+	return 0
+}
+
+func (x *SendBusinessNotificationReq) GetRecvUserIDs() []string {
+	if x != nil {
+		return x.RecvUserIDs
+	}
+	return nil
+}
+
+type SendBusinessNotificationResp struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	ServerMsgID   string                 `protobuf:"bytes,1,opt,name=serverMsgID,proto3" json:"serverMsgID"`
+	ClientMsgID   string                 `protobuf:"bytes,2,opt,name=clientMsgID,proto3" json:"clientMsgID"`
+	SendTime      int64                  `protobuf:"varint,3,opt,name=sendTime,proto3" json:"sendTime"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *SendBusinessNotificationResp) Reset() {
+	*x = SendBusinessNotificationResp{}
+	mi := &file_msg_msg_proto_msgTypes[88]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *SendBusinessNotificationResp) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*SendBusinessNotificationResp) ProtoMessage() {}
+
+func (x *SendBusinessNotificationResp) ProtoReflect() protoreflect.Message {
+	mi := &file_msg_msg_proto_msgTypes[88]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use SendBusinessNotificationResp.ProtoReflect.Descriptor instead.
+func (*SendBusinessNotificationResp) Descriptor() ([]byte, []int) {
+	return file_msg_msg_proto_rawDescGZIP(), []int{88}
+}
+
+func (x *SendBusinessNotificationResp) GetServerMsgID() string {
+	if x != nil {
+		return x.ServerMsgID
+	}
+	return ""
+}
+
+func (x *SendBusinessNotificationResp) GetClientMsgID() string {
+	if x != nil {
+		return x.ClientMsgID
+	}
+	return ""
+}
+
+func (x *SendBusinessNotificationResp) GetSendTime() int64 {
+	if x != nil {
+		return x.SendTime
+	}
+	return 0
+}
+
 var File_msg_msg_proto protoreflect.FileDescriptor
 
 const file_msg_msg_proto_rawDesc = "" +
@@ -4940,7 +5100,25 @@ const file_msg_msg_proto_rawDesc = "" +
 	"oldContent\"]\n" +
 	"\x11ModifyMessageResp\x12\"\n" +
 	"\fmodifiedTime\x18\x01 \x01(\x03R\fmodifiedTime\x12$\n" +
-	"\rmodifiedCount\x18\x02 \x01(\x03R\rmodifiedCount2\xf5\x18\n" +
+	"\rmodifiedCount\x18\x02 \x01(\x03R\rmodifiedCount\"\xa7\x02\n" +
+	"\x1bSendBusinessNotificationReq\x12\x10\n" +
+	"\x03key\x18\x01 \x01(\tR\x03key\x12\x12\n" +
+	"\x04data\x18\x02 \x01(\tR\x04data\x12\x1e\n" +
+	"\n" +
+	"sendUserID\x18\x03 \x01(\tR\n" +
+	"sendUserID\x12\x1e\n" +
+	"\n" +
+	"recvUserID\x18\x04 \x01(\tR\n" +
+	"recvUserID\x12 \n" +
+	"\vrecvGroupID\x18\x05 \x01(\tR\vrecvGroupID\x12\x18\n" +
+	"\asendMsg\x18\x06 \x01(\bR\asendMsg\x12/\n" +
+	"\x10reliabilityLevel\x18\a \x01(\x05H\x00R\x10reliabilityLevel\x88\x01\x01\x12 \n" +
+	"\vrecvUserIDs\x18\b \x03(\tR\vrecvUserIDsB\x13\n" +
+	"\x11_reliabilityLevel\"~\n" +
+	"\x1cSendBusinessNotificationResp\x12 \n" +
+	"\vserverMsgID\x18\x01 \x01(\tR\vserverMsgID\x12 \n" +
+	"\vclientMsgID\x18\x02 \x01(\tR\vclientMsgID\x12\x1a\n" +
+	"\bsendTime\x18\x03 \x01(\x03R\bsendTime2\xe4\x19\n" +
 	"\x03msg\x12D\n" +
 	"\tGetMaxSeq\x12\x1a.server.sdkws.GetMaxSeqReq\x1a\x1b.server.sdkws.GetMaxSeqResp\x12A\n" +
 	"\n" +
@@ -4979,7 +5157,8 @@ const file_msg_msg_proto_rawDesc = "" +
 	"\x0eGetLastMessage\x12\x1d.server.msg.GetLastMessageReq\x1a\x1e.server.msg.GetLastMessageResp\x12R\n" +
 	"\x0fAppendStreamMsg\x12\x1e.server.msg.AppendStreamMsgReq\x1a\x1f.server.msg.AppendStreamMsgResp\x12I\n" +
 	"\fGetStreamMsg\x12\x1b.server.msg.GetStreamMsgReq\x1a\x1c.server.msg.GetStreamMsgResp\x12L\n" +
-	"\rModifyMessage\x12\x1c.server.msg.ModifyMessageReq\x1a\x1d.server.msg.ModifyMessageRespB*Z(github.com/Matkurban/server-protocol/msgb\x06proto3"
+	"\rModifyMessage\x12\x1c.server.msg.ModifyMessageReq\x1a\x1d.server.msg.ModifyMessageResp\x12m\n" +
+	"\x18SendBusinessNotification\x12'.server.msg.SendBusinessNotificationReq\x1a(.server.msg.SendBusinessNotificationRespB*Z(github.com/Matkurban/server-protocol/msgb\x06proto3"
 
 var (
 	file_msg_msg_proto_rawDescOnce sync.Once
@@ -4993,7 +5172,7 @@ func file_msg_msg_proto_rawDescGZIP() []byte {
 	return file_msg_msg_proto_rawDescData
 }
 
-var file_msg_msg_proto_msgTypes = make([]protoimpl.MessageInfo, 96)
+var file_msg_msg_proto_msgTypes = make([]protoimpl.MessageInfo, 98)
 var file_msg_msg_proto_goTypes = []any{
 	(*MsgDataToMQ)(nil),                          // 0: server.msg.MsgDataToMQ
 	(*MsgDataToDB)(nil),                          // 1: server.msg.MsgDataToDB
@@ -5082,75 +5261,77 @@ var file_msg_msg_proto_goTypes = []any{
 	(*GetStreamMsgResp)(nil),                     // 84: server.msg.GetStreamMsgResp
 	(*ModifyMessageReq)(nil),                     // 85: server.msg.ModifyMessageReq
 	(*ModifyMessageResp)(nil),                    // 86: server.msg.ModifyMessageResp
-	nil,                                          // 87: server.msg.SeqsInfoResp.MaxSeqsEntry
-	nil,                                          // 88: server.msg.GetMsgByConversationIDsReq.MaxSeqsEntry
-	nil,                                          // 89: server.msg.GetMsgByConversationIDsResp.MsgDatasEntry
-	nil,                                          // 90: server.msg.GetConversationsHasReadAndMaxSeqResp.SeqsEntry
-	nil,                                          // 91: server.msg.GetActiveUserResp.DateCountEntry
-	nil,                                          // 92: server.msg.GetActiveGroupResp.DateCountEntry
-	nil,                                          // 93: server.msg.GetSeqMessageResp.MsgsEntry
-	nil,                                          // 94: server.msg.GetSeqMessageResp.NotificationMsgsEntry
-	nil,                                          // 95: server.msg.GetLastMessageResp.MsgsEntry
-	(*sdkws.MsgData)(nil),                        // 96: server.sdkws.MsgData
-	(*sdkws.RequestPagination)(nil),              // 97: server.sdkws.RequestPagination
-	(*sdkws.UserInfo)(nil),                       // 98: server.sdkws.UserInfo
-	(*sdkws.GroupInfo)(nil),                      // 99: server.sdkws.GroupInfo
-	(*conversation.Conversation)(nil),            // 100: server.conversation.Conversation
-	(sdkws.PullOrder)(0),                         // 101: server.sdkws.PullOrder
-	(*sdkws.PullMsgs)(nil),                       // 102: server.sdkws.PullMsgs
-	(*sdkws.GetMaxSeqReq)(nil),                   // 103: server.sdkws.GetMaxSeqReq
-	(*sdkws.PullMessageBySeqsReq)(nil),           // 104: server.sdkws.PullMessageBySeqsReq
-	(*sdkws.GetMaxSeqResp)(nil),                  // 105: server.sdkws.GetMaxSeqResp
-	(*sdkws.PullMessageBySeqsResp)(nil),          // 106: server.sdkws.PullMessageBySeqsResp
+	(*SendBusinessNotificationReq)(nil),          // 87: server.msg.SendBusinessNotificationReq
+	(*SendBusinessNotificationResp)(nil),         // 88: server.msg.SendBusinessNotificationResp
+	nil,                                          // 89: server.msg.SeqsInfoResp.MaxSeqsEntry
+	nil,                                          // 90: server.msg.GetMsgByConversationIDsReq.MaxSeqsEntry
+	nil,                                          // 91: server.msg.GetMsgByConversationIDsResp.MsgDatasEntry
+	nil,                                          // 92: server.msg.GetConversationsHasReadAndMaxSeqResp.SeqsEntry
+	nil,                                          // 93: server.msg.GetActiveUserResp.DateCountEntry
+	nil,                                          // 94: server.msg.GetActiveGroupResp.DateCountEntry
+	nil,                                          // 95: server.msg.GetSeqMessageResp.MsgsEntry
+	nil,                                          // 96: server.msg.GetSeqMessageResp.NotificationMsgsEntry
+	nil,                                          // 97: server.msg.GetLastMessageResp.MsgsEntry
+	(*sdkws.MsgData)(nil),                        // 98: server.sdkws.MsgData
+	(*sdkws.RequestPagination)(nil),              // 99: server.sdkws.RequestPagination
+	(*sdkws.UserInfo)(nil),                       // 100: server.sdkws.UserInfo
+	(*sdkws.GroupInfo)(nil),                      // 101: server.sdkws.GroupInfo
+	(*conversation.Conversation)(nil),            // 102: server.conversation.Conversation
+	(sdkws.PullOrder)(0),                         // 103: server.sdkws.PullOrder
+	(*sdkws.PullMsgs)(nil),                       // 104: server.sdkws.PullMsgs
+	(*sdkws.GetMaxSeqReq)(nil),                   // 105: server.sdkws.GetMaxSeqReq
+	(*sdkws.PullMessageBySeqsReq)(nil),           // 106: server.sdkws.PullMessageBySeqsReq
+	(*sdkws.GetMaxSeqResp)(nil),                  // 107: server.sdkws.GetMaxSeqResp
+	(*sdkws.PullMessageBySeqsResp)(nil),          // 108: server.sdkws.PullMessageBySeqsResp
 }
 var file_msg_msg_proto_depIdxs = []int32{
-	96,  // 0: server.msg.MsgDataToMQ.msgData:type_name -> server.sdkws.MsgData
-	96,  // 1: server.msg.MsgDataToDB.msgData:type_name -> server.sdkws.MsgData
-	96,  // 2: server.msg.PushMsgDataToMQ.msgData:type_name -> server.sdkws.MsgData
-	96,  // 3: server.msg.MsgDataToMongoByMQ.msgData:type_name -> server.sdkws.MsgData
-	96,  // 4: server.msg.SendMsgReq.msgData:type_name -> server.sdkws.MsgData
-	96,  // 5: server.msg.SendMsgResp.modify:type_name -> server.sdkws.MsgData
-	96,  // 6: server.msg.SendSimpleMsgReq.msgData:type_name -> server.sdkws.MsgData
-	96,  // 7: server.msg.SendSimpleMsgResp.modify:type_name -> server.sdkws.MsgData
-	96,  // 8: server.msg.MsgDataToModifyByMQ.messages:type_name -> server.sdkws.MsgData
+	98,  // 0: server.msg.MsgDataToMQ.msgData:type_name -> server.sdkws.MsgData
+	98,  // 1: server.msg.MsgDataToDB.msgData:type_name -> server.sdkws.MsgData
+	98,  // 2: server.msg.PushMsgDataToMQ.msgData:type_name -> server.sdkws.MsgData
+	98,  // 3: server.msg.MsgDataToMongoByMQ.msgData:type_name -> server.sdkws.MsgData
+	98,  // 4: server.msg.SendMsgReq.msgData:type_name -> server.sdkws.MsgData
+	98,  // 5: server.msg.SendMsgResp.modify:type_name -> server.sdkws.MsgData
+	98,  // 6: server.msg.SendSimpleMsgReq.msgData:type_name -> server.sdkws.MsgData
+	98,  // 7: server.msg.SendSimpleMsgResp.modify:type_name -> server.sdkws.MsgData
+	98,  // 8: server.msg.MsgDataToModifyByMQ.messages:type_name -> server.sdkws.MsgData
 	25,  // 9: server.msg.ClearConversationsMsgReq.deleteSyncOpt:type_name -> server.msg.DeleteSyncOpt
 	25,  // 10: server.msg.UserClearAllMsgReq.deleteSyncOpt:type_name -> server.msg.DeleteSyncOpt
 	25,  // 11: server.msg.DeleteMsgsReq.deleteSyncOpt:type_name -> server.msg.DeleteSyncOpt
-	87,  // 12: server.msg.SeqsInfoResp.maxSeqs:type_name -> server.msg.SeqsInfoResp.MaxSeqsEntry
-	88,  // 13: server.msg.GetMsgByConversationIDsReq.maxSeqs:type_name -> server.msg.GetMsgByConversationIDsReq.MaxSeqsEntry
-	89,  // 14: server.msg.GetMsgByConversationIDsResp.msgDatas:type_name -> server.msg.GetMsgByConversationIDsResp.MsgDatasEntry
-	90,  // 15: server.msg.GetConversationsHasReadAndMaxSeqResp.seqs:type_name -> server.msg.GetConversationsHasReadAndMaxSeqResp.SeqsEntry
-	97,  // 16: server.msg.GetActiveUserReq.pagination:type_name -> server.sdkws.RequestPagination
-	98,  // 17: server.msg.ActiveUser.user:type_name -> server.sdkws.UserInfo
-	91,  // 18: server.msg.GetActiveUserResp.dateCount:type_name -> server.msg.GetActiveUserResp.DateCountEntry
+	89,  // 12: server.msg.SeqsInfoResp.maxSeqs:type_name -> server.msg.SeqsInfoResp.MaxSeqsEntry
+	90,  // 13: server.msg.GetMsgByConversationIDsReq.maxSeqs:type_name -> server.msg.GetMsgByConversationIDsReq.MaxSeqsEntry
+	91,  // 14: server.msg.GetMsgByConversationIDsResp.msgDatas:type_name -> server.msg.GetMsgByConversationIDsResp.MsgDatasEntry
+	92,  // 15: server.msg.GetConversationsHasReadAndMaxSeqResp.seqs:type_name -> server.msg.GetConversationsHasReadAndMaxSeqResp.SeqsEntry
+	99,  // 16: server.msg.GetActiveUserReq.pagination:type_name -> server.sdkws.RequestPagination
+	100, // 17: server.msg.ActiveUser.user:type_name -> server.sdkws.UserInfo
+	93,  // 18: server.msg.GetActiveUserResp.dateCount:type_name -> server.msg.GetActiveUserResp.DateCountEntry
 	47,  // 19: server.msg.GetActiveUserResp.users:type_name -> server.msg.ActiveUser
-	97,  // 20: server.msg.GetActiveGroupReq.pagination:type_name -> server.sdkws.RequestPagination
-	99,  // 21: server.msg.ActiveGroup.group:type_name -> server.sdkws.GroupInfo
-	92,  // 22: server.msg.GetActiveGroupResp.dateCount:type_name -> server.msg.GetActiveGroupResp.DateCountEntry
+	99,  // 20: server.msg.GetActiveGroupReq.pagination:type_name -> server.sdkws.RequestPagination
+	101, // 21: server.msg.ActiveGroup.group:type_name -> server.sdkws.GroupInfo
+	94,  // 22: server.msg.GetActiveGroupResp.dateCount:type_name -> server.msg.GetActiveGroupResp.DateCountEntry
 	50,  // 23: server.msg.GetActiveGroupResp.groups:type_name -> server.msg.ActiveGroup
-	97,  // 24: server.msg.SearchMessageReq.pagination:type_name -> server.sdkws.RequestPagination
+	99,  // 24: server.msg.SearchMessageReq.pagination:type_name -> server.sdkws.RequestPagination
 	56,  // 25: server.msg.SearchChatLog.chatLog:type_name -> server.msg.ChatLog
-	96,  // 26: server.msg.SearchedMsgData.msgData:type_name -> server.sdkws.MsgData
+	98,  // 26: server.msg.SearchedMsgData.msgData:type_name -> server.sdkws.MsgData
 	53,  // 27: server.msg.SearchMessageResp.chatLogs:type_name -> server.msg.SearchChatLog
-	96,  // 28: server.msg.batchSendMessageReq.msgData:type_name -> server.sdkws.MsgData
-	100, // 29: server.msg.ClearMsgReq.conversations:type_name -> server.conversation.Conversation
+	98,  // 28: server.msg.batchSendMessageReq.msgData:type_name -> server.sdkws.MsgData
+	102, // 29: server.msg.ClearMsgReq.conversations:type_name -> server.conversation.Conversation
 	67,  // 30: server.msg.GetSeqMessageReq.conversations:type_name -> server.msg.ConversationSeqs
-	101, // 31: server.msg.GetSeqMessageReq.order:type_name -> server.sdkws.PullOrder
-	93,  // 32: server.msg.GetSeqMessageResp.msgs:type_name -> server.msg.GetSeqMessageResp.MsgsEntry
-	94,  // 33: server.msg.GetSeqMessageResp.notificationMsgs:type_name -> server.msg.GetSeqMessageResp.NotificationMsgsEntry
+	103, // 31: server.msg.GetSeqMessageReq.order:type_name -> server.sdkws.PullOrder
+	95,  // 32: server.msg.GetSeqMessageResp.msgs:type_name -> server.msg.GetSeqMessageResp.MsgsEntry
+	96,  // 33: server.msg.GetSeqMessageResp.notificationMsgs:type_name -> server.msg.GetSeqMessageResp.NotificationMsgsEntry
 	71,  // 34: server.msg.GetActiveConversationResp.conversations:type_name -> server.msg.ActiveConversation
-	95,  // 35: server.msg.GetLastMessageResp.msgs:type_name -> server.msg.GetLastMessageResp.MsgsEntry
-	96,  // 36: server.msg.GetMsgByConversationIDsResp.MsgDatasEntry.value:type_name -> server.sdkws.MsgData
+	97,  // 35: server.msg.GetLastMessageResp.msgs:type_name -> server.msg.GetLastMessageResp.MsgsEntry
+	98,  // 36: server.msg.GetMsgByConversationIDsResp.MsgDatasEntry.value:type_name -> server.sdkws.MsgData
 	44,  // 37: server.msg.GetConversationsHasReadAndMaxSeqResp.SeqsEntry.value:type_name -> server.msg.Seqs
-	102, // 38: server.msg.GetSeqMessageResp.MsgsEntry.value:type_name -> server.sdkws.PullMsgs
-	102, // 39: server.msg.GetSeqMessageResp.NotificationMsgsEntry.value:type_name -> server.sdkws.PullMsgs
-	96,  // 40: server.msg.GetLastMessageResp.MsgsEntry.value:type_name -> server.sdkws.MsgData
-	103, // 41: server.msg.msg.GetMaxSeq:input_type -> server.sdkws.GetMaxSeqReq
+	104, // 38: server.msg.GetSeqMessageResp.MsgsEntry.value:type_name -> server.sdkws.PullMsgs
+	104, // 39: server.msg.GetSeqMessageResp.NotificationMsgsEntry.value:type_name -> server.sdkws.PullMsgs
+	98,  // 40: server.msg.GetLastMessageResp.MsgsEntry.value:type_name -> server.sdkws.MsgData
+	105, // 41: server.msg.msg.GetMaxSeq:input_type -> server.sdkws.GetMaxSeqReq
 	36,  // 42: server.msg.msg.GetMaxSeqs:input_type -> server.msg.GetMaxSeqsReq
 	37,  // 43: server.msg.msg.GetHasReadSeqs:input_type -> server.msg.GetHasReadSeqsReq
 	39,  // 44: server.msg.msg.GetMsgByConversationIDs:input_type -> server.msg.GetMsgByConversationIDsReq
 	41,  // 45: server.msg.msg.GetConversationMaxSeq:input_type -> server.msg.GetConversationMaxSeqReq
-	104, // 46: server.msg.msg.PullMessageBySeqs:input_type -> server.sdkws.PullMessageBySeqsReq
+	106, // 46: server.msg.msg.PullMessageBySeqs:input_type -> server.sdkws.PullMessageBySeqsReq
 	68,  // 47: server.msg.msg.GetSeqMessage:input_type -> server.msg.GetSeqMessageReq
 	52,  // 48: server.msg.msg.SearchMessage:input_type -> server.msg.SearchMessageReq
 	6,   // 49: server.msg.msg.SendMsg:input_type -> server.msg.SendMsgReq
@@ -5181,44 +5362,46 @@ var file_msg_msg_proto_depIdxs = []int32{
 	81,  // 74: server.msg.msg.AppendStreamMsg:input_type -> server.msg.AppendStreamMsgReq
 	83,  // 75: server.msg.msg.GetStreamMsg:input_type -> server.msg.GetStreamMsgReq
 	85,  // 76: server.msg.msg.ModifyMessage:input_type -> server.msg.ModifyMessageReq
-	105, // 77: server.msg.msg.GetMaxSeq:output_type -> server.sdkws.GetMaxSeqResp
-	38,  // 78: server.msg.msg.GetMaxSeqs:output_type -> server.msg.SeqsInfoResp
-	38,  // 79: server.msg.msg.GetHasReadSeqs:output_type -> server.msg.SeqsInfoResp
-	40,  // 80: server.msg.msg.GetMsgByConversationIDs:output_type -> server.msg.GetMsgByConversationIDsResp
-	42,  // 81: server.msg.msg.GetConversationMaxSeq:output_type -> server.msg.GetConversationMaxSeqResp
-	106, // 82: server.msg.msg.PullMessageBySeqs:output_type -> server.sdkws.PullMessageBySeqsResp
-	69,  // 83: server.msg.msg.GetSeqMessage:output_type -> server.msg.GetSeqMessageResp
-	55,  // 84: server.msg.msg.SearchMessage:output_type -> server.msg.SearchMessageResp
-	7,   // 85: server.msg.msg.SendMsg:output_type -> server.msg.SendMsgResp
-	9,   // 86: server.msg.msg.SendSimpleMsg:output_type -> server.msg.SendSimpleMsgResp
-	66,  // 87: server.msg.msg.SetUserConversationsMinSeq:output_type -> server.msg.SetUserConversationsMinSeqResp
-	27,  // 88: server.msg.msg.ClearConversationsMsg:output_type -> server.msg.ClearConversationsMsgResp
-	29,  // 89: server.msg.msg.UserClearAllMsg:output_type -> server.msg.UserClearAllMsgResp
-	31,  // 90: server.msg.msg.DeleteMsgs:output_type -> server.msg.DeleteMsgsResp
-	35,  // 91: server.msg.msg.DeleteMsgPhysicalBySeq:output_type -> server.msg.DeleteMsgPhysicalBySeqResp
-	33,  // 92: server.msg.msg.DeleteMsgPhysical:output_type -> server.msg.DeleteMsgPhysicalResp
-	11,  // 93: server.msg.msg.SetSendMsgStatus:output_type -> server.msg.SetSendMsgStatusResp
-	13,  // 94: server.msg.msg.GetSendMsgStatus:output_type -> server.msg.GetSendMsgStatusResp
-	18,  // 95: server.msg.msg.RevokeMsg:output_type -> server.msg.RevokeMsgResp
-	20,  // 96: server.msg.msg.MarkMsgsAsRead:output_type -> server.msg.MarkMsgsAsReadResp
-	22,  // 97: server.msg.msg.MarkConversationAsRead:output_type -> server.msg.MarkConversationAsReadResp
-	24,  // 98: server.msg.msg.SetConversationHasReadSeq:output_type -> server.msg.SetConversationHasReadSeqResp
-	45,  // 99: server.msg.msg.GetConversationsHasReadAndMaxSeq:output_type -> server.msg.GetConversationsHasReadAndMaxSeqResp
-	48,  // 100: server.msg.msg.GetActiveUser:output_type -> server.msg.GetActiveUserResp
-	51,  // 101: server.msg.msg.GetActiveGroup:output_type -> server.msg.GetActiveGroupResp
-	60,  // 102: server.msg.msg.GetServerTime:output_type -> server.msg.GetServerTimeResp
-	62,  // 103: server.msg.msg.ClearMsg:output_type -> server.msg.ClearMsgResp
-	64,  // 104: server.msg.msg.DestructMsgs:output_type -> server.msg.DestructMsgsResp
-	72,  // 105: server.msg.msg.GetActiveConversation:output_type -> server.msg.GetActiveConversationResp
-	74,  // 106: server.msg.msg.SetUserConversationMaxSeq:output_type -> server.msg.SetUserConversationMaxSeqResp
-	76,  // 107: server.msg.msg.SetUserConversationMinSeq:output_type -> server.msg.SetUserConversationMinSeqResp
-	78,  // 108: server.msg.msg.GetLastMessageSeqByTime:output_type -> server.msg.GetLastMessageSeqByTimeResp
-	80,  // 109: server.msg.msg.GetLastMessage:output_type -> server.msg.GetLastMessageResp
-	82,  // 110: server.msg.msg.AppendStreamMsg:output_type -> server.msg.AppendStreamMsgResp
-	84,  // 111: server.msg.msg.GetStreamMsg:output_type -> server.msg.GetStreamMsgResp
-	86,  // 112: server.msg.msg.ModifyMessage:output_type -> server.msg.ModifyMessageResp
-	77,  // [77:113] is the sub-list for method output_type
-	41,  // [41:77] is the sub-list for method input_type
+	87,  // 77: server.msg.msg.SendBusinessNotification:input_type -> server.msg.SendBusinessNotificationReq
+	107, // 78: server.msg.msg.GetMaxSeq:output_type -> server.sdkws.GetMaxSeqResp
+	38,  // 79: server.msg.msg.GetMaxSeqs:output_type -> server.msg.SeqsInfoResp
+	38,  // 80: server.msg.msg.GetHasReadSeqs:output_type -> server.msg.SeqsInfoResp
+	40,  // 81: server.msg.msg.GetMsgByConversationIDs:output_type -> server.msg.GetMsgByConversationIDsResp
+	42,  // 82: server.msg.msg.GetConversationMaxSeq:output_type -> server.msg.GetConversationMaxSeqResp
+	108, // 83: server.msg.msg.PullMessageBySeqs:output_type -> server.sdkws.PullMessageBySeqsResp
+	69,  // 84: server.msg.msg.GetSeqMessage:output_type -> server.msg.GetSeqMessageResp
+	55,  // 85: server.msg.msg.SearchMessage:output_type -> server.msg.SearchMessageResp
+	7,   // 86: server.msg.msg.SendMsg:output_type -> server.msg.SendMsgResp
+	9,   // 87: server.msg.msg.SendSimpleMsg:output_type -> server.msg.SendSimpleMsgResp
+	66,  // 88: server.msg.msg.SetUserConversationsMinSeq:output_type -> server.msg.SetUserConversationsMinSeqResp
+	27,  // 89: server.msg.msg.ClearConversationsMsg:output_type -> server.msg.ClearConversationsMsgResp
+	29,  // 90: server.msg.msg.UserClearAllMsg:output_type -> server.msg.UserClearAllMsgResp
+	31,  // 91: server.msg.msg.DeleteMsgs:output_type -> server.msg.DeleteMsgsResp
+	35,  // 92: server.msg.msg.DeleteMsgPhysicalBySeq:output_type -> server.msg.DeleteMsgPhysicalBySeqResp
+	33,  // 93: server.msg.msg.DeleteMsgPhysical:output_type -> server.msg.DeleteMsgPhysicalResp
+	11,  // 94: server.msg.msg.SetSendMsgStatus:output_type -> server.msg.SetSendMsgStatusResp
+	13,  // 95: server.msg.msg.GetSendMsgStatus:output_type -> server.msg.GetSendMsgStatusResp
+	18,  // 96: server.msg.msg.RevokeMsg:output_type -> server.msg.RevokeMsgResp
+	20,  // 97: server.msg.msg.MarkMsgsAsRead:output_type -> server.msg.MarkMsgsAsReadResp
+	22,  // 98: server.msg.msg.MarkConversationAsRead:output_type -> server.msg.MarkConversationAsReadResp
+	24,  // 99: server.msg.msg.SetConversationHasReadSeq:output_type -> server.msg.SetConversationHasReadSeqResp
+	45,  // 100: server.msg.msg.GetConversationsHasReadAndMaxSeq:output_type -> server.msg.GetConversationsHasReadAndMaxSeqResp
+	48,  // 101: server.msg.msg.GetActiveUser:output_type -> server.msg.GetActiveUserResp
+	51,  // 102: server.msg.msg.GetActiveGroup:output_type -> server.msg.GetActiveGroupResp
+	60,  // 103: server.msg.msg.GetServerTime:output_type -> server.msg.GetServerTimeResp
+	62,  // 104: server.msg.msg.ClearMsg:output_type -> server.msg.ClearMsgResp
+	64,  // 105: server.msg.msg.DestructMsgs:output_type -> server.msg.DestructMsgsResp
+	72,  // 106: server.msg.msg.GetActiveConversation:output_type -> server.msg.GetActiveConversationResp
+	74,  // 107: server.msg.msg.SetUserConversationMaxSeq:output_type -> server.msg.SetUserConversationMaxSeqResp
+	76,  // 108: server.msg.msg.SetUserConversationMinSeq:output_type -> server.msg.SetUserConversationMinSeqResp
+	78,  // 109: server.msg.msg.GetLastMessageSeqByTime:output_type -> server.msg.GetLastMessageSeqByTimeResp
+	80,  // 110: server.msg.msg.GetLastMessage:output_type -> server.msg.GetLastMessageResp
+	82,  // 111: server.msg.msg.AppendStreamMsg:output_type -> server.msg.AppendStreamMsgResp
+	84,  // 112: server.msg.msg.GetStreamMsg:output_type -> server.msg.GetStreamMsgResp
+	86,  // 113: server.msg.msg.ModifyMessage:output_type -> server.msg.ModifyMessageResp
+	88,  // 114: server.msg.msg.SendBusinessNotification:output_type -> server.msg.SendBusinessNotificationResp
+	78,  // [78:115] is the sub-list for method output_type
+	41,  // [41:78] is the sub-list for method input_type
 	41,  // [41:41] is the sub-list for extension type_name
 	41,  // [41:41] is the sub-list for extension extendee
 	0,   // [0:41] is the sub-list for field type_name
@@ -5229,13 +5412,14 @@ func file_msg_msg_proto_init() {
 	if File_msg_msg_proto != nil {
 		return
 	}
+	file_msg_msg_proto_msgTypes[87].OneofWrappers = []any{}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: unsafe.Slice(unsafe.StringData(file_msg_msg_proto_rawDesc), len(file_msg_msg_proto_rawDesc)),
 			NumEnums:      0,
-			NumMessages:   96,
+			NumMessages:   98,
 			NumExtensions: 0,
 			NumServices:   1,
 		},

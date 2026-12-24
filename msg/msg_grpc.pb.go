@@ -56,6 +56,7 @@ const (
 	Msg_AppendStreamMsg_FullMethodName                  = "/server.msg.msg/AppendStreamMsg"
 	Msg_GetStreamMsg_FullMethodName                     = "/server.msg.msg/GetStreamMsg"
 	Msg_ModifyMessage_FullMethodName                    = "/server.msg.msg/ModifyMessage"
+	Msg_SendBusinessNotification_FullMethodName         = "/server.msg.msg/SendBusinessNotification"
 )
 
 // MsgClient is the client API for Msg service.
@@ -113,6 +114,7 @@ type MsgClient interface {
 	AppendStreamMsg(ctx context.Context, in *AppendStreamMsgReq, opts ...grpc.CallOption) (*AppendStreamMsgResp, error)
 	GetStreamMsg(ctx context.Context, in *GetStreamMsgReq, opts ...grpc.CallOption) (*GetStreamMsgResp, error)
 	ModifyMessage(ctx context.Context, in *ModifyMessageReq, opts ...grpc.CallOption) (*ModifyMessageResp, error)
+	SendBusinessNotification(ctx context.Context, in *SendBusinessNotificationReq, opts ...grpc.CallOption) (*SendBusinessNotificationResp, error)
 }
 
 type msgClient struct {
@@ -483,6 +485,16 @@ func (c *msgClient) ModifyMessage(ctx context.Context, in *ModifyMessageReq, opt
 	return out, nil
 }
 
+func (c *msgClient) SendBusinessNotification(ctx context.Context, in *SendBusinessNotificationReq, opts ...grpc.CallOption) (*SendBusinessNotificationResp, error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	out := new(SendBusinessNotificationResp)
+	err := c.cc.Invoke(ctx, Msg_SendBusinessNotification_FullMethodName, in, out, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MsgServer is the server API for Msg service.
 // All implementations must embed UnimplementedMsgServer
 // for forward compatibility.
@@ -538,6 +550,7 @@ type MsgServer interface {
 	AppendStreamMsg(context.Context, *AppendStreamMsgReq) (*AppendStreamMsgResp, error)
 	GetStreamMsg(context.Context, *GetStreamMsgReq) (*GetStreamMsgResp, error)
 	ModifyMessage(context.Context, *ModifyMessageReq) (*ModifyMessageResp, error)
+	SendBusinessNotification(context.Context, *SendBusinessNotificationReq) (*SendBusinessNotificationResp, error)
 	mustEmbedUnimplementedMsgServer()
 }
 
@@ -655,6 +668,9 @@ func (UnimplementedMsgServer) GetStreamMsg(context.Context, *GetStreamMsgReq) (*
 }
 func (UnimplementedMsgServer) ModifyMessage(context.Context, *ModifyMessageReq) (*ModifyMessageResp, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ModifyMessage not implemented")
+}
+func (UnimplementedMsgServer) SendBusinessNotification(context.Context, *SendBusinessNotificationReq) (*SendBusinessNotificationResp, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SendBusinessNotification not implemented")
 }
 func (UnimplementedMsgServer) mustEmbedUnimplementedMsgServer() {}
 func (UnimplementedMsgServer) testEmbeddedByValue()             {}
@@ -1325,6 +1341,24 @@ func _Msg_ModifyMessage_Handler(srv interface{}, ctx context.Context, dec func(i
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Msg_SendBusinessNotification_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SendBusinessNotificationReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MsgServer).SendBusinessNotification(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: Msg_SendBusinessNotification_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MsgServer).SendBusinessNotification(ctx, req.(*SendBusinessNotificationReq))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Msg_ServiceDesc is the grpc.ServiceDesc for Msg service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -1475,6 +1509,10 @@ var Msg_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ModifyMessage",
 			Handler:    _Msg_ModifyMessage_Handler,
+		},
+		{
+			MethodName: "SendBusinessNotification",
+			Handler:    _Msg_SendBusinessNotification_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -3897,10 +3897,12 @@ func (x *FriendDeletedTips) GetFriendVersionID() string {
 }
 
 type BlackAddedTips struct {
-	state         protoimpl.MessageState `protogen:"open.v1"`
-	FromToUserID  *FromToUserID          `protobuf:"bytes,1,opt,name=fromToUserID,proto3" json:"fromToUserID"` //from：owner； to：black
-	unknownFields protoimpl.UnknownFields
-	sizeCache     protoimpl.SizeCache
+	state          protoimpl.MessageState `protogen:"open.v1"`
+	FromToUserID   *FromToUserID          `protobuf:"bytes,1,opt,name=fromToUserID,proto3" json:"fromToUserID"` //from：owner； to：black
+	BlackVersion   uint64                 `protobuf:"varint,2,opt,name=blackVersion,proto3" json:"blackVersion"`
+	BlackVersionID string                 `protobuf:"bytes,3,opt,name=blackVersionID,proto3" json:"blackVersionID"`
+	unknownFields  protoimpl.UnknownFields
+	sizeCache      protoimpl.SizeCache
 }
 
 func (x *BlackAddedTips) Reset() {
@@ -3940,11 +3942,27 @@ func (x *BlackAddedTips) GetFromToUserID() *FromToUserID {
 	return nil
 }
 
+func (x *BlackAddedTips) GetBlackVersion() uint64 {
+	if x != nil {
+		return x.BlackVersion
+	}
+	return 0
+}
+
+func (x *BlackAddedTips) GetBlackVersionID() string {
+	if x != nil {
+		return x.BlackVersionID
+	}
+	return ""
+}
+
 type BlackDeletedTips struct {
-	state         protoimpl.MessageState `protogen:"open.v1"`
-	FromToUserID  *FromToUserID          `protobuf:"bytes,1,opt,name=fromToUserID,proto3" json:"fromToUserID"` //from：owner； to：black
-	unknownFields protoimpl.UnknownFields
-	sizeCache     protoimpl.SizeCache
+	state          protoimpl.MessageState `protogen:"open.v1"`
+	FromToUserID   *FromToUserID          `protobuf:"bytes,1,opt,name=fromToUserID,proto3" json:"fromToUserID"` //from：owner； to：black
+	BlackVersion   uint64                 `protobuf:"varint,2,opt,name=blackVersion,proto3" json:"blackVersion"`
+	BlackVersionID string                 `protobuf:"bytes,3,opt,name=blackVersionID,proto3" json:"blackVersionID"`
+	unknownFields  protoimpl.UnknownFields
+	sizeCache      protoimpl.SizeCache
 }
 
 func (x *BlackDeletedTips) Reset() {
@@ -3982,6 +4000,20 @@ func (x *BlackDeletedTips) GetFromToUserID() *FromToUserID {
 		return x.FromToUserID
 	}
 	return nil
+}
+
+func (x *BlackDeletedTips) GetBlackVersion() uint64 {
+	if x != nil {
+		return x.BlackVersion
+	}
+	return 0
+}
+
+func (x *BlackDeletedTips) GetBlackVersionID() string {
+	if x != nil {
+		return x.BlackVersionID
+	}
+	return ""
 }
 
 type FriendInfoChangedTips struct {
@@ -5707,6 +5739,563 @@ func (x *ConversationDeleteTips) GetConversationIDs() []string {
 	return nil
 }
 
+// ////////////////////favorite/////////////////////
+type FavoriteInfo struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	FavoriteID    string                 `protobuf:"bytes,1,opt,name=favoriteID,proto3" json:"favoriteID"`
+	UserID        string                 `protobuf:"bytes,2,opt,name=userID,proto3" json:"userID"`
+	TargetType    string                 `protobuf:"bytes,3,opt,name=targetType,proto3" json:"targetType"`
+	TargetID      string                 `protobuf:"bytes,4,opt,name=targetID,proto3" json:"targetID"`
+	Data          string                 `protobuf:"bytes,5,opt,name=data,proto3" json:"data"`
+	CreateTime    int64                  `protobuf:"varint,6,opt,name=createTime,proto3" json:"createTime"`
+	UpdateTime    int64                  `protobuf:"varint,7,opt,name=updateTime,proto3" json:"updateTime"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *FavoriteInfo) Reset() {
+	*x = FavoriteInfo{}
+	mi := &file_sdkws_sdkws_proto_msgTypes[76]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *FavoriteInfo) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*FavoriteInfo) ProtoMessage() {}
+
+func (x *FavoriteInfo) ProtoReflect() protoreflect.Message {
+	mi := &file_sdkws_sdkws_proto_msgTypes[76]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use FavoriteInfo.ProtoReflect.Descriptor instead.
+func (*FavoriteInfo) Descriptor() ([]byte, []int) {
+	return file_sdkws_sdkws_proto_rawDescGZIP(), []int{76}
+}
+
+func (x *FavoriteInfo) GetFavoriteID() string {
+	if x != nil {
+		return x.FavoriteID
+	}
+	return ""
+}
+
+func (x *FavoriteInfo) GetUserID() string {
+	if x != nil {
+		return x.UserID
+	}
+	return ""
+}
+
+func (x *FavoriteInfo) GetTargetType() string {
+	if x != nil {
+		return x.TargetType
+	}
+	return ""
+}
+
+func (x *FavoriteInfo) GetTargetID() string {
+	if x != nil {
+		return x.TargetID
+	}
+	return ""
+}
+
+func (x *FavoriteInfo) GetData() string {
+	if x != nil {
+		return x.Data
+	}
+	return ""
+}
+
+func (x *FavoriteInfo) GetCreateTime() int64 {
+	if x != nil {
+		return x.CreateTime
+	}
+	return 0
+}
+
+func (x *FavoriteInfo) GetUpdateTime() int64 {
+	if x != nil {
+		return x.UpdateTime
+	}
+	return 0
+}
+
+type AddFavoriteReq struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	UserID        string                 `protobuf:"bytes,1,opt,name=userID,proto3" json:"userID"`
+	TargetType    string                 `protobuf:"bytes,2,opt,name=targetType,proto3" json:"targetType"`
+	TargetID      string                 `protobuf:"bytes,3,opt,name=targetID,proto3" json:"targetID"`
+	Data          string                 `protobuf:"bytes,4,opt,name=data,proto3" json:"data"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *AddFavoriteReq) Reset() {
+	*x = AddFavoriteReq{}
+	mi := &file_sdkws_sdkws_proto_msgTypes[77]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *AddFavoriteReq) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*AddFavoriteReq) ProtoMessage() {}
+
+func (x *AddFavoriteReq) ProtoReflect() protoreflect.Message {
+	mi := &file_sdkws_sdkws_proto_msgTypes[77]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use AddFavoriteReq.ProtoReflect.Descriptor instead.
+func (*AddFavoriteReq) Descriptor() ([]byte, []int) {
+	return file_sdkws_sdkws_proto_rawDescGZIP(), []int{77}
+}
+
+func (x *AddFavoriteReq) GetUserID() string {
+	if x != nil {
+		return x.UserID
+	}
+	return ""
+}
+
+func (x *AddFavoriteReq) GetTargetType() string {
+	if x != nil {
+		return x.TargetType
+	}
+	return ""
+}
+
+func (x *AddFavoriteReq) GetTargetID() string {
+	if x != nil {
+		return x.TargetID
+	}
+	return ""
+}
+
+func (x *AddFavoriteReq) GetData() string {
+	if x != nil {
+		return x.Data
+	}
+	return ""
+}
+
+type AddFavoriteResp struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Favorite      *FavoriteInfo          `protobuf:"bytes,1,opt,name=favorite,proto3" json:"favorite"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *AddFavoriteResp) Reset() {
+	*x = AddFavoriteResp{}
+	mi := &file_sdkws_sdkws_proto_msgTypes[78]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *AddFavoriteResp) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*AddFavoriteResp) ProtoMessage() {}
+
+func (x *AddFavoriteResp) ProtoReflect() protoreflect.Message {
+	mi := &file_sdkws_sdkws_proto_msgTypes[78]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use AddFavoriteResp.ProtoReflect.Descriptor instead.
+func (*AddFavoriteResp) Descriptor() ([]byte, []int) {
+	return file_sdkws_sdkws_proto_rawDescGZIP(), []int{78}
+}
+
+func (x *AddFavoriteResp) GetFavorite() *FavoriteInfo {
+	if x != nil {
+		return x.Favorite
+	}
+	return nil
+}
+
+type RemoveFavoriteReq struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	UserID        string                 `protobuf:"bytes,1,opt,name=userID,proto3" json:"userID"`
+	TargetType    string                 `protobuf:"bytes,2,opt,name=targetType,proto3" json:"targetType"`
+	TargetID      string                 `protobuf:"bytes,3,opt,name=targetID,proto3" json:"targetID"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *RemoveFavoriteReq) Reset() {
+	*x = RemoveFavoriteReq{}
+	mi := &file_sdkws_sdkws_proto_msgTypes[79]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *RemoveFavoriteReq) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*RemoveFavoriteReq) ProtoMessage() {}
+
+func (x *RemoveFavoriteReq) ProtoReflect() protoreflect.Message {
+	mi := &file_sdkws_sdkws_proto_msgTypes[79]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use RemoveFavoriteReq.ProtoReflect.Descriptor instead.
+func (*RemoveFavoriteReq) Descriptor() ([]byte, []int) {
+	return file_sdkws_sdkws_proto_rawDescGZIP(), []int{79}
+}
+
+func (x *RemoveFavoriteReq) GetUserID() string {
+	if x != nil {
+		return x.UserID
+	}
+	return ""
+}
+
+func (x *RemoveFavoriteReq) GetTargetType() string {
+	if x != nil {
+		return x.TargetType
+	}
+	return ""
+}
+
+func (x *RemoveFavoriteReq) GetTargetID() string {
+	if x != nil {
+		return x.TargetID
+	}
+	return ""
+}
+
+type RemoveFavoriteResp struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *RemoveFavoriteResp) Reset() {
+	*x = RemoveFavoriteResp{}
+	mi := &file_sdkws_sdkws_proto_msgTypes[80]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *RemoveFavoriteResp) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*RemoveFavoriteResp) ProtoMessage() {}
+
+func (x *RemoveFavoriteResp) ProtoReflect() protoreflect.Message {
+	mi := &file_sdkws_sdkws_proto_msgTypes[80]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use RemoveFavoriteResp.ProtoReflect.Descriptor instead.
+func (*RemoveFavoriteResp) Descriptor() ([]byte, []int) {
+	return file_sdkws_sdkws_proto_rawDescGZIP(), []int{80}
+}
+
+type ListFavoritesReq struct {
+	state           protoimpl.MessageState `protogen:"open.v1"`
+	UserID          string                 `protobuf:"bytes,1,opt,name=userID,proto3" json:"userID"`
+	PageNumber      int32                  `protobuf:"varint,2,opt,name=pageNumber,proto3" json:"pageNumber"`
+	ShowNumber      int32                  `protobuf:"varint,3,opt,name=showNumber,proto3" json:"showNumber"`
+	SinceUpdateTime int64                  `protobuf:"varint,4,opt,name=sinceUpdateTime,proto3" json:"sinceUpdateTime"`
+	Pagination      *RequestPagination     `protobuf:"bytes,5,opt,name=pagination,proto3" json:"pagination"`
+	unknownFields   protoimpl.UnknownFields
+	sizeCache       protoimpl.SizeCache
+}
+
+func (x *ListFavoritesReq) Reset() {
+	*x = ListFavoritesReq{}
+	mi := &file_sdkws_sdkws_proto_msgTypes[81]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *ListFavoritesReq) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*ListFavoritesReq) ProtoMessage() {}
+
+func (x *ListFavoritesReq) ProtoReflect() protoreflect.Message {
+	mi := &file_sdkws_sdkws_proto_msgTypes[81]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use ListFavoritesReq.ProtoReflect.Descriptor instead.
+func (*ListFavoritesReq) Descriptor() ([]byte, []int) {
+	return file_sdkws_sdkws_proto_rawDescGZIP(), []int{81}
+}
+
+func (x *ListFavoritesReq) GetUserID() string {
+	if x != nil {
+		return x.UserID
+	}
+	return ""
+}
+
+func (x *ListFavoritesReq) GetPageNumber() int32 {
+	if x != nil {
+		return x.PageNumber
+	}
+	return 0
+}
+
+func (x *ListFavoritesReq) GetShowNumber() int32 {
+	if x != nil {
+		return x.ShowNumber
+	}
+	return 0
+}
+
+func (x *ListFavoritesReq) GetSinceUpdateTime() int64 {
+	if x != nil {
+		return x.SinceUpdateTime
+	}
+	return 0
+}
+
+func (x *ListFavoritesReq) GetPagination() *RequestPagination {
+	if x != nil {
+		return x.Pagination
+	}
+	return nil
+}
+
+type ListFavoritesResp struct {
+	state          protoimpl.MessageState `protogen:"open.v1"`
+	Total          int64                  `protobuf:"varint,1,opt,name=total,proto3" json:"total"`
+	Favorites      []*FavoriteInfo        `protobuf:"bytes,2,rep,name=favorites,proto3" json:"favorites"`
+	ServerTime     int64                  `protobuf:"varint,3,opt,name=serverTime,proto3" json:"serverTime"`
+	AllFavoriteIDs []string               `protobuf:"bytes,4,rep,name=allFavoriteIDs,proto3" json:"allFavoriteIDs"`
+	unknownFields  protoimpl.UnknownFields
+	sizeCache      protoimpl.SizeCache
+}
+
+func (x *ListFavoritesResp) Reset() {
+	*x = ListFavoritesResp{}
+	mi := &file_sdkws_sdkws_proto_msgTypes[82]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *ListFavoritesResp) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*ListFavoritesResp) ProtoMessage() {}
+
+func (x *ListFavoritesResp) ProtoReflect() protoreflect.Message {
+	mi := &file_sdkws_sdkws_proto_msgTypes[82]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use ListFavoritesResp.ProtoReflect.Descriptor instead.
+func (*ListFavoritesResp) Descriptor() ([]byte, []int) {
+	return file_sdkws_sdkws_proto_rawDescGZIP(), []int{82}
+}
+
+func (x *ListFavoritesResp) GetTotal() int64 {
+	if x != nil {
+		return x.Total
+	}
+	return 0
+}
+
+func (x *ListFavoritesResp) GetFavorites() []*FavoriteInfo {
+	if x != nil {
+		return x.Favorites
+	}
+	return nil
+}
+
+func (x *ListFavoritesResp) GetServerTime() int64 {
+	if x != nil {
+		return x.ServerTime
+	}
+	return 0
+}
+
+func (x *ListFavoritesResp) GetAllFavoriteIDs() []string {
+	if x != nil {
+		return x.AllFavoriteIDs
+	}
+	return nil
+}
+
+type UpdateFavoriteReq struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	UserID        string                 `protobuf:"bytes,1,opt,name=userID,proto3" json:"userID"`
+	TargetType    string                 `protobuf:"bytes,2,opt,name=targetType,proto3" json:"targetType"`
+	TargetID      string                 `protobuf:"bytes,3,opt,name=targetID,proto3" json:"targetID"`
+	Data          string                 `protobuf:"bytes,4,opt,name=data,proto3" json:"data"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *UpdateFavoriteReq) Reset() {
+	*x = UpdateFavoriteReq{}
+	mi := &file_sdkws_sdkws_proto_msgTypes[83]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *UpdateFavoriteReq) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*UpdateFavoriteReq) ProtoMessage() {}
+
+func (x *UpdateFavoriteReq) ProtoReflect() protoreflect.Message {
+	mi := &file_sdkws_sdkws_proto_msgTypes[83]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use UpdateFavoriteReq.ProtoReflect.Descriptor instead.
+func (*UpdateFavoriteReq) Descriptor() ([]byte, []int) {
+	return file_sdkws_sdkws_proto_rawDescGZIP(), []int{83}
+}
+
+func (x *UpdateFavoriteReq) GetUserID() string {
+	if x != nil {
+		return x.UserID
+	}
+	return ""
+}
+
+func (x *UpdateFavoriteReq) GetTargetType() string {
+	if x != nil {
+		return x.TargetType
+	}
+	return ""
+}
+
+func (x *UpdateFavoriteReq) GetTargetID() string {
+	if x != nil {
+		return x.TargetID
+	}
+	return ""
+}
+
+func (x *UpdateFavoriteReq) GetData() string {
+	if x != nil {
+		return x.Data
+	}
+	return ""
+}
+
+type UpdateFavoriteResp struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Favorite      *FavoriteInfo          `protobuf:"bytes,1,opt,name=favorite,proto3" json:"favorite"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *UpdateFavoriteResp) Reset() {
+	*x = UpdateFavoriteResp{}
+	mi := &file_sdkws_sdkws_proto_msgTypes[84]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *UpdateFavoriteResp) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*UpdateFavoriteResp) ProtoMessage() {}
+
+func (x *UpdateFavoriteResp) ProtoReflect() protoreflect.Message {
+	mi := &file_sdkws_sdkws_proto_msgTypes[84]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use UpdateFavoriteResp.ProtoReflect.Descriptor instead.
+func (*UpdateFavoriteResp) Descriptor() ([]byte, []int) {
+	return file_sdkws_sdkws_proto_rawDescGZIP(), []int{84}
+}
+
+func (x *UpdateFavoriteResp) GetFavorite() *FavoriteInfo {
+	if x != nil {
+		return x.Favorite
+	}
+	return nil
+}
+
 var File_sdkws_sdkws_proto protoreflect.FileDescriptor
 
 const file_sdkws_sdkws_proto_rawDesc = "" +
@@ -6093,11 +6682,15 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"\x11FriendDeletedTips\x12>\n" +
 	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\x12$\n" +
 	"\rfriendVersion\x18\x02 \x01(\x04R\rfriendVersion\x12(\n" +
-	"\x0ffriendVersionID\x18\x03 \x01(\tR\x0ffriendVersionID\"P\n" +
+	"\x0ffriendVersionID\x18\x03 \x01(\tR\x0ffriendVersionID\"\x9c\x01\n" +
 	"\x0eBlackAddedTips\x12>\n" +
-	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\"R\n" +
+	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\x12\"\n" +
+	"\fblackVersion\x18\x02 \x01(\x04R\fblackVersion\x12&\n" +
+	"\x0eblackVersionID\x18\x03 \x01(\tR\x0eblackVersionID\"\x9e\x01\n" +
 	"\x10BlackDeletedTips\x12>\n" +
-	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\"\xd5\x01\n" +
+	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\x12\"\n" +
+	"\fblackVersion\x18\x02 \x01(\x04R\fblackVersion\x12&\n" +
+	"\x0eblackVersionID\x18\x03 \x01(\tR\x0eblackVersionID\"\xd5\x01\n" +
 	"\x15FriendInfoChangedTips\x12>\n" +
 	"\ffromToUserID\x18\x01 \x01(\v2\x1a.server.sdkws.FromToUserIDR\ffromToUserID\x12$\n" +
 	"\rfriendVersion\x18\x02 \x01(\x04R\rfriendVersion\x12(\n" +
@@ -6243,7 +6836,67 @@ const file_sdkws_sdkws_proto_rawDesc = "" +
 	"\rmodifiedCount\x18\a \x01(\x03R\rmodifiedCount\"Z\n" +
 	"\x16ConversationDeleteTips\x12\x16\n" +
 	"\x06userID\x18\x01 \x01(\tR\x06userID\x12(\n" +
-	"\x0fconversationIDs\x18\x02 \x03(\tR\x0fconversationIDs*0\n" +
+	"\x0fconversationIDs\x18\x02 \x03(\tR\x0fconversationIDs\"\xd6\x01\n" +
+	"\fFavoriteInfo\x12\x1e\n" +
+	"\n" +
+	"favoriteID\x18\x01 \x01(\tR\n" +
+	"favoriteID\x12\x16\n" +
+	"\x06userID\x18\x02 \x01(\tR\x06userID\x12\x1e\n" +
+	"\n" +
+	"targetType\x18\x03 \x01(\tR\n" +
+	"targetType\x12\x1a\n" +
+	"\btargetID\x18\x04 \x01(\tR\btargetID\x12\x12\n" +
+	"\x04data\x18\x05 \x01(\tR\x04data\x12\x1e\n" +
+	"\n" +
+	"createTime\x18\x06 \x01(\x03R\n" +
+	"createTime\x12\x1e\n" +
+	"\n" +
+	"updateTime\x18\a \x01(\x03R\n" +
+	"updateTime\"x\n" +
+	"\x0eAddFavoriteReq\x12\x16\n" +
+	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x1e\n" +
+	"\n" +
+	"targetType\x18\x02 \x01(\tR\n" +
+	"targetType\x12\x1a\n" +
+	"\btargetID\x18\x03 \x01(\tR\btargetID\x12\x12\n" +
+	"\x04data\x18\x04 \x01(\tR\x04data\"I\n" +
+	"\x0fAddFavoriteResp\x126\n" +
+	"\bfavorite\x18\x01 \x01(\v2\x1a.server.sdkws.FavoriteInfoR\bfavorite\"g\n" +
+	"\x11RemoveFavoriteReq\x12\x16\n" +
+	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x1e\n" +
+	"\n" +
+	"targetType\x18\x02 \x01(\tR\n" +
+	"targetType\x12\x1a\n" +
+	"\btargetID\x18\x03 \x01(\tR\btargetID\"\x14\n" +
+	"\x12RemoveFavoriteResp\"\xd5\x01\n" +
+	"\x10ListFavoritesReq\x12\x16\n" +
+	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x1e\n" +
+	"\n" +
+	"pageNumber\x18\x02 \x01(\x05R\n" +
+	"pageNumber\x12\x1e\n" +
+	"\n" +
+	"showNumber\x18\x03 \x01(\x05R\n" +
+	"showNumber\x12(\n" +
+	"\x0fsinceUpdateTime\x18\x04 \x01(\x03R\x0fsinceUpdateTime\x12?\n" +
+	"\n" +
+	"pagination\x18\x05 \x01(\v2\x1f.server.sdkws.RequestPaginationR\n" +
+	"pagination\"\xab\x01\n" +
+	"\x11ListFavoritesResp\x12\x14\n" +
+	"\x05total\x18\x01 \x01(\x03R\x05total\x128\n" +
+	"\tfavorites\x18\x02 \x03(\v2\x1a.server.sdkws.FavoriteInfoR\tfavorites\x12\x1e\n" +
+	"\n" +
+	"serverTime\x18\x03 \x01(\x03R\n" +
+	"serverTime\x12&\n" +
+	"\x0eallFavoriteIDs\x18\x04 \x03(\tR\x0eallFavoriteIDs\"{\n" +
+	"\x11UpdateFavoriteReq\x12\x16\n" +
+	"\x06userID\x18\x01 \x01(\tR\x06userID\x12\x1e\n" +
+	"\n" +
+	"targetType\x18\x02 \x01(\tR\n" +
+	"targetType\x12\x1a\n" +
+	"\btargetID\x18\x03 \x01(\tR\btargetID\x12\x12\n" +
+	"\x04data\x18\x04 \x01(\tR\x04data\"L\n" +
+	"\x12UpdateFavoriteResp\x126\n" +
+	"\bfavorite\x18\x01 \x01(\v2\x1a.server.sdkws.FavoriteInfoR\bfavorite*0\n" +
 	"\tPullOrder\x12\x10\n" +
 	"\fPullOrderAsc\x10\x00\x12\x11\n" +
 	"\rPullOrderDesc\x10\x01B,Z*github.com/Matkurban/server-protocol/sdkwsb\x06proto3"
@@ -6261,7 +6914,7 @@ func file_sdkws_sdkws_proto_rawDescGZIP() []byte {
 }
 
 var file_sdkws_sdkws_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
-var file_sdkws_sdkws_proto_msgTypes = make([]protoimpl.MessageInfo, 83)
+var file_sdkws_sdkws_proto_msgTypes = make([]protoimpl.MessageInfo, 92)
 var file_sdkws_sdkws_proto_goTypes = []any{
 	(PullOrder)(0),                        // 0: server.sdkws.PullOrder
 	(*GroupInfo)(nil),                     // 1: server.sdkws.GroupInfo
@@ -6340,25 +6993,34 @@ var file_sdkws_sdkws_proto_goTypes = []any{
 	(*StreamMsgTips)(nil),                 // 74: server.sdkws.StreamMsgTips
 	(*ModifyMsgTips)(nil),                 // 75: server.sdkws.ModifyMsgTips
 	(*ConversationDeleteTips)(nil),        // 76: server.sdkws.ConversationDeleteTips
-	nil,                                   // 77: server.sdkws.PullMessageBySeqsResp.MsgsEntry
-	nil,                                   // 78: server.sdkws.PullMessageBySeqsResp.NotificationMsgsEntry
-	nil,                                   // 79: server.sdkws.GetMaxSeqResp.MaxSeqsEntry
-	nil,                                   // 80: server.sdkws.GetMaxSeqResp.MinSeqsEntry
-	nil,                                   // 81: server.sdkws.MsgData.OptionsEntry
-	nil,                                   // 82: server.sdkws.PushMessages.MsgsEntry
-	nil,                                   // 83: server.sdkws.PushMessages.NotificationMsgsEntry
-	(*wrapperspb.StringValue)(nil),        // 84: server.protobuf.StringValue
-	(*wrapperspb.Int32Value)(nil),         // 85: server.protobuf.Int32Value
+	(*FavoriteInfo)(nil),                  // 77: server.sdkws.FavoriteInfo
+	(*AddFavoriteReq)(nil),                // 78: server.sdkws.AddFavoriteReq
+	(*AddFavoriteResp)(nil),               // 79: server.sdkws.AddFavoriteResp
+	(*RemoveFavoriteReq)(nil),             // 80: server.sdkws.RemoveFavoriteReq
+	(*RemoveFavoriteResp)(nil),            // 81: server.sdkws.RemoveFavoriteResp
+	(*ListFavoritesReq)(nil),              // 82: server.sdkws.ListFavoritesReq
+	(*ListFavoritesResp)(nil),             // 83: server.sdkws.ListFavoritesResp
+	(*UpdateFavoriteReq)(nil),             // 84: server.sdkws.UpdateFavoriteReq
+	(*UpdateFavoriteResp)(nil),            // 85: server.sdkws.UpdateFavoriteResp
+	nil,                                   // 86: server.sdkws.PullMessageBySeqsResp.MsgsEntry
+	nil,                                   // 87: server.sdkws.PullMessageBySeqsResp.NotificationMsgsEntry
+	nil,                                   // 88: server.sdkws.GetMaxSeqResp.MaxSeqsEntry
+	nil,                                   // 89: server.sdkws.GetMaxSeqResp.MinSeqsEntry
+	nil,                                   // 90: server.sdkws.MsgData.OptionsEntry
+	nil,                                   // 91: server.sdkws.PushMessages.MsgsEntry
+	nil,                                   // 92: server.sdkws.PushMessages.NotificationMsgsEntry
+	(*wrapperspb.StringValue)(nil),        // 93: server.protobuf.StringValue
+	(*wrapperspb.Int32Value)(nil),         // 94: server.protobuf.Int32Value
 }
 var file_sdkws_sdkws_proto_depIdxs = []int32{
-	84, // 0: server.sdkws.GroupInfoForSet.ex:type_name -> server.protobuf.StringValue
-	85, // 1: server.sdkws.GroupInfoForSet.needVerification:type_name -> server.protobuf.Int32Value
-	85, // 2: server.sdkws.GroupInfoForSet.lookMemberInfo:type_name -> server.protobuf.Int32Value
-	85, // 3: server.sdkws.GroupInfoForSet.applyMemberFriend:type_name -> server.protobuf.Int32Value
-	84, // 4: server.sdkws.UserInfoWithEx.nickname:type_name -> server.protobuf.StringValue
-	84, // 5: server.sdkws.UserInfoWithEx.faceURL:type_name -> server.protobuf.StringValue
-	84, // 6: server.sdkws.UserInfoWithEx.ex:type_name -> server.protobuf.StringValue
-	85, // 7: server.sdkws.UserInfoWithEx.globalRecvMsgOpt:type_name -> server.protobuf.Int32Value
+	93, // 0: server.sdkws.GroupInfoForSet.ex:type_name -> server.protobuf.StringValue
+	94, // 1: server.sdkws.GroupInfoForSet.needVerification:type_name -> server.protobuf.Int32Value
+	94, // 2: server.sdkws.GroupInfoForSet.lookMemberInfo:type_name -> server.protobuf.Int32Value
+	94, // 3: server.sdkws.GroupInfoForSet.applyMemberFriend:type_name -> server.protobuf.Int32Value
+	93, // 4: server.sdkws.UserInfoWithEx.nickname:type_name -> server.protobuf.StringValue
+	93, // 5: server.sdkws.UserInfoWithEx.faceURL:type_name -> server.protobuf.StringValue
+	93, // 6: server.sdkws.UserInfoWithEx.ex:type_name -> server.protobuf.StringValue
+	94, // 7: server.sdkws.UserInfoWithEx.globalRecvMsgOpt:type_name -> server.protobuf.Int32Value
 	5,  // 8: server.sdkws.FriendInfo.friendUser:type_name -> server.sdkws.UserInfo
 	4,  // 9: server.sdkws.BlackInfo.blackUserInfo:type_name -> server.sdkws.PublicUserInfo
 	4,  // 10: server.sdkws.GroupRequest.userInfo:type_name -> server.sdkws.PublicUserInfo
@@ -6366,15 +7028,15 @@ var file_sdkws_sdkws_proto_depIdxs = []int32{
 	12, // 12: server.sdkws.PullMessageBySeqsReq.seqRanges:type_name -> server.sdkws.SeqRange
 	0,  // 13: server.sdkws.PullMessageBySeqsReq.order:type_name -> server.sdkws.PullOrder
 	18, // 14: server.sdkws.PullMsgs.Msgs:type_name -> server.sdkws.MsgData
-	77, // 15: server.sdkws.PullMessageBySeqsResp.msgs:type_name -> server.sdkws.PullMessageBySeqsResp.MsgsEntry
-	78, // 16: server.sdkws.PullMessageBySeqsResp.notificationMsgs:type_name -> server.sdkws.PullMessageBySeqsResp.NotificationMsgsEntry
-	79, // 17: server.sdkws.GetMaxSeqResp.maxSeqs:type_name -> server.sdkws.GetMaxSeqResp.MaxSeqsEntry
-	80, // 18: server.sdkws.GetMaxSeqResp.minSeqs:type_name -> server.sdkws.GetMaxSeqResp.MinSeqsEntry
+	86, // 15: server.sdkws.PullMessageBySeqsResp.msgs:type_name -> server.sdkws.PullMessageBySeqsResp.MsgsEntry
+	87, // 16: server.sdkws.PullMessageBySeqsResp.notificationMsgs:type_name -> server.sdkws.PullMessageBySeqsResp.NotificationMsgsEntry
+	88, // 17: server.sdkws.GetMaxSeqResp.maxSeqs:type_name -> server.sdkws.GetMaxSeqResp.MaxSeqsEntry
+	89, // 18: server.sdkws.GetMaxSeqResp.minSeqs:type_name -> server.sdkws.GetMaxSeqResp.MinSeqsEntry
 	18, // 19: server.sdkws.UserSendMsgResp.modify:type_name -> server.sdkws.MsgData
-	81, // 20: server.sdkws.MsgData.options:type_name -> server.sdkws.MsgData.OptionsEntry
+	90, // 20: server.sdkws.MsgData.options:type_name -> server.sdkws.MsgData.OptionsEntry
 	20, // 21: server.sdkws.MsgData.offlinePushInfo:type_name -> server.sdkws.OfflinePushInfo
-	82, // 22: server.sdkws.PushMessages.msgs:type_name -> server.sdkws.PushMessages.MsgsEntry
-	83, // 23: server.sdkws.PushMessages.notificationMsgs:type_name -> server.sdkws.PushMessages.NotificationMsgsEntry
+	91, // 22: server.sdkws.PushMessages.msgs:type_name -> server.sdkws.PushMessages.MsgsEntry
+	92, // 23: server.sdkws.PushMessages.notificationMsgs:type_name -> server.sdkws.PushMessages.NotificationMsgsEntry
 	1,  // 24: server.sdkws.GroupCreatedTips.group:type_name -> server.sdkws.GroupInfo
 	3,  // 25: server.sdkws.GroupCreatedTips.opUser:type_name -> server.sdkws.GroupMemberFullInfo
 	3,  // 26: server.sdkws.GroupCreatedTips.memberList:type_name -> server.sdkws.GroupMemberFullInfo
@@ -6438,15 +7100,19 @@ var file_sdkws_sdkws_proto_depIdxs = []int32{
 	41, // 84: server.sdkws.FriendInfoChangedTips.fromToUserID:type_name -> server.sdkws.FromToUserID
 	41, // 85: server.sdkws.FriendsInfoUpdateTips.fromToUserID:type_name -> server.sdkws.FromToUserID
 	71, // 86: server.sdkws.SubUserOnlineStatusTips.subscribers:type_name -> server.sdkws.SubUserOnlineStatusElem
-	13, // 87: server.sdkws.PullMessageBySeqsResp.MsgsEntry.value:type_name -> server.sdkws.PullMsgs
-	13, // 88: server.sdkws.PullMessageBySeqsResp.NotificationMsgsEntry.value:type_name -> server.sdkws.PullMsgs
-	13, // 89: server.sdkws.PushMessages.MsgsEntry.value:type_name -> server.sdkws.PullMsgs
-	13, // 90: server.sdkws.PushMessages.NotificationMsgsEntry.value:type_name -> server.sdkws.PullMsgs
-	91, // [91:91] is the sub-list for method output_type
-	91, // [91:91] is the sub-list for method input_type
-	91, // [91:91] is the sub-list for extension type_name
-	91, // [91:91] is the sub-list for extension extendee
-	0,  // [0:91] is the sub-list for field type_name
+	77, // 87: server.sdkws.AddFavoriteResp.favorite:type_name -> server.sdkws.FavoriteInfo
+	69, // 88: server.sdkws.ListFavoritesReq.pagination:type_name -> server.sdkws.RequestPagination
+	77, // 89: server.sdkws.ListFavoritesResp.favorites:type_name -> server.sdkws.FavoriteInfo
+	77, // 90: server.sdkws.UpdateFavoriteResp.favorite:type_name -> server.sdkws.FavoriteInfo
+	13, // 91: server.sdkws.PullMessageBySeqsResp.MsgsEntry.value:type_name -> server.sdkws.PullMsgs
+	13, // 92: server.sdkws.PullMessageBySeqsResp.NotificationMsgsEntry.value:type_name -> server.sdkws.PullMsgs
+	13, // 93: server.sdkws.PushMessages.MsgsEntry.value:type_name -> server.sdkws.PullMsgs
+	13, // 94: server.sdkws.PushMessages.NotificationMsgsEntry.value:type_name -> server.sdkws.PullMsgs
+	95, // [95:95] is the sub-list for method output_type
+	95, // [95:95] is the sub-list for method input_type
+	95, // [95:95] is the sub-list for extension type_name
+	95, // [95:95] is the sub-list for extension extendee
+	0,  // [0:95] is the sub-list for field type_name
 }
 
 func init() { file_sdkws_sdkws_proto_init() }
@@ -6460,7 +7126,7 @@ func file_sdkws_sdkws_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: unsafe.Slice(unsafe.StringData(file_sdkws_sdkws_proto_rawDesc), len(file_sdkws_sdkws_proto_rawDesc)),
 			NumEnums:      1,
-			NumMessages:   83,
+			NumMessages:   92,
 			NumExtensions: 0,
 			NumServices:   0,
 		},

@@ -424,6 +424,23 @@ message ModifyMessageResp {
   int64 modifiedCount = 2;
 }
 
+message SendBusinessNotificationReq {
+  string key = 1;
+  string data = 2;
+  string sendUserID = 3;
+  string recvUserID = 4;
+  string recvGroupID = 5;
+  bool sendMsg = 6;
+  optional int32 reliabilityLevel = 7;
+  repeated string recvUserIDs = 8;
+}
+
+message SendBusinessNotificationResp {
+  string serverMsgID = 1;
+  string clientMsgID = 2;
+  int64 sendTime = 3;
+}
+
 service msg {
   // Get min and max seq (including the user and specified groups)
   rpc GetMaxSeq(sdkws.GetMaxSeqReq) returns (sdkws.GetMaxSeqResp);
@@ -484,4 +501,5 @@ service msg {
   rpc AppendStreamMsg(AppendStreamMsgReq) returns (AppendStreamMsgResp);
   rpc GetStreamMsg(GetStreamMsgReq) returns (GetStreamMsgResp);
   rpc ModifyMessage(ModifyMessageReq) returns (ModifyMessageResp);
+  rpc SendBusinessNotification(SendBusinessNotificationReq) returns (SendBusinessNotificationResp);
 }

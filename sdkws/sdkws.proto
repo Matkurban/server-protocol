@@ -441,10 +441,14 @@ message FriendDeletedTips {
 
 message BlackAddedTips {
   FromToUserID fromToUserID = 1; //from：owner； to：black
+  uint64 blackVersion = 2;
+  string blackVersionID = 3;
 }
 
 message BlackDeletedTips {
   FromToUserID fromToUserID = 1; //from：owner； to：black
+  uint64 blackVersion = 2;
+  string blackVersionID = 3;
 }
 
 message FriendInfoChangedTips {
@@ -615,4 +619,60 @@ message ModifyMsgTips {
 message ConversationDeleteTips {
   string userID = 1;
   repeated string conversationIDs = 2;
+}
+
+//////////////////////favorite/////////////////////
+message FavoriteInfo {
+  string favoriteID = 1;
+  string userID = 2;
+  string targetType = 3;
+  string targetID = 4;
+  string data = 5;
+  int64 createTime = 6;
+  int64 updateTime = 7;
+}
+
+message AddFavoriteReq {
+  string userID = 1;
+  string targetType = 2;
+  string targetID = 3;
+  string data = 4;
+}
+
+message AddFavoriteResp {
+  FavoriteInfo favorite = 1;
+}
+
+message RemoveFavoriteReq {
+  string userID = 1;
+  string targetType = 2;
+  string targetID = 3;
+}
+
+message RemoveFavoriteResp {}
+
+message ListFavoritesReq {
+  string userID = 1;
+  int32 pageNumber = 2;
+  int32 showNumber = 3;
+  int64 sinceUpdateTime = 4;
+  RequestPagination pagination = 5;
+}
+
+message ListFavoritesResp {
+  int64 total = 1;
+  repeated FavoriteInfo favorites = 2;
+  int64 serverTime = 3;
+  repeated string allFavoriteIDs = 4;
+}
+
+message UpdateFavoriteReq {
+  string userID = 1;
+  string targetType = 2;
+  string targetID = 3;
+  string data = 4;
+}
+
+message UpdateFavoriteResp {
+  FavoriteInfo favorite = 1;
 }
